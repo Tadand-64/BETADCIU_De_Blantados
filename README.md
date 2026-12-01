@@ -8,7 +8,7 @@ Recopilación de las canciones de **BETADCIU** (Friday Night Funkin') lista para
 
 | Carpeta | Qué es |
 |---|---|
-| `Primera Parte/` | **BETADCIU Engine Reworked 1.2.0** con todos los packs de canciones: Legacy, Classic, Crimson Manuscript, SpookEdd, Victory y el pack **Update 11.6** (72 canciones llevadas a este motor). |
+| `Primera Parte/` | **BETADCIU Engine Reworked 1.2.0** con todos los packs de canciones: Legacy, Classic, Crimson Manuscript, SpookEdd y Victory. |
 | `Segunda Parte/` | El juego original de la **Update 11.6** (otro motor, con su propio `.exe`). |
 | `BETADCIU_Lanzador.bat` | Menú para abrir la Primera o la Segunda Parte. |
 
