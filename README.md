@@ -8,9 +8,11 @@ Recopilación de las canciones de **BETADCIU** (Friday Night Funkin') lista para
 
 | Carpeta | Qué es |
 |---|---|
-| `Primera Parte/` | **BETADCIU Engine Reworked 1.2.0** con todos los packs de canciones: Legacy, Classic, Crimson Manuscript, SpookEdd y Victory. |
+| `Primera Parte/` | **BETADCIU Engine Reworked 1.2.0** con los packs de canciones: Legacy, Classic, Crimson Manuscript, SpookEdd y Victory. |
 | `Segunda Parte/` | El juego original de la **Update 11.6** (otro motor, con su propio `.exe`). |
 | `BETADCIU_Lanzador.bat` | Menú para abrir la Primera o la Segunda Parte. |
+
+Las canciones que estaban en los dos juegos se quitaron de la Primera Parte: se juegan solo en la Segunda Parte, con su motor original. Así cada canción está una sola vez y no hay repetidas.
 
 ## Por qué está hecho así
 
@@ -49,27 +51,41 @@ También puedes abrir cualquiera de los dos `BETADCIU.exe` directamente, sin el 
 
 ## Dónde están las canciones (Primera Parte)
 
-En **Freeplay** hay tres pestañas: **FREEPLAY**, **BETADCIU** y **BONUS**. Las canciones de la Update 11.6 están repartidas entre esas pestañas, y algunas extras aparecen en Freeplay.
+En **Freeplay** hay tres pestañas: **FREEPLAY**, **BETADCIU** y **BONUS**.
+
+- Solo se puede elegir la dificultad **Hard**.
+- Las canciones del juego original de FNF (Tutorial, Bopeebo, Eggnog, las de Pico, etc.) están ocultas en Freeplay, para que solo aparezcan las de BETADCIU.
+- **Beathoven**, **Fading Senpai** y **Resketch** están en la pestaña **BONUS**.
 
 ## Ajustes y arreglos que se hicieron
 
-- Se llevaron a Reworked **72 canciones de la Update 11.6**, con sus personajes, escenarios, iconos y gráficos.
-- **Monochrome** (Monika y Sayori): se rehizo su mecánica de escribir, su escenario y sus personajes.
-- **Confronting Yourself**: se corrigió que el segundo personaje no cantaba.
-- **Guns**:
-  - Pico (en las bocinas) vuelve a su pose normal y baila al ritmo.
-  - Cuando canta Ruv, la cámara tiembla un poco y Girlfriend hace su animación de miedo. No se activa cuando canta Sky.
-- Se corrigió un cierre del juego causado por una canción "tutorial" mal puesta en la semana *Victory Betadciu*.
-- Se corrigieron nombres de charts con espacios en *Bopeebo Rumble*, *My Sweets* y *Scary Swings*.
+**Menú y Freeplay**
+- Se agregaron los iconos que faltaban en Freeplay (Beathoven, Expurgation, Fading Senpai, Dead Pixel, Monika, Possession, Takeover, Roots, Sorrow, Split Ex, Reactor y otros).
+- Solo dificultad Hard y canciones del juego original ocultas (ver arriba).
 - **Menú de Botplay:** al empezar una canción aparece un menú para jugar normal o con Botplay (script global en `mods/scripts/botplay_prompt.lua`).
   - `↑/↓` o `W/S`: cambiar opción
   - `B`: activar Botplay
   - `Enter`: confirmar
   - `Esc`: salir de la canción
 
+**Canciones**
+- **Dead Pixel:** icono nuevo de Colt y personajes acomodados como en *Roses* (tamaño, posición y cámara).
+- **Beathoven:** escenario de Kapi rehecho (fondo y plataforma), flechas con la skin de Kapi, Kapi a la altura de Boyfriend y sin moverse al cantar.
+- **Ergh:** se corrigieron errores del script (`Invalid access to field get` y `bfXOffset`) y se agregó el personaje que faltaba al final.
+- **Fading Senpai:** escenario nuevo, icono de Senpai y Senpai se desvanece mientras canta su última nota larga.
+- **Resketch:** escenario sin cortinas ni luces (como en el video original), Pico mirando hacia Boyfriend, poses de canto normales (antes mostraba la pose de fallo) y personajes acomodados sobre el piso.
+- **Confronting Yourself:** se corrigió que el segundo personaje no cantaba.
+- **Guns:**
+  - Pico (en las bocinas) vuelve a su pose normal y baila al ritmo.
+  - Cuando canta Ruv, la cámara tiembla un poco y Girlfriend hace su animación de miedo. No se activa cuando canta Sky.
+- Se corrigió un cierre del juego causado por una canción "tutorial" mal puesta en la semana *Victory Betadciu*.
+
 ## Problemas conocidos
 
-- Todos estos arreglos se hicieron sin poder probar el juego en la máquina donde se escribieron: se revisaron con capturas y mensajes de error de quien juega. Es posible que queden detalles por pulir.
+- Todos estos arreglos se hicieron sin poder probar el juego en la máquina donde se escribieron: se revisaron con capturas, diagnósticos en pantalla y mensajes de error de quien juega. Es posible que queden detalles por pulir.
+- **Ergh:** el personaje de Homura no existe en ningún pack, así que en su lugar aparece **Madoka** como relleno. La transición del corazón usa un shader del motor antiguo y puede no verse.
+- **Fading Senpai:** su escenario original no estaba en los archivos; se armó con el fondo de Garcello.
+- **Resketch** y **Beathoven:** las posiciones de personajes y escenario se ajustaron a ojo comparando con el video, y pueden quedar unos píxeles desfasados.
 - En Guns, la posición y el aspecto de la Girlfriend asustada se calcularon a partir de las imágenes y pueden quedar unos píxeles desfasados.
 - Windows no distingue mayúsculas de minúsculas: si dos archivos solo se diferencian en eso, se pisan. Ya se corrigió en *Neonight*, pero puede haber más casos.
 
