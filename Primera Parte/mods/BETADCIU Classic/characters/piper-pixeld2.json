@@ -19,12 +19,12 @@
 	"no_antialiasing": true,
 	"image": "characters/piperPixeld2",
 	"position": [
-		0,
-		-3
+		300,
+		295
 	],
 	"playerposition": [
-		0,
-		-3
+		300,
+		295
 	],
 	"healthicon": "face",
 	"flip_x": false,
@@ -34,8 +34,8 @@
 		161
 	],
 	"camera_position": [
-		0,
-		0
+		-350,
+		-150
 	],
 	"sing_duration": 4,
 	"scale": 6

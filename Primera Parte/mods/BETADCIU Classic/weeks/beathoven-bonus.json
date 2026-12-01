@@ -1,0 +1,27 @@
+{
+  "storyName": "Beathoven",
+  "hideFreeplay": false,
+  "weekBackground": "bruh",
+  "difficulties": "Hard",
+  "weekBefore": "tutorial",
+  "startUnlocked": true,
+  "weekCharacters": [
+    "",
+    "bf",
+    ""
+  ],
+  "songs": [
+    [
+      "Beathoven",
+      "kapi2",
+      [
+        161,
+        161,
+        161
+      ]
+    ]
+  ],
+  "hideStoryMode": true,
+  "weekName": "Beathoven",
+  "bonus": true
+}

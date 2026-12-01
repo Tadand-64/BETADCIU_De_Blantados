@@ -1,5 +1,5 @@
 -- ==== [Compat BETADCIU Legacy 1.8.1 -> Reworked 1.2.0] (agregado automaticamente) ====
-__LGCOMPAT = __LGCOMPAT or {tw = {}, n = 0, fake = {cameraSystem = 'betadciu', totalDamageTaken = 0, bfStrumStyle = ''}}
+__LGCOMPAT = __LGCOMPAT or {tw = {}, n = 0, fake = {cameraSystem = 'betadciu', totalDamageTaken = 0, bfStrumStyle = '', ['Stage.bfXOffset'] = 0, ['Stage.bfYOffset'] = 0, ['Stage.gfXOffset'] = 0, ['Stage.gfYOffset'] = 0, ['Stage.dadXOffset'] = 0, ['Stage.dadYOffset'] = 0}}
 do
 	local L = __LGCOMPAT
 	local A = {}
@@ -20,7 +20,7 @@ do
 	-- Propiedades que el motor Reworked ya no tiene
 	local ALIAS = {healthBarBG = 'healthBar.bg', timeBarBG = 'timeBar.bg', camFollowPos = 'camFollow'}
 	local FAKE = {cameraSystem = true, totalDamageTaken = true, bfStrumStyle = true, disableSenTanIcons = true,
-		['Stage.stopBGDancing'] = true, ['Stage.pixelShitPart1'] = true, ['Stage.pixelShitPart2'] = true}
+		['Stage.bfXOffset'] = true, ['Stage.bfYOffset'] = true, ['Stage.gfXOffset'] = true, ['Stage.gfYOffset'] = true, ['Stage.dadXOffset'] = true, ['Stage.dadYOffset'] = true, ['Stage.stopBGDancing'] = true, ['Stage.pixelShitPart1'] = true, ['Stage.pixelShitPart2'] = true}
 	local STAGEOK = {['Stage.curStage'] = 1, ['Stage.gfXOffset'] = 1, ['Stage.gfYOffset'] = 1, ['Stage.bfXOffset'] = 1, ['Stage.bfYOffset'] = 1,
 		['Stage.dadXOffset'] = 1, ['Stage.dadYOffset'] = 1, ['Stage.hideGirlfriend'] = 1, ['Stage.camZoom'] = 1, ['Stage.altPrefix'] = 1, ['Stage.altSuffix'] = 1}
 	local function fix(v)
@@ -405,13 +405,15 @@ function onEvent(n, v1, v2)
             triggerEvent("Play Animation", "singRIGHT", "bf")
             runHaxeCode(
                 [[ 
-                    for (i in game.comboGroup){
-                        i.visible = false;
-                    }
+                    try {
+                        for (i in game.comboGroup){
+                            i.visible = false;
+                        }
 
-                    var sprite =  game.modchartSprites.get("fakeScreen");
-                    var pixels = sprite.pixels;
-                    pixels.draw(FlxG.camera.canvas);
+                        var sprite =  game.getLuaObject("fakeScreen", false);
+                        var pixels = sprite.pixels;
+                        pixels.draw(FlxG.camera.canvas);
+                    } catch (e:Dynamic) {}
                 ]]
             )
         end
@@ -512,6 +514,7 @@ function onEvent(n, v1, v2)
            -- 
 
             runHaxeCode([[
+              try {
                 var tag = "]].."matCamWidth"..[[";
                 var tag2 = "]].."matCamHeight"..[[";
         
@@ -528,6 +531,7 @@ function onEvent(n, v1, v2)
                         }
                     }
                 )); 
+              } catch (e:Dynamic) {}
            ]])
 
             doTweenX("matCamX", "camGame", 690, (stepCrochet*4)/1000, "circout")
@@ -690,12 +694,14 @@ function onTimerCompleted(t, l, ll)
         
         runHaxeCode(
             [[
-                var sprite =  game.modchartSprites.get("heart");
-                var pixels = sprite.pixels;
-    
-                var shader = ModchartState.getShader("camGame", "ActualMaskShader");
-    
-                shader.setSampler2D("iChannel1", pixels);
+                try {
+                    var sprite =  game.getLuaObject("heart", false);
+                    var pixels = sprite.pixels;
+        
+                    var shader = ModchartState.getShader("camGame", "ActualMaskShader");
+        
+                    shader.setSampler2D("iChannel1", pixels);
+                } catch (e:Dynamic) {}
             ]]
         )
     end
@@ -788,12 +794,14 @@ pushRatingsToCam2 = false
 function onUpdateScore()
     if pushRatingsToCam2 then
         runHaxeCode([[
-            for (i in game.comboGroup)
-            {
-                if (i != null){
-                    i.cameras = [game.variables.get("camGame2")];
+            try {
+                for (i in game.comboGroup)
+                {
+                    if (i != null){
+                        i.cameras = [game.variables.get("camGame2")];
+                    }
                 }
-            }
+            } catch (e:Dynamic) {}
         ]])
     end
 end
@@ -1094,6 +1102,7 @@ function loadStageOffsets(stage)
     addHaxeLibrary("StageData", "")
 
     runHaxeCode([[
+      try {
         var curStage = "]]..stage..[[";
 
         var stageData = StageData.getStageFile(curStage);
@@ -1104,6 +1113,7 @@ function loadStageOffsets(stage)
         game.Stage.gfYOffset = stageData.girlfriend[1] - 130;
         game.Stage.dadXOffset = stageData.opponent[0] - 100;
         game.Stage.dadYOffset = stageData.opponent[1] - 100;
+      } catch (e:Dynamic) {}
     ]])
 end
 

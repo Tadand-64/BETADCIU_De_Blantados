@@ -1,0 +1,27 @@
+{
+  "storyName": "Fading Senpai",
+  "hideFreeplay": false,
+  "weekBackground": "bruh",
+  "difficulties": "Hard",
+  "weekBefore": "tutorial",
+  "startUnlocked": true,
+  "weekCharacters": [
+    "",
+    "bf",
+    ""
+  ],
+  "songs": [
+    [
+      "Fading Senpai",
+      "hd-senpai-b3",
+      [
+        161,
+        161,
+        161
+      ]
+    ]
+  ],
+  "hideStoryMode": true,
+  "weekName": "Fading Senpai",
+  "bonus": true
+}

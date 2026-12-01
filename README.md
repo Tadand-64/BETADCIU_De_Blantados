@@ -17,7 +17,6 @@ Recopilación de las canciones de **BETADCIU** (Friday Night Funkin') lista para
 Se intentó juntar todo en un solo `.exe`, pero no se pudo:
 
 - La Update 11.6 usa un motor distinto (tipo Kade), con personajes y escenarios escritos dentro de su `.exe`. No se tiene su código fuente, así que no se puede fusionar con el Reworked.
-- Por eso las **canciones de la Update 11.6 se copiaron como un pack** dentro del Reworked (`mods/BETADCIU Update 11.6`), y además se conserva el juego original de la Update 11.6 como Segunda Parte.
 - El lanzador permite elegir cuál abrir sin buscar los `.exe` a mano.
 
 ## Cómo descargarlo

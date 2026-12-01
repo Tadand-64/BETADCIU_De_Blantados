@@ -1,26 +1,26 @@
 {
-	"storyName": "Fading Senpai",
-	"hideFreeplay": false,
-	"weekBackground": "bruh",
-	"difficulties": "Easy, Normal, Hard",
-	"weekBefore": "tutorial",
-	"startUnlocked": true,
-	"weekCharacters": [
-		"",
-		"bf",
-		""
-	],
-	"songs": [
-		[
-			"Fading Senpai",
-			"face",
-			[
-				161,
-				161,
-				161
-			]
-		]
-	],
-	"hideStoryMode": true,
-	"weekName": "Fading Senpai"
+  "storyName": "Fading Senpai",
+  "hideFreeplay": true,
+  "weekBackground": "bruh",
+  "difficulties": "Hard",
+  "weekBefore": "tutorial",
+  "startUnlocked": true,
+  "weekCharacters": [
+    "",
+    "bf",
+    ""
+  ],
+  "songs": [
+    [
+      "Fading Senpai",
+      "hd-senpai-b3",
+      [
+        161,
+        161,
+        161
+      ]
+    ]
+  ],
+  "hideStoryMode": true,
+  "weekName": "Fading Senpai"
 }

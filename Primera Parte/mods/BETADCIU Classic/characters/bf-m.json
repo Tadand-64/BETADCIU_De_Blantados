@@ -17,7 +17,7 @@
 		},
 		{
 			"anim": "singLEFT",
-			"name": "BF NOTE LEFT",
+			"name": "BF NOTE LEFT0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -47,7 +47,7 @@
 		},
 		{
 			"anim": "singDOWN",
-			"name": "BF NOTE DOWN",
+			"name": "BF NOTE DOWN0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -77,7 +77,7 @@
 		},
 		{
 			"anim": "singUP",
-			"name": "BF NOTE UP",
+			"name": "BF NOTE UP0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -107,7 +107,7 @@
 		},
 		{
 			"anim": "singRIGHT",
-			"name": "BF NOTE RIGHT",
+			"name": "BF NOTE RIGHT0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],

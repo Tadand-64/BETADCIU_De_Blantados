@@ -22,12 +22,12 @@
 			"loop": false,
 			"indices": [],
 			"offsets": [
-				0,
-				0
+				-10,
+				10
 			],
 			"playerOffsets": [
-				0,
-				0
+				-10,
+				10
 			]
 		},
 		{
@@ -38,11 +38,11 @@
 			"indices": [],
 			"offsets": [
 				0,
-				0
+				-30
 			],
 			"playerOffsets": [
 				0,
-				0
+				-30
 			]
 		},
 		{
@@ -52,12 +52,12 @@
 			"loop": false,
 			"indices": [],
 			"offsets": [
-				0,
-				0
+				-6,
+				50
 			],
 			"playerOffsets": [
-				0,
-				0
+				-6,
+				50
 			]
 		},
 		{
@@ -68,11 +68,11 @@
 			"indices": [],
 			"offsets": [
 				0,
-				0
+				27
 			],
 			"playerOffsets": [
 				0,
-				0
+				27
 			]
 		}
 	],
@@ -80,13 +80,13 @@
 	"image": "characters/KAPI",
 	"position": [
 		0,
-		-154
+		-19
 	],
 	"playerposition": [
 		0,
-		-154
+		-19
 	],
-	"healthicon": "face",
+	"healthicon": "kapi2",
 	"flip_x": false,
 	"healthbar_colors": [
 		161,

@@ -17,7 +17,7 @@
 		},
 		{
 			"anim": "singLEFT",
-			"name": "Pico NOTE LEFT",
+			"name": "Pico Note Right0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -32,7 +32,7 @@
 		},
 		{
 			"anim": "singLEFTmiss",
-			"name": "Pico NOTE LEFT miss",
+			"name": "Pico Note Right Miss",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -47,7 +47,7 @@
 		},
 		{
 			"anim": "singDOWN",
-			"name": "Pico Down Note",
+			"name": "Pico Down Note0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -77,7 +77,7 @@
 		},
 		{
 			"anim": "singUP",
-			"name": "pico Up note",
+			"name": "pico Up note0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -107,7 +107,7 @@
 		},
 		{
 			"anim": "singRIGHT",
-			"name": "Pico Note Right",
+			"name": "Pico NOTE LEFT0",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -122,7 +122,7 @@
 		},
 		{
 			"anim": "singRIGHTmiss",
-			"name": "Pico Note Right Miss",
+			"name": "Pico NOTE LEFT miss",
 			"fps": 24,
 			"loop": false,
 			"indices": [],
@@ -147,7 +147,7 @@
 		24
 	],
 	"healthicon": "pico",
-	"flip_x": false,
+	"flip_x": true,
 	"healthbar_colors": [
 		161,
 		161,
