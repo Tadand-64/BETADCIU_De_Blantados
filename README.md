@@ -80,6 +80,9 @@ En **Freeplay** hay tres pestañas: **FREEPLAY**, **BETADCIU** y **BONUS**.
   - Cuando canta Ruv, la cámara tiembla un poco y Girlfriend hace su animación de miedo. No se activa cuando canta Sky.
 - Se corrigió un cierre del juego causado por una canción "tutorial" mal puesta en la semana *Victory Betadciu*.
 
+**Segunda Parte (Update 11.6)**
+- En las 102 canciones BETADCIU, las dificultades **Easy** y **Normal** ahora juegan el mismo chart que **Hard**. Antes algunas se cerraban por falta del chart y otras cargaban una versión vieja con otros personajes y escenario (por ejemplo *Spectral-Spat*). Las canciones del juego original de FNF conservan sus dificultades.
+
 ## Problemas conocidos
 
 - Todos estos arreglos se hicieron sin poder probar el juego en la máquina donde se escribieron: se revisaron con capturas, diagnósticos en pantalla y mensajes de error de quien juega. Es posible que queden detalles por pulir.
@@ -87,6 +90,7 @@ En **Freeplay** hay tres pestañas: **FREEPLAY**, **BETADCIU** y **BONUS**.
 - **Fading Senpai:** su escenario original no estaba en los archivos; se armó con el fondo de Garcello.
 - **Resketch** y **Beathoven:** las posiciones de personajes y escenario se ajustaron a ojo comparando con el video, y pueden quedar unos píxeles desfasados.
 - En Guns, la posición y el aspecto de la Girlfriend asustada se calcularon a partir de las imágenes y pueden quedar unos píxeles desfasados.
+- **Segunda Parte:** el menú sigue mostrando Easy, Normal y Hard, porque esa lista está dentro del `.exe` (no se tiene su código fuente). Por la misma razón no se puede quitar el mensaje de "Small patch update" del inicio; normalmente solo aparece la primera vez que se abre el juego.
 - Windows no distingue mayúsculas de minúsculas: si dos archivos solo se diferencian en eso, se pisan. Ya se corrigió en *Neonight*, pero puede haber más casos.
 
 ## Si algo falla
