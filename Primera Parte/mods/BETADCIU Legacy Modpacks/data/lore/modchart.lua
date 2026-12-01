@@ -348,9 +348,7 @@ end
 
 function opponentNoteHit(i, note, noteType, isSustain, dType)
 
-    if getProperty('health') > 0.1 and not isSustain then -- making this health drain more fair    
-        setProperty('health',  getProperty('health') - 0.03);
-    end
+    -- (el drenaje de vida ahora lo maneja masvida.lua)
 
     if getProperty('dad.curCharacter') == 'daidem' then
         shakeCam(0.005, 0.1)
