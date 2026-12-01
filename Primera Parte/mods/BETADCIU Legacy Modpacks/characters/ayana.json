@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-10,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "BF idle dance",
+			"playerOffsets": [
+				-10,
+				50
+			]
+		},
+		{
+			"offsets": [
+				20,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "BF NOTE UP0",
+			"playerOffsets": [
+				-40,
+				50
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "BF NOTE DOWN0",
+			"playerOffsets": [
+				-10,
+				50
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "BF NOTE LEFT0",
+			"playerOffsets": [
+				0,
+				50
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "BF NOTE RIGHT0",
+			"playerOffsets": [
+				-10,
+				50
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/playableexGF",
+	"position": [
+		-50,
+		-80
+	],
+	"player_camera_position": [
+		100,
+		0
+	],
+	"playerposition": [
+		-130,
+		-80
+	],
+	"healthicon": "exgf",
+	"flip_x": true,
+	"healthbar_colors": [
+		100,
+		255,
+		193
+	],
+	"camera_position": [
+		50,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

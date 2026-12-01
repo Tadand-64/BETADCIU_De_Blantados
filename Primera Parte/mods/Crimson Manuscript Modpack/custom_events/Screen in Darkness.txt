@@ -1,0 +1,4 @@
+Sets Screen Darkness
+
+Value 1: Darkness Alpha
+Value 2: Duration

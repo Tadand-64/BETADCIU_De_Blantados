@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Knux Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				140,
+				-60
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				140,
+				-60
+			],
+			"name": "Knux Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				74,
+				-94
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				74,
+				-94
+			],
+			"name": "Knux Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				24,
+				50
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				24,
+				50
+			],
+			"name": "Knux Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-60
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-30,
+				-60
+			],
+			"name": "Knux Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/KnucklesEXE",
+	"position": [
+		60,
+		280
+	],
+	"playerposition": [
+		60,
+		280
+	],
+	"healthicon": "soul-knuckles",
+	"flip_x": false,
+	"healthbar_colors": [
+		102,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 1
+}

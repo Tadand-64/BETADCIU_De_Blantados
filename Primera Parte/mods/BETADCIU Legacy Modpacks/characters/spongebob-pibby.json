@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				270,
+				0
+			],
+			"playerOffsets": [
+				270,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				269,
+				-23
+			],
+			"playerOffsets": [
+				309,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				269,
+				-95
+			],
+			"playerOffsets": [
+				353,
+				-94
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				270,
+				13
+			],
+			"playerOffsets": [
+				270,
+				13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				270,
+				-1
+			],
+			"playerOffsets": [
+				270,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/spongebob-pibby",
+	"position": [
+		-20,
+		50
+	],
+	"healthicon": "spongebob-pibby",
+	"flip_x": false,
+	"healthbar_colors": [
+		235,
+		235,
+		0
+	],
+	"camera_position": [
+		350,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1.1
+}

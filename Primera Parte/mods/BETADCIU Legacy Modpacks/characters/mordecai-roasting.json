@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-227,
+				25
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "mordo up",
+			"playerOffsets": [
+				-227,
+				25
+			]
+		},
+		{
+			"offsets": [
+				-202,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "mordo down",
+			"playerOffsets": [
+				-202,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-229,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "mordo right",
+			"playerOffsets": [
+				-229,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-286,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "mordo left",
+			"playerOffsets": [
+				-286,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/mordecai_roasting",
+	"position": [
+		160,
+		110
+	],
+	"playerposition": [
+		-160,
+		110
+	],
+	"healthicon": "mordecai-roasting",
+	"flip_x": false,
+	"healthbar_colors": [
+		137,
+		141,
+		255
+	],
+	"camera_position": [
+		-200,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1.3
+}

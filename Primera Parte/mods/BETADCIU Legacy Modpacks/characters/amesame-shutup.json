@@ -1,0 +1,206 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-92,
+				-17
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "shutup",
+			"loop": false,
+			"name": "spooky shut up",
+			"playerOffsets": [
+				45,
+				-17
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				26
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "spooky UP NOTE",
+			"playerOffsets": [
+				-50,
+				31
+			]
+		},
+		{
+			"offsets": [
+				45,
+				-150
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "spooky DOWN note",
+			"playerOffsets": [
+				-20,
+				-150
+			]
+		},
+		{
+			"offsets": [
+				130,
+				-10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "note sing left",
+			"playerOffsets": [
+				45,
+				-17
+			]
+		},
+		{
+			"offsets": [
+				-92,
+				-17
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "spooky sing right",
+			"playerOffsets": [
+				-15,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				26
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "spooky UPNOTE MISS",
+			"playerOffsets": [
+				-60,
+				28
+			]
+		},
+		{
+			"offsets": [
+				50,
+				-150
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "spooky DOWNnote MISS",
+			"playerOffsets": [
+				-15,
+				-140
+			]
+		},
+		{
+			"offsets": [
+				130,
+				-10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "note singleft MISS",
+			"playerOffsets": [
+				41,
+				-25
+			]
+		},
+		{
+			"offsets": [
+				-92,
+				-17
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "spooky singright MISS",
+			"playerOffsets": [
+				-10,
+				-20
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				0,
+				2,
+				6
+			],
+			"fps": 12,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "spooky dance idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				8,
+				10,
+				12,
+				14
+			],
+			"fps": 12,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "spooky dance idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/amesame_shutup",
+	"position": [
+		-100,
+		190
+	],
+	"playerposition": [
+		10,
+		190
+	],
+	"healthicon": "gura-amelia",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		160,
+		84
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"playercamera_position": [
+		100,
+		0
+	],
+	"noteSkin": "holofunk",
+	"sing_duration": 4,
+	"scale": 1
+}

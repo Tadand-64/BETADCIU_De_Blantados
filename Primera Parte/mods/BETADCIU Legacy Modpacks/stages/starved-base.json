@@ -1,0 +1,10 @@
+{
+	"directory": "",
+	"defaultZoom": 0.85,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/exe/", ""],
+
+	"boyfriend": [310, 20],
+	"girlfriend": [600, -110],
+	"opponent": [310, -200]
+}

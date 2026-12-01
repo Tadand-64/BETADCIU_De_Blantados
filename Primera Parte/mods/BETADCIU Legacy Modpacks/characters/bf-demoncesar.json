@@ -1,0 +1,208 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "fever idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				12,
+				-4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "fever left0",
+			"playerOffsets": [
+				71,
+				6
+			]
+		},
+		{
+			"offsets": [
+				10,
+				-6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "fever left miss",
+			"playerOffsets": [
+				75,
+				7
+			]
+		},
+		{
+			"offsets": [
+				-31,
+				-80
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "fever down0",
+			"playerOffsets": [
+				28,
+				-80
+			]
+		},
+		{
+			"offsets": [
+				-31,
+				-82
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "fever down miss",
+			"playerOffsets": [
+				31,
+				-84
+			]
+		},
+		{
+			"offsets": [
+				-1,
+				12
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "fever up0",
+			"playerOffsets": [
+				-1,
+				10
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				16
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "fever up miss",
+			"playerOffsets": [
+				-10,
+				13
+			]
+		},
+		{
+			"offsets": [
+				-115,
+				4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "fever right miss",
+			"playerOffsets": [
+				-13,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				-90,
+				3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "fever right0",
+			"playerOffsets": [
+				-13,
+				-4
+			]
+		},
+		{
+			"offsets": [
+				-51,
+				-2
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "scared",
+			"loop": false,
+			"name": "fever fear",
+			"playerOffsets": [
+				-10,
+				-2
+			]
+		},
+		{
+			"offsets": [
+				-12,
+				-4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "fever hey",
+			"playerOffsets": [
+				-7,
+				-4
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "dodge",
+			"loop": false,
+			"name": "fever dodge",
+			"playerOffsets": [
+				-1,
+				-1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/demon_fever",
+	"position": [
+		-80,
+		200
+	],
+	"playerposition": [
+		40,
+		200
+	],
+	"healthicon": "bf-demoncesar",
+	"flip_x": true,
+	"healthbar_colors": [
+		227,
+		83,
+		200
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 1
+}

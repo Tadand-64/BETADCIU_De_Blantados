@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Tails Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Tails Left",
+			"playerOffsets": [
+				190,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-125
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Tails Down",
+			"playerOffsets": [
+				100,
+				-124
+			]
+		},
+		{
+			"offsets": [
+				-50,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Tails Up",
+			"playerOffsets": [
+				80,
+				50
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Tails Right",
+			"playerOffsets": [
+				5,
+				1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tails_nmi",
+	"position": [
+		30,
+		250
+	],
+	"player_camera_position": [
+		220,
+		100
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		110,
+		240
+	],
+	"healthicon": "tails-nmi",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		145,
+		25
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,17 @@
+{
+    "characters": ["warchief", "bf-kku", "gf-kyubey-atlas", "miku", "p2exe-rodentrap", "madoka", "mami-vm", "teto-player", "mighty2", "lordx-imtq", "tails-fof", "mack", "ved-blantad", "somari", "matpat-f-pixel",
+    "eeveefriend", "sarvente-alt", "pink", "nogf", "sour", "miku-new", "senpai", "monika-pixelnew", "emptygf", "jamiroquai", "jynx", "realsonic-rt", "iino-png",
+    "mario-exe-SS", "sskoopa", "kyoko", "bob-arg", "asuka-manga", "caine-d", "pomni-d", ""],
+
+    "stages": ["victory", "madoka-stage", "concert-miku", "sonicstage", "mackstage-new", "somari", "plantroom", "tcos-cafeteria", "school", "virtual-insanity", "greenhill-sl",
+    "mmexesequel", "manga", "circus"],
+
+    "images": ["backgrounds/sonic/exe/lordx/imtq/bgbluefade", "backgrounds/misc/circle_genesis", "backgrounds/sonic/exe/lordx/imtq/visualizerLines",
+    "backgrounds/impostor/victory/vic_jelq", "backgrounds/hq/madoka/misc/dot", "backgrounds/doki/home/HomeStatic", "backgrounds/misc/gameboy",
+    "backgrounds/misc/white_vignette", "backgrounds/FI/jami/jami", "backgrounds/ourple/trapped/fire", "backgrounds/sonic/exe/lordx/imtq/visualizerLines",
+    "backgrounds/hq/hud/combos/backgroundshine", "backgrounds/hq/hud/combos/magicalsparkle", "backgrounds/hq/hud/combos/divider", "backgrounds/hq/hud/combos/numbersSparrow"],
+
+    "fonts": ["mariones.ttf"],
+
+    "sounds": ["s3k-firesound", "hq/combomilestone", "hq/combobreak"]
+}

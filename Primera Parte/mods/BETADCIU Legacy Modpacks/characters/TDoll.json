@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-21,
+				189
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "TailsDoll IDLE instance 1",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				297
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "TailsDoll UP instance 1",
+			"playerOffsets": [
+				-20,
+				40
+			]
+		},
+		{
+			"offsets": [
+				-164,
+				187
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "TailsDoll RIGHT instance 1",
+			"playerOffsets": [
+				-30,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-34,
+				70
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "TailsDoll DOWN instance 1",
+			"playerOffsets": [
+				-20,
+				-40
+			]
+		},
+		{
+			"offsets": [
+				80,
+				156
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "TailsDoll LEFT instance 1",
+			"playerOffsets": [
+				0,
+				20
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Tails_Doll",
+	"position": [
+		-80,
+		120
+	],
+	"playerposition": [
+		-80,
+		120
+	],
+	"healthicon": "tdoll",
+	"flip_x": false,
+	"healthbar_colors": [
+		238,
+		154,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

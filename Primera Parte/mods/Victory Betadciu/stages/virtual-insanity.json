@@ -1,0 +1,201 @@
+{
+	"camera_boyfriend": [
+		0,
+		0
+	],
+	"_editorMeta": {
+		"boyfriend": "bf",
+		"dad": "dad",
+		"gf": "nogf"
+	},
+	"stageUI": "normal",
+	"boyfriend": [
+		770,
+		100
+	],
+	"girlfriend": [
+		275,
+		130
+	],
+	"defaultZoom": 0.8,
+	"objects": [
+		{
+			"x": -773,
+			"y": -552,
+			"scale": [
+				1.5,
+				1.5
+			],
+			"image": "backgrounds/FI/jami/virtual ground",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "ground",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -772,
+			"y": -552,
+			"scale": [
+				1.5,
+				1.5
+			],
+			"image": "backgrounds/FI/jami/light sides",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "walls",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": 465,
+			"y": 730,
+			"scale": [
+				1,
+				1
+			],
+			"image": "backgrounds/FI/jami/shadow",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "shadow_gf",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": 730,
+			"y": 750,
+			"scale": [
+				1.5,
+				1.5
+			],
+			"image": "backgrounds/FI/jami/shadow",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "shadow_boyfriend",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": 25,
+			"y": 750,
+			"scale": [
+				1.5,
+				1.5
+			],
+			"image": "backgrounds/FI/jami/shadow",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "shadow_dad",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"type": "gf"
+		},
+		{
+			"type": "dad"
+		},
+		{
+			"type": "boyfriend"
+		},
+		{
+			"x": -777,
+			"y": -551,
+			"scale": [
+				1.5,
+				1.5
+			],
+			"image": "backgrounds/FI/jami/actual light",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "lights",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		},
+		{
+			"x": -773,
+			"y": -554,
+			"scale": [
+				1.5,
+				1.5
+			],
+			"image": "backgrounds/FI/jami/blue light",
+			"flipX": false,
+			"filters": 3,
+			"color": "FFFFFF",
+			"angle": 0,
+			"name": "bluelight",
+			"antialiasing": true,
+			"flipY": false,
+			"scroll": [
+				1,
+				1
+			],
+			"alpha": 1,
+			"type": "sprite"
+		}
+	],
+	"camera_girlfriend": [
+		0,
+		0
+	],
+	"camera_speed": 1,
+	"directory": "",
+	"opponent": [
+		100,
+		100
+	],
+	"camera_opponent": [
+		0,
+		0
+	],
+	"hide_girlfriend": false
+}

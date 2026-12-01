@@ -1,0 +1,30 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="spooky_shaking.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="spooky shaking0000" x="0" y="0" width="454" height="512" pivotX="5.8" pivotY="10.2" frameX="0" frameY="-31" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0001" x="0" y="0" width="454" height="512" frameX="0" frameY="-31" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0002" x="459" y="0" width="429" height="543" frameX="-9" frameY="0" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0003" x="459" y="0" width="429" height="543" frameX="-9" frameY="0" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0004" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0005" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0006" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0007" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0008" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0009" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0010" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0011" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0012" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0013" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0014" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0015" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0016" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0017" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0018" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0019" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0020" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0021" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0022" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0023" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+	<SubTexture name="spooky shaking0024" x="893" y="0" width="437" height="533" frameX="-6" frameY="-10" frameWidth="454" frameHeight="543"/>
+</TextureAtlas>

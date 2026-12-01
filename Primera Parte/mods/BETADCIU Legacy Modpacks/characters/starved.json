@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				120,
+				-80
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				120,
+				-80
+			],
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				47,
+				140
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				47,
+				140
+			],
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				160,
+				-110
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				160,
+				-110
+			],
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				70,
+				-90
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				70,
+				-90
+			],
+			"indices": [],
+			"name": "Right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Starved",
+	"position": [
+		90,
+		140
+	],
+	"player_camera_position": [
+		-300,
+		100
+	],
+	"playerposition": [
+		90,
+		140
+	],
+	"healthicon": "starved",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		36,
+		0
+	],
+	"camera_position": [
+		-300,
+		100
+	],
+	"noteSkin": "prey-pixel",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1.3
+}

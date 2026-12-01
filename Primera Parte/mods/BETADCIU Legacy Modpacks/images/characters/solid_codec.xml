@@ -1,0 +1,116 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="solid_codec.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="solid STOP0000" x="0" y="0" width="498" height="487" pivotX="42.75" pivotY="25.1" frameX="0" frameY="-32" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0001" x="503" y="0" width="498" height="487" frameX="0" frameY="-32" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0002" x="1006" y="0" width="464" height="518" frameX="-23" frameY="0" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0003" x="1006" y="0" width="464" height="518" frameX="-23" frameY="0" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0004" x="1475" y="0" width="464" height="508" frameX="-29" frameY="-12" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0005" x="1475" y="0" width="464" height="508" frameX="-29" frameY="-12" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0006" x="1944" y="0" width="464" height="511" frameX="-29" frameY="-9" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0007" x="1944" y="0" width="464" height="511" frameX="-29" frameY="-9" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0008" x="2413" y="0" width="464" height="511" frameX="-29" frameY="-9" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid STOP0009" x="2413" y="0" width="464" height="511" frameX="-29" frameY="-9" frameWidth="498" frameHeight="520"/>
+	<SubTexture name="solid chris down note0000" x="2882" y="0" width="494" height="478" pivotX="38.9" pivotY="29.2" frameX="0" frameY="-8" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris down note0001" x="2882" y="0" width="494" height="478" frameX="0" frameY="-8" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris down note0002" x="3381" y="0" width="495" height="485" frameX="0" frameY="0" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris down note0003" x="3381" y="0" width="495" height="485" frameX="0" frameY="0" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris down note0004" x="0" y="523" width="491" height="490" frameX="-4" frameY="0" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris down note0005" x="0" y="523" width="491" height="490" frameX="-4" frameY="0" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris down note0006" x="0" y="523" width="491" height="490" frameX="-4" frameY="0" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid chris left note0000" x="496" y="523" width="483" height="500" pivotX="21.35" pivotY="39.45" frameX="0" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0001" x="496" y="523" width="483" height="500" frameX="0" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0002" x="984" y="523" width="472" height="499" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0003" x="984" y="523" width="472" height="499" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0004" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0005" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0006" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0007" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0008" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0009" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris left note0010" x="1461" y="523" width="472" height="501" frameX="-18" frameY="0" frameWidth="490" frameHeight="501"/>
+	<SubTexture name="solid chris right note0000" x="1938" y="523" width="499" height="505" pivotX="6.95" pivotY="45.8" frameX="0" frameY="-1" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solid chris right note0001" x="1938" y="523" width="499" height="505" frameX="0" frameY="-1" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solid chris right note0002" x="2442" y="523" width="488" height="509" frameX="-6" frameY="0" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solid chris right note0003" x="2442" y="523" width="488" height="509" frameX="-6" frameY="0" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solid chris right note0004" x="2935" y="523" width="490" height="508" frameX="-4" frameY="0" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solid chris right note0005" x="2935" y="523" width="490" height="508" frameX="-4" frameY="0" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solid chris up note0000" x="3430" y="523" width="452" height="579" pivotX="-2.25" pivotY="112.85" frameX="-6" frameY="0" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid chris up note0001" x="3430" y="523" width="452" height="579" frameX="-6" frameY="0" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid chris up note0002" x="0" y="1107" width="465" height="564" frameX="-2" frameY="-16" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid chris up note0003" x="0" y="1107" width="465" height="564" frameX="-2" frameY="-16" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid chris up note0004" x="470" y="1107" width="467" height="566" frameX="0" frameY="-16" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid chris up note0005" x="470" y="1107" width="467" height="566" frameX="0" frameY="-16" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid chris up note0006" x="470" y="1107" width="467" height="566" frameX="0" frameY="-16" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid down miss0000" x="2882" y="0" width="494" height="478" pivotX="38.9" pivotY="29.2" frameX="0" frameY="-12" frameWidth="495" frameHeight="490"/>
+	<SubTexture name="solid down miss0001" x="942" y="1107" width="485" height="493" frameX="-9" frameY="0" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0002" x="942" y="1107" width="485" height="493" frameX="-9" frameY="0" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0003" x="1432" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0004" x="1432" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0005" x="1927" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0006" x="1927" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0007" x="1432" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0008" x="1432" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0009" x="1927" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0010" x="1927" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid down miss0011" x="1432" y="1107" width="490" height="489" frameX="-6" frameY="-4" frameWidth="496" frameHeight="493"/>
+	<SubTexture name="solid idle0000" x="2422" y="1107" width="480" height="489" pivotX="30.75" pivotY="1.7" frameX="-3" frameY="-10" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0001" x="2422" y="1107" width="480" height="489" frameX="-3" frameY="-10" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0002" x="2907" y="1107" width="482" height="499" frameX="0" frameY="-5" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0003" x="2907" y="1107" width="482" height="499" frameX="0" frameY="-5" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0004" x="3394" y="1107" width="472" height="502" frameX="-9" frameY="0" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0005" x="3394" y="1107" width="472" height="502" frameX="-9" frameY="0" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0006" x="0" y="1678" width="472" height="499" frameX="-9" frameY="-2" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0007" x="0" y="1678" width="472" height="499" frameX="-9" frameY="-2" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0008" x="477" y="1678" width="472" height="498" frameX="-9" frameY="-3" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0009" x="477" y="1678" width="472" height="498" frameX="-9" frameY="-3" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0010" x="954" y="1678" width="472" height="500" frameX="-9" frameY="-1" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0011" x="954" y="1678" width="472" height="500" frameX="-9" frameY="-1" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0012" x="477" y="1678" width="472" height="498" frameX="-9" frameY="-3" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid idle0013" x="477" y="1678" width="472" height="498" frameX="-9" frameY="-3" frameWidth="483" frameHeight="504"/>
+	<SubTexture name="solid up miss0000" x="3430" y="523" width="452" height="579" pivotX="-2.25" pivotY="112.85" frameX="-13" frameY="0" frameWidth="467" frameHeight="582"/>
+	<SubTexture name="solid up miss0001" x="1431" y="1678" width="478" height="581" frameX="0" frameY="-4" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0002" x="1431" y="1678" width="478" height="581" frameX="0" frameY="-4" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0003" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0004" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0005" x="2392" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0006" x="2392" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0007" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0008" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0009" x="2392" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0010" x="2392" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0011" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0012" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0013" x="2392" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0014" x="2392" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0015" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solid up miss0016" x="1914" y="1678" width="473" height="586" frameX="-4" frameY="0" frameWidth="478" frameHeight="586"/>
+	<SubTexture name="solidmissleft0000" x="2870" y="1678" width="483" height="501" pivotX="14.3" pivotY="29" frameX="0" frameY="-39" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0001" x="3358" y="1678" width="477" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0002" x="3358" y="1678" width="477" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0003" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0004" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0005" x="480" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0006" x="480" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0007" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0008" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0009" x="480" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0010" x="480" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0011" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0012" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0013" x="480" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0014" x="480" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0015" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissleft0016" x="0" y="2269" width="475" height="540" frameX="-14" frameY="0" frameWidth="491" frameHeight="540"/>
+	<SubTexture name="solidmissrighth0000" x="1938" y="523" width="499" height="505" pivotX="6.95" pivotY="45.8" frameX="0" frameY="-38" frameWidth="499" frameHeight="509"/>
+	<SubTexture name="solidmissrighth0001" x="960" y="2269" width="489" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0002" x="1454" y="2269" width="489" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0003" x="1948" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0004" x="2446" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0005" x="2446" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0006" x="1948" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0007" x="1948" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0008" x="2446" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+	<SubTexture name="solidmissrighth0009" x="2446" y="2269" width="493" height="546" frameX="-4" frameY="0" frameWidth="500" frameHeight="546"/>
+</TextureAtlas>

@@ -1,0 +1,220 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Sonic idle dance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				51,
+				-25
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				99,
+				-25
+			],
+			"name": "Sonic up note0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-25
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				73,
+				-25
+			],
+			"name": "Sonic down note0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				48,
+				-26
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				102,
+				-24
+			],
+			"name": "Sonic up note miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-40
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				62,
+				-45
+			],
+			"name": "Sonic down note miss",
+			"indices": []
+		},
+		{
+			"offsets": [
+				190,
+				-410
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "firstDeath",
+			"indices": [],
+			"name": "Sonic Game over",
+			"playerOffsets": [
+				240,
+				-407
+			]
+		},
+		{
+			"offsets": [
+				191,
+				-350
+			],
+			"loop": false,
+			"fps": 0,
+			"anim": "deathLoop",
+			"indices": [],
+			"name": "Sonic dies of lung cancer",
+			"playerOffsets": [
+				238,
+				-349
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-60,
+				-33
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				18,
+				9
+			],
+			"name": "Sonic right note miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				9
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				170,
+				-33
+			],
+			"name": "Sonic left note miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-68,
+				-30
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				11,
+				4
+			],
+			"name": "Sonic right note0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				6
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				228,
+				-31
+			],
+			"name": "Sonic left note0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				190,
+				-410
+			],
+			"anim": "deathConfirm",
+			"fps": 0,
+			"playerOffsets": [
+				238,
+				-409
+			],
+			"name": "Sonic Game over",
+			"indices": [
+				55,
+				56,
+				57,
+				58,
+				59,
+				60
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sonic_m",
+	"position": [
+		0,
+		80
+	],
+	"player_camera_position": [
+		340,
+		230
+	],
+	"playerposition": [
+		60,
+		80
+	],
+	"healthicon": "sonic-m",
+	"flip_x": false,
+	"healthbar_colors": [
+		2,
+		112,
+		232
+	],
+	"camera_position": [
+		-170,
+		230
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

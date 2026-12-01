@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="dorkly_assets.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dorkly down0000" x="0" y="0" width="450" height="459" pivotX="0" pivotY="0"/>
+	<SubTexture name="dorkly down0001" x="0" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0002" x="455" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0003" x="455" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0004" x="910" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0005" x="910" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0006" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0007" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0008" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0009" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0010" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0011" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0012" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly down0013" x="1365" y="0" width="450" height="459"/>
+	<SubTexture name="dorkly idle0000" x="1820" y="0" width="370" height="475" pivotX="0" pivotY="0"/>
+	<SubTexture name="dorkly idle0001" x="1820" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0002" x="2195" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0003" x="2195" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0004" x="2570" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0005" x="2570" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0006" x="2945" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0007" x="2945" y="0" width="370" height="475"/>
+	<SubTexture name="dorkly idle0008" x="0" y="480" width="370" height="475"/>
+	<SubTexture name="dorkly idle0009" x="0" y="480" width="370" height="475"/>
+	<SubTexture name="dorkly idle0010" x="0" y="480" width="370" height="475"/>
+	<SubTexture name="dorkly idle0011" x="0" y="480" width="370" height="475"/>
+	<SubTexture name="dorkly idle0012" x="0" y="480" width="370" height="475"/>
+	<SubTexture name="dorkly idle0013" x="0" y="480" width="370" height="475"/>
+	<SubTexture name="dorkly left0000" x="375" y="480" width="424" height="448" pivotX="0" pivotY="0"/>
+	<SubTexture name="dorkly left0001" x="375" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0002" x="804" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0003" x="804" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0004" x="1233" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0005" x="1233" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0006" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0007" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0008" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0009" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0010" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0011" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0012" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly left0013" x="1662" y="480" width="424" height="448"/>
+	<SubTexture name="dorkly right0000" x="2091" y="480" width="442" height="469" pivotX="0" pivotY="0"/>
+	<SubTexture name="dorkly right0001" x="2091" y="480" width="442" height="469"/>
+	<SubTexture name="dorkly right0002" x="2538" y="480" width="442" height="469"/>
+	<SubTexture name="dorkly right0003" x="2538" y="480" width="442" height="469"/>
+	<SubTexture name="dorkly right0004" x="0" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0005" x="0" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0006" x="447" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0007" x="447" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0008" x="894" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0009" x="894" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0010" x="894" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0011" x="894" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0012" x="894" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly right0013" x="894" y="960" width="442" height="469"/>
+	<SubTexture name="dorkly up0000" x="1341" y="960" width="458" height="520" pivotX="0" pivotY="0"/>
+	<SubTexture name="dorkly up0001" x="1341" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0002" x="1804" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0003" x="1804" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0004" x="2267" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0005" x="2267" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0006" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0007" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0008" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0009" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0010" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0011" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0012" x="2730" y="960" width="458" height="520"/>
+	<SubTexture name="dorkly up0013" x="2730" y="960" width="458" height="520"/>
+</TextureAtlas>

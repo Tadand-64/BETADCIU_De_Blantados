@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "IDLE",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				175,
+				15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "UP",
+			"playerOffsets": [
+				283,
+				14
+			]
+		},
+		{
+			"offsets": [
+				77,
+				-12
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "RIGHT",
+			"playerOffsets": [
+				160,
+				-15
+			]
+		},
+		{
+			"offsets": [
+				60,
+				-42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "DOWN",
+			"playerOffsets": [
+				110,
+				-42
+			]
+		},
+		{
+			"offsets": [
+				40,
+				-15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "LEFT",
+			"playerOffsets": [
+				284,
+				-12
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Holy Mami",
+	"position": [
+		-300,
+		-170
+	],
+	"playerposition": [
+		-160,
+		-170
+	],
+	"healthicon": "mami-vm-holy",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		241,
+		150
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-80,
+				110
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "laugh",
+			"indices": [],
+			"name": "exe Laugh",
+			"playerOffsets": [
+				-80,
+				110
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "exe Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-90,
+				70
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "exe Up",
+			"indices": [],
+			"playerOffsets": [
+				-40,
+				70
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-20,
+				30
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "exe Left",
+			"indices": [],
+			"playerOffsets": [
+				60,
+				0
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-50,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "exe Right",
+			"indices": [],
+			"playerOffsets": [
+				-150,
+				30
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-130,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "exe Down",
+			"indices": [],
+			"playerOffsets": [
+				-20,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/exe_cys_2",
+	"position": [
+		-90,
+		290
+	],
+	"player_camera_position": [
+		140,
+		5
+	],
+	"playerposition": [
+		-140,
+		290
+	],
+	"healthicon": "exe-cys-2",
+	"flip_x": false,
+	"healthbar_colors": [
+		40,
+		0,
+		115
+	],
+	"camera_position": [
+		260,
+		5
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 0.9
+}

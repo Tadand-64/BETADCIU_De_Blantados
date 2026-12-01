@@ -1,0 +1,203 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "starved idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-60
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-60
+			],
+			"name": "starved down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				108
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				108
+			],
+			"name": "starved up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-24,
+				12
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-24,
+				-12
+			],
+			"name": "starved right",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-24,
+				12
+			],
+			"anim": "singRIGHT-loop",
+			"fps": 24,
+			"playerOffsets": [
+				-24,
+				-12
+			],
+			"name": "starved right",
+			"indices": [
+				15,
+				16,
+				17,
+				18
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				24,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				24,
+				0
+			],
+			"name": "starved left",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				24,
+				0
+			],
+			"anim": "singLEFT-loop",
+			"fps": 24,
+			"playerOffsets": [
+				24,
+				0
+			],
+			"name": "starved left",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				108
+			],
+			"anim": "singUP-loop",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				108
+			],
+			"name": "starved up",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				-48
+			],
+			"anim": "singDOWN-loop",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-60
+			],
+			"name": "starved down",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			]
+		},
+		{
+			"offsets": [
+				0,
+				48
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "dialogue",
+			"playerOffsets": [
+				0,
+				48
+			],
+			"indices": [],
+			"name": "starved dialogue"
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/starved_sheet",
+	"position": [
+		170,
+		230
+	],
+	"player_camera_position": [
+		720,
+		-360
+	],
+	"playerposition": [
+		210,
+		230
+	],
+	"healthicon": "starved-pixel",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		36,
+		0
+	],
+	"camera_position": [
+		-60,
+		-360
+	],
+	"noteSkin": "",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 12
+}

@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="notes.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="noteDown0000" x="0" y="0" width="172" height="154" pivotX="10" pivotY="0"/>
+	<SubTexture name="noteDown0001" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0002" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0003" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0004" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0005" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0006" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0007" x="0" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0008" x="174" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0009" x="348" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0010" x="348" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0011" x="348" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0012" x="348" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0013" x="522" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0014" x="696" y="0" width="172" height="154"/>
+	<SubTexture name="noteDown0015" x="0" y="156" width="172" height="154"/>
+	<SubTexture name="noteDown0016" x="0" y="156" width="172" height="154"/>
+	<SubTexture name="noteDown0017" x="0" y="156" width="172" height="154"/>
+	<SubTexture name="noteDown0018" x="0" y="156" width="172" height="154"/>
+	<SubTexture name="noteDown0019" x="174" y="156" width="172" height="154"/>
+	<SubTexture name="noteLeft0000" x="348" y="156" width="172" height="157" pivotX="8.1" pivotY="0"/>
+	<SubTexture name="noteLeft0001" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0002" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0003" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0004" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0005" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0006" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0007" x="348" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0008" x="522" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0009" x="696" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0010" x="696" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0011" x="696" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0012" x="696" y="156" width="172" height="157"/>
+	<SubTexture name="noteLeft0013" x="0" y="315" width="172" height="157"/>
+	<SubTexture name="noteLeft0014" x="174" y="315" width="172" height="157"/>
+	<SubTexture name="noteLeft0015" x="348" y="315" width="172" height="157"/>
+	<SubTexture name="noteLeft0016" x="348" y="315" width="172" height="157"/>
+	<SubTexture name="noteLeft0017" x="348" y="315" width="172" height="157"/>
+	<SubTexture name="noteLeft0018" x="348" y="315" width="172" height="157"/>
+	<SubTexture name="noteLeft0019" x="522" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0000" x="696" y="315" width="172" height="157" pivotX="13.05" pivotY="0"/>
+	<SubTexture name="noteRight0001" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0002" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0003" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0004" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0005" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0006" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0007" x="696" y="315" width="172" height="157"/>
+	<SubTexture name="noteRight0008" x="0" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0009" x="174" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0010" x="174" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0011" x="174" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0012" x="174" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0013" x="348" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0014" x="522" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0015" x="696" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0016" x="696" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0017" x="696" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0018" x="696" y="474" width="172" height="157"/>
+	<SubTexture name="noteRight0019" x="0" y="633" width="172" height="157"/>
+	<SubTexture name="noteUp0000" x="174" y="633" width="172" height="155" pivotX="6.15" pivotY="1.85"/>
+	<SubTexture name="noteUp0001" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0002" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0003" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0004" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0005" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0006" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0007" x="174" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0008" x="348" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0009" x="522" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0010" x="522" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0011" x="522" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0012" x="522" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0013" x="696" y="633" width="172" height="155"/>
+	<SubTexture name="noteUp0014" x="0" y="792" width="172" height="155"/>
+	<SubTexture name="noteUp0015" x="174" y="792" width="172" height="155"/>
+	<SubTexture name="noteUp0016" x="174" y="792" width="172" height="155"/>
+	<SubTexture name="noteUp0017" x="174" y="792" width="172" height="155"/>
+	<SubTexture name="noteUp0018" x="174" y="792" width="172" height="155"/>
+	<SubTexture name="noteUp0019" x="348" y="792" width="172" height="155"/>
+</TextureAtlas>

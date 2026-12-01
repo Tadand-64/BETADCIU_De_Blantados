@@ -1,0 +1,178 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "BF idle dance",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				30,
+				29
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "BF NOTE UP0",
+			"playerOffsets": [
+				-20,
+				29
+			]
+		},
+		{
+			"offsets": [
+				-6,
+				-52
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "BF NOTE DOWN0",
+			"playerOffsets": [
+				24,
+				-52
+			]
+		},
+		{
+			"offsets": [
+				33,
+				27
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "BF NOTE UP MISS",
+			"playerOffsets": [
+				-21,
+				27
+			]
+		},
+		{
+			"offsets": [
+				-5,
+				-30
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "BF NOTE DOWN MISS",
+			"playerOffsets": [
+				24,
+				-29
+			]
+		},
+		{
+			"offsets": [
+				31,
+				-4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "BF NOTE LEFT0",
+			"playerOffsets": [
+				0,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-25,
+				-12
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "BF NOTE RIGHT0",
+			"playerOffsets": [
+				-19,
+				-2
+			]
+		},
+		{
+			"offsets": [
+				30,
+				8
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "BF NOTE LEFT MISS",
+			"playerOffsets": [
+				-2,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				-24,
+				-6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "BF NOTE RIGHT MISS",
+			"playerOffsets": [
+				-23,
+				12
+			]
+		},
+		{
+			"offsets": [
+				-11,
+				-1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "BF HEY",
+			"playerOffsets": [
+				-11,
+				-1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ALOE",
+	"noteSkin": "holofunk",
+	"position": [
+		0,
+		330
+	],
+	"playerposition": [
+		30,
+		330
+	],
+	"healthicon": "bf-aloe",
+	"flip_x": true,
+	"healthbar_colors": [
+		239,
+		113,
+		177
+	],
+	"camera_position": [
+		50,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="PumpBeforeChristmas.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="PumpSpookyBeforeChristmas0000" x="0" y="0" width="294" height="449" pivotX="135.2" pivotY="279.8" frameX="-38" frameY="0" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0001" x="0" y="0" width="294" height="449" frameX="-38" frameY="0" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0002" x="299" y="0" width="296" height="432" frameX="-24" frameY="-17" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0003" x="600" y="0" width="272" height="432" frameX="-30" frameY="-17" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0004" x="877" y="0" width="319" height="336" frameX="0" frameY="-121" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0005" x="877" y="0" width="319" height="336" frameX="0" frameY="-121" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0006" x="1201" y="0" width="302" height="354" frameX="-10" frameY="-104" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0007" x="1201" y="0" width="302" height="354" frameX="-10" frameY="-104" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0008" x="0" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0009" x="0" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0010" x="311" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0011" x="311" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0012" x="622" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0013" x="622" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0014" x="933" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0015" x="933" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0016" x="0" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0017" x="0" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0018" x="311" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0019" x="311" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0020" x="1244" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0021" x="1244" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0022" x="0" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0023" x="0" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0024" x="311" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0025" x="311" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0026" x="622" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0027" x="622" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0028" x="933" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0029" x="933" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0030" x="1244" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0031" x="1244" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0032" x="0" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0033" x="0" y="454" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0034" x="0" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0035" x="0" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0036" x="933" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0037" x="933" y="809" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0038" x="311" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0039" x="311" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0040" x="622" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0041" x="622" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0042" x="933" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0043" x="933" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0044" x="1244" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0045" x="1244" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0046" x="933" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+	<SubTexture name="PumpSpookyBeforeChristmas0047" x="933" y="1164" width="306" height="350" frameX="-10" frameY="-108" frameWidth="332" frameHeight="458"/>
+</TextureAtlas>

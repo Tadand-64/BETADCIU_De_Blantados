@@ -1,0 +1,208 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Void Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-47,
+				24
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Void Up Note Chill",
+			"playerOffsets": [
+				-87,
+				24
+			]
+		},
+		{
+			"offsets": [
+				-31,
+				-29
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Void Down Note Chill",
+			"playerOffsets": [
+				-31,
+				-29
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				16
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Void Left Note Chill",
+			"playerOffsets": [
+				0,
+				-34
+			]
+		},
+		{
+			"offsets": [
+				26,
+				-30
+			],
+			"indices": [],
+			"fps": 26,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Void Right Note Chill",
+			"playerOffsets": [
+				-54,
+				10
+			]
+		},
+		{
+			"offsets": [
+				-47,
+				56
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "Void Up Note Hype",
+			"playerOffsets": [
+				-47,
+				56
+			]
+		},
+		{
+			"offsets": [
+				-30,
+				-27
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "Void Down Note Hype",
+			"playerOffsets": [
+				-30,
+				-27
+			]
+		},
+		{
+			"offsets": [
+				-120,
+				15
+			],
+			"indices": [],
+			"fps": 20,
+			"anim": "singLEFT-alt",
+			"loop": false,
+			"name": "Void Left Note Hype",
+			"playerOffsets": [
+				10,
+				-15
+			]
+		},
+		{
+			"offsets": [
+				22,
+				-45
+			],
+			"indices": [],
+			"fps": 26,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "Void Right Note Hype",
+			"playerOffsets": [
+				-28,
+				4
+			]
+		},
+		{
+			"offsets": [
+				-170,
+				-55
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "wink",
+			"loop": false,
+			"name": "Void Wink",
+			"playerOffsets": [
+				40,
+				-55
+			]
+		},
+		{
+			"offsets": [
+				-170,
+				-55
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "seethe",
+			"loop": false,
+			"name": "Void Seethe",
+			"playerOffsets": [
+				40,
+				-55
+			]
+		},
+		{
+			"offsets": [
+				-170,
+				-55
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "sickintro",
+			"loop": false,
+			"name": "Void Intro",
+			"playerOffsets": [
+				40,
+				-55
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/void_assets",
+	"position": [
+		-340,
+		-30
+	],
+	"playerposition": [
+		-140,
+		-30
+	],
+	"healthicon": "void",
+	"flip_x": false,
+	"healthbar_colors": [
+		86,
+		0,
+		107
+	],
+	"camera_position": [
+		0,
+		50
+	],
+	"noteSkin": "void",
+	"sing_duration": 4,
+	"scale": 1
+}

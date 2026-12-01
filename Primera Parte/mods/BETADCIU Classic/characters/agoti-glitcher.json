@@ -1,0 +1,102 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "Angry_Agoti_Idle",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singLEFT",
+			"name": "Angry_Agoti_Left",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singDOWN",
+			"name": "Angry_Agoti_Down",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singUP",
+			"name": "Angry_Agoti_Up",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"anim": "singRIGHT",
+			"name": "Angry_Agoti_Right",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/AGOTI-GLITCHER",
+	"position": [
+		0,
+		-72
+	],
+	"playerposition": [
+		0,
+		-72
+	],
+	"healthicon": "agoti",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

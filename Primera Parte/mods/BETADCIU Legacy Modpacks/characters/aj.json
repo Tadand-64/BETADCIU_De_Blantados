@@ -1,0 +1,243 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "BF idle dance",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				123,
+				-5
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "BF NOTE LEFT0",
+			"indices": [],
+			"playerOffsets": [
+				5,
+				-5
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-25,
+				-26
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "BF NOTE DOWN0",
+			"indices": [],
+			"playerOffsets": [
+				23,
+				-26
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				36,
+				6
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "BF NOTE UP0",
+			"indices": [],
+			"playerOffsets": [
+				11,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				-4
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "BF NOTE RIGHT0",
+			"indices": [],
+			"playerOffsets": [
+				-27,
+				-4
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				122,
+				-4
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "BF NOTE LEFT MISS",
+			"indices": [],
+			"playerOffsets": [
+				-1,
+				-4
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-31,
+				-30
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "BF NOTE DOWN MISS",
+			"indices": [],
+			"playerOffsets": [
+				26,
+				-30
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				38,
+				7
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "BF NOTE UP MISS",
+			"indices": [],
+			"playerOffsets": [
+				6,
+				7
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				-7
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "BF NOTE RIGHT MISS",
+			"indices": [],
+			"playerOffsets": [
+				-29,
+				-5
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				3
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "BF HEY",
+			"indices": [],
+			"playerOffsets": [
+				-6,
+				3
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-17,
+				32
+			],
+			"anim": "scared",
+			"fps": 24,
+			"name": "BF idle shaking",
+			"indices": [],
+			"playerOffsets": [
+				-7,
+				32
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-21,
+				33
+			],
+			"anim": "firstDeath",
+			"fps": 24,
+			"name": "BF dies",
+			"indices": [],
+			"playerOffsets": [
+				9,
+				33
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-22,
+				-493
+			],
+			"anim": "deathLoop",
+			"fps": 24,
+			"name": "BF Dead Loop",
+			"indices": [],
+			"playerOffsets": [
+				-2,
+				-493
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-22,
+				-493
+			],
+			"anim": "deathConfirm",
+			"fps": 24,
+			"name": "BF Dead confirm",
+			"indices": [],
+			"playerOffsets": [
+				-2,
+				-493
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/AJ",
+	"position": [
+		80,
+		190
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		80,
+		190
+	],
+	"healthicon": "aj",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		56,
+		109
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

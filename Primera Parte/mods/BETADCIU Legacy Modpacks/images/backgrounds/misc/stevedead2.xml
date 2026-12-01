@@ -1,0 +1,29 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="stevedead2.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="PICO ARRIVES PART 10000" x="0" y="0" width="649" height="567" pivotX="701.55" pivotY="-511"/>
+	<SubTexture name="PICO ARRIVES PART 10001" x="654" y="0" width="649" height="567"/>
+	<SubTexture name="PICO ARRIVES PART 10002" x="1308" y="0" width="649" height="565" frameX="0" frameY="-2" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10003" x="0" y="572" width="649" height="565" frameX="0" frameY="-2" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10004" x="654" y="572" width="649" height="546" frameX="0" frameY="-21" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10005" x="654" y="572" width="649" height="546" frameX="0" frameY="-21" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10006" x="1308" y="572" width="649" height="494" frameX="0" frameY="-73" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10007" x="0" y="1142" width="649" height="494" frameX="0" frameY="-73" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10008" x="654" y="1142" width="649" height="420" frameX="0" frameY="-147" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10009" x="1308" y="1142" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10010" x="1308" y="1142" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10011" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10012" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10013" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10014" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10015" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10016" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10017" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10018" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10019" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10020" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10021" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10022" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+	<SubTexture name="PICO ARRIVES PART 10023" x="0" y="1641" width="649" height="353" frameX="0" frameY="-214" frameWidth="649" frameHeight="567"/>
+</TextureAtlas>

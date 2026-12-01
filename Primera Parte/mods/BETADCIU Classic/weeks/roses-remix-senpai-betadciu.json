@@ -1,0 +1,26 @@
+{
+	"storyName": "Roses Remix Senpai",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Easy, Normal, Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"songs": [
+		[
+			"Roses Remix Senpai",
+			"senpai-angry-pixel",
+			[
+				161,
+				161,
+				161
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Roses Remix Senpai"
+}

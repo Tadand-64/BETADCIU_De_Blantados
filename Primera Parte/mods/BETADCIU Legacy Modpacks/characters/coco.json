@@ -1,0 +1,163 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				15
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				15
+			],
+			"name": "Mom Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				38,
+				52
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-61,
+				52
+			],
+			"name": "Mom Up Pose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				-190
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				60,
+				-190
+			],
+			"name": "MOM DOWN POSE",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				87,
+				-38
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				80,
+				-62
+			],
+			"name": "Mom Left Pose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				28,
+				-63
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				110,
+				-38
+			],
+			"name": "Mom Pose Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				38,
+				52
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"playerOffsets": [
+				-61,
+				52
+			],
+			"name": "Coco Laugh Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				-190
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"playerOffsets": [
+				60,
+				-190
+			],
+			"name": "Coco Laugh Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				56,
+				-38
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"playerOffsets": [
+				80,
+				-62
+			],
+			"name": "Coco Laugh Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				27,
+				-62
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"playerOffsets": [
+				110,
+				-38
+			],
+			"name": "Coco Laugh Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Coco_Assets",
+	"position": [
+		0,
+		-50
+	],
+	"playerposition": [
+		10,
+		-50
+	],
+	"healthicon": "coco",
+	"flip_x": false,
+	"healthbar_colors": [
+		230,
+		122,
+		52
+	],
+	"camera_position": [
+		50,
+		50
+	],
+	"noteSkin": "holofunk",
+	"sing_duration": 4,
+	"scale": 1
+}

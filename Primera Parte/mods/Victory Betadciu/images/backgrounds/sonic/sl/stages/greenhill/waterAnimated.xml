@@ -1,0 +1,48 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="waterAnimated.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Bitmap 23-1-1-1-1-1-1-1-1.png" x="0" y="0" width="1240" height="480" pivotX="0" pivotY="0"/>
+	<SubTexture name="greenHillWater0000" x="1242" y="0" width="2294" height="572" pivotX="836.3" pivotY="56.95"/>
+	<SubTexture name="greenHillWater0001" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0002" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0003" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0004" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0005" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0006" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0007" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0008" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0009" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0010" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0011" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0012" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0013" x="1242" y="0" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0014" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0015" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0016" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0017" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0018" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0019" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0020" x="0" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0021" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0022" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0023" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0024" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0025" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0026" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0027" x="2296" y="574" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0028" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0029" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0030" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0031" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0032" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0033" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0034" x="0" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0035" x="2296" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0036" x="2296" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0037" x="2296" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0038" x="2296" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0039" x="2296" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0040" x="2296" y="1148" width="2294" height="572"/>
+	<SubTexture name="greenHillWater0041" x="2296" y="1148" width="2294" height="572"/>
+</TextureAtlas>

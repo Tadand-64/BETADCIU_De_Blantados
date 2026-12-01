@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-211, -250],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [-209, -256],
+			"name": "Jinx Idle instancia ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-167, -554],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [-216, -533],
+			"name": "Jinx Down instancia ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-485, -282],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [-130, -287],
+			"name": "Jinx Up instancia ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-291, -202],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [-107, -217],
+			"name": "Jinx Right instancia ",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [102, -124],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [-413, -147],
+			"name": "Jinx Left instancia ",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/new-jinxarcane",
+	"position": [-570, -460],
+	"player_camera_position": [-150, 450],
+	"playerposition": [
+		-570,
+		-460
+	],
+	"healthicon": "spirit",
+	"flip_x": true,
+	"healthbar_colors": [115, 60, 110],
+	"camera_position": [-150, 450],
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 0.9,
+	"_editor_isPlayer": true
+}

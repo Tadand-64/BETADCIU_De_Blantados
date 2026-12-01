@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "JimIdle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "popin",
+			"indices": [],
+			"name": "JimPopIn",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-66,
+				1
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "JimUp",
+			"playerOffsets": [
+				-66,
+				1
+			]
+		},
+		{
+			"offsets": [
+				-88,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "JimDown",
+			"playerOffsets": [
+				-150,
+				-5
+			]
+		},
+		{
+			"offsets": [
+				-90,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "JimLeft",
+			"playerOffsets": [
+				-80,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-131,
+				2
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "JimRight",
+			"playerOffsets": [
+				-71,
+				-18
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "what",
+			"indices": [],
+			"name": "JimWhat",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/jimunwell",
+	"position": [
+		-160,
+		90
+	],
+	"playerposition": [
+		-160,
+		90
+	],
+	"healthicon": "jimunwell",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		-100,
+		-120
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 2
+}

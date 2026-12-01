@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "demo charge run"
+		},
+		{
+			"offsets": [
+				150,
+				-173
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "demo charge left"
+		},
+		{
+			"offsets": [
+				-110,
+				-90
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "demo charge right"
+		},
+		{
+			"offsets": [
+				110,
+				-160
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "demo charge down"
+		},
+		{
+			"offsets": [
+				-65,
+				-55
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "demo charge up"
+		},
+		{
+			"offsets": [
+				10,
+				-70
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "laugh",
+			"loop": false,
+			"name": "demo charge laugh"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/demoman-run",
+	"position": [
+		-150,
+		80
+	],
+	"healthicon": "demoman2",
+	"flip_x": false,
+	"healthbar_colors": [
+		36,
+		132,
+		235
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

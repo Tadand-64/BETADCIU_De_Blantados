@@ -1,0 +1,11 @@
+{
+	"directory": "",
+	"defaultZoom": 0.85,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/ourple/", ""],
+	"countdownAssets": ["ui//ourple/ready", "ui/ourple/set", "ui/ourple/go"],
+
+	"boyfriend": [870, 100],
+	"girlfriend": [300, 80],
+	"opponent": [10, 100]
+}

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Zanta Assets.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="zanta down0000" x="0" y="0" width="571" height="490" pivotX="163.95" pivotY="19.55"/>
+	<SubTexture name="zanta idle0000" x="576" y="0" width="581" height="525" pivotX="168.4" pivotY="83.25"/>
+	<SubTexture name="zanta left0000" x="1162" y="0" width="552" height="524" pivotX="133.2" pivotY="84.7"/>
+	<SubTexture name="zanta right0000" x="1719" y="0" width="524" height="534" pivotX="111.45" pivotY="88.25"/>
+	<SubTexture name="zanta up0000" x="2248" y="0" width="516" height="548" pivotX="128" pivotY="132.1"/>
+</TextureAtlas>

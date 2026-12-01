@@ -1,0 +1,139 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				175,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				189,
+				0
+			],
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				-2
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-42,
+				0
+			],
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				12,
+				0
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-30,
+				0
+			],
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-112,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-199,
+				0
+			],
+			"name": "right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				64,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft",
+			"playerOffsets": [
+				-131,
+				0
+			],
+			"indices": [],
+			"name": "dance left"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "dance right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				35,
+				0
+			],
+			"anim": "welcome",
+			"fps": 24,
+			"playerOffsets": [
+				-35,
+				0
+			],
+			"name": "hi",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/phone_db",
+	"position": [
+		140,
+		210
+	],
+	"player_camera_position": [
+		-430,
+		-60
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		90,
+		210
+	],
+	"healthicon": "phone-guy-v",
+	"flip_x": false,
+	"healthbar_colors": [
+		159,
+		43,
+		54
+	],
+	"camera_position": [
+		-50,
+		-100
+	],
+	"noteSkin": "vloo",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 2
+}

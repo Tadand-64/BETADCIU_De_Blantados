@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				16,
+				-192
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "mat down",
+			"indices": [],
+			"playerOffsets": [
+				36,
+				-192
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-188
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "mat up",
+			"indices": [],
+			"playerOffsets": [
+				10,
+				-188
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-185
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "mat right",
+			"indices": [],
+			"playerOffsets": [
+				-20,
+				-185
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				19,
+				-185
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "mat left",
+			"indices": [],
+			"playerOffsets": [
+				39,
+				-185
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				-186
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "mat idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				-186
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/mat_pat",
+	"position": [
+		-190,
+		-240
+	],
+	"playerposition": [
+		-190,
+		-240
+	],
+	"healthicon": "matpat-jat",
+	"flip_x": false,
+	"healthbar_colors": [
+		150,
+		209,
+		98
+	],
+	"camera_position": [
+		-50,
+		230
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 1.05
+}

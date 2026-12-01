@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				71,
+				73
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Chika Left"
+		},
+		{
+			"offsets": [
+				49,
+				28
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Chika Right"
+		},
+		{
+			"offsets": [
+				-42,
+				-85
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Chika Down"
+		},
+		{
+			"offsets": [
+				29,
+				30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Chika Idle"
+		},
+		{
+			"offsets": [
+				-11,
+				95
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Chika Up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Chika",
+	"position": [
+		0,
+		170
+	],
+	"healthicon": "chika",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		189,
+		201
+	],
+	"camera_position": [
+		225,
+		25
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

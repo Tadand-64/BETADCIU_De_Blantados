@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="UnloadedNeneSpeaker.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="NeneDown0000" x="0" y="0" width="483" height="390" pivotX="103.8" pivotY="-57.5" frameX="0" frameY="-11" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0001" x="0" y="0" width="483" height="390" frameX="0" frameY="-11" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0002" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0003" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0004" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0005" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0006" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0007" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0008" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0009" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0010" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0011" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneDown0012" x="488" y="0" width="485" height="402" frameX="-7" frameY="0" frameWidth="492" frameHeight="402"/>
+	<SubTexture name="NeneIdle0000" x="978" y="0" width="520" height="401" pivotX="131.65" pivotY="-57.4" frameX="0" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0001" x="978" y="0" width="520" height="401" frameX="0" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0002" x="1503" y="0" width="519" height="396" frameX="-1" frameY="-5" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0003" x="1503" y="0" width="519" height="396" frameX="-1" frameY="-5" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0004" x="0" y="407" width="504" height="398" frameX="-16" frameY="-4" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0005" x="0" y="407" width="504" height="398" frameX="-16" frameY="-4" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0006" x="509" y="407" width="494" height="400" frameX="-26" frameY="-2" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0007" x="509" y="407" width="494" height="400" frameX="-26" frameY="-2" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0008" x="1008" y="407" width="485" height="402" frameX="-35" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0009" x="1008" y="407" width="485" height="402" frameX="-35" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0010" x="1008" y="407" width="485" height="402" frameX="-35" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0011" x="1008" y="407" width="485" height="402" frameX="-35" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneIdle0012" x="1008" y="407" width="485" height="402" frameX="-35" frameY="0" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0000" x="0" y="814" width="566" height="370" pivotX="216.7" pivotY="244.1" frameX="0" frameY="-67" frameWidth="566" frameHeight="437"/>
+	<SubTexture name="NeneLanding0001" x="0" y="814" width="566" height="370" frameX="0" frameY="-67" frameWidth="566" frameHeight="437"/>
+	<SubTexture name="NeneLanding0002" x="571" y="814" width="489" height="437" frameX="-39" frameY="0" frameWidth="566" frameHeight="437"/>
+	<SubTexture name="NeneLanding0003" x="571" y="814" width="489" height="437" frameX="-39" frameY="0" frameWidth="566" frameHeight="437"/>
+	<SubTexture name="NeneLanding0004" x="0" y="407" width="504" height="398" frameX="-39" frameY="-40" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0005" x="0" y="407" width="504" height="398" frameX="-39" frameY="-40" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0006" x="509" y="407" width="494" height="400" frameX="-48" frameY="-38" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0007" x="509" y="407" width="494" height="400" frameX="-48" frameY="-38" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0008" x="1008" y="407" width="485" height="402" frameX="-58" frameY="-36" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0009" x="1008" y="407" width="485" height="402" frameX="-58" frameY="-36" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLanding0010" x="1008" y="407" width="485" height="402" frameX="-58" frameY="-36" frameWidth="520" frameHeight="402"/>
+	<SubTexture name="NeneLeft0000" x="1065" y="814" width="484" height="399" pivotX="108.45" pivotY="-53.5" frameX="0" frameY="-7" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0001" x="1065" y="814" width="484" height="399" frameX="0" frameY="-7" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0002" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0003" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0004" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0005" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0006" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0007" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0008" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0009" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0010" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0011" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneLeft0012" x="1554" y="814" width="485" height="406" frameX="-12" frameY="0" frameWidth="497" frameHeight="406"/>
+	<SubTexture name="NeneRight0000" x="0" y="1256" width="470" height="400" pivotX="96.55" pivotY="-53.5" frameX="-30" frameY="-6" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0001" x="0" y="1256" width="470" height="400" frameX="-30" frameY="-6" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0002" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0003" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0004" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0005" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0006" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0007" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0008" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0009" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0010" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0011" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneRight0012" x="475" y="1256" width="485" height="406" frameX="0" frameY="0" frameWidth="500" frameHeight="406"/>
+	<SubTexture name="NeneUp0000" x="965" y="1256" width="484" height="426" pivotX="96.55" pivotY="-33.8" frameX="-10" frameY="0" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0001" x="965" y="1256" width="484" height="426" frameX="-10" frameY="0" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0002" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0003" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0004" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0005" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0006" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0007" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0008" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0009" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0010" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0011" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+	<SubTexture name="NeneUp0012" x="1454" y="1256" width="485" height="402" frameX="0" frameY="-24" frameWidth="494" frameHeight="426"/>
+</TextureAtlas>

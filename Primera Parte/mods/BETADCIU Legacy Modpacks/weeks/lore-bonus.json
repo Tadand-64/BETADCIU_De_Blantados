@@ -1,0 +1,44 @@
+{
+	"storyName": "Bonus Songs Pt. 1",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Foe",
+			"tankman",
+			[
+				209,
+				26,
+				26
+			]
+		],
+		[
+			"Phantasm",
+			"eduardo-sad-front",
+			[
+				255,
+				32,
+				67
+			]
+		],
+		[
+			"Kawaru",
+			"majin-new",
+			[
+				155,
+				22,
+				46
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Bonus Songs Pt. 1"
+}

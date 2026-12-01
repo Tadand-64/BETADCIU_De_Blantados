@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				184,
+				-24
+			],
+			"playerOffsets": [
+				312,
+				-184
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Mordecai left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-86,
+				189
+			],
+			"playerOffsets": [
+				-72,
+				189
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Mordecai up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				55,
+				-184
+			],
+			"playerOffsets": [
+				-224,
+				-24
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Mordecai right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-84,
+				-122
+			],
+			"playerOffsets": [
+				-24,
+				-122
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Mordecai Down",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				76
+			],
+			"playerOffsets": [
+				0,
+				76
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "Mordecai idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/mordecai-pibby",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "mordecai-pibby",
+	"flip_x": false,
+	"healthbar_colors": [
+		65,
+		55,
+		213
+	],
+	"camera_position": [
+		60,
+		-20
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

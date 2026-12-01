@@ -1,0 +1,29 @@
+{
+	"characters": [
+		"yuri-ddto-closet",
+		"yuri-ddto-closet-old",
+		"yuri-ddto-crazy",
+		"yuri-ddto-closeup-crazy",
+		"yuri-ddto-closeup-gore",
+		"blant-speaker",
+		"blant-speaker-speaker",
+		"kaguya-b-doki-angry"
+	],
+	"stages": [
+		"doki-clubroom-ddto-evil-be",
+		"doki-clubroom-ddto-evil-closet"
+	],
+	"fonts": [
+		"MotoyaLMaru.ttf",
+		"Aller_Rg.ttf",
+		"VerilySerifMono.otf",
+		"RifficFree-Bold.ttf"
+	],
+	"scripts": [
+		"scripts/modules/misc/utils.lua"
+	],
+	"sounds": [
+		"ddlc/ddto/bad_ending/fall",
+		"ddlc/ddto/bad_ending/stab"
+	]
+}

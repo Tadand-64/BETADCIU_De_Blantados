@@ -1,0 +1,128 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "EddTurnAround",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-7,
+				-11
+			],
+			"anim": "hangon",
+			"fps": 24,
+			"playerOffsets": [
+				42,
+				-11
+			],
+			"name": "EddHangOn",
+			"indices": []
+		},
+		{
+			"offsets": [
+				77,
+				-70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "shaking",
+			"indices": [],
+			"name": "EddGroundShaking",
+			"playerOffsets": [
+				87,
+				-72
+			]
+		},
+		{
+			"offsets": [
+				80,
+				-59
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "turntotord",
+			"indices": [],
+			"name": "EddTurnToTord",
+			"playerOffsets": [
+				79,
+				-61
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				3,
+				-22
+			],
+			"anim": "eduardo",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EddSideEduardo",
+			"indices": []
+		},
+		{
+			"offsets": [
+				77,
+				-70
+			],
+			"indices": [
+				4,
+				5,
+				6,
+				7
+			],
+			"fps": 24,
+			"anim": "shaking-loop",
+			"loop": true,
+			"name": "EddGroundShaking",
+			"playerOffsets": [
+				87,
+				-72
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/EddCExtras",
+	"position": [
+		40,
+		100
+	],
+	"player_camera_position": [
+		100,
+		100
+	],
+	"playerposition": [
+		20,
+		100
+	],
+	"healthicon": "edd-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		51,
+		173,
+		51
+	],
+	"camera_position": [
+		100,
+		100
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

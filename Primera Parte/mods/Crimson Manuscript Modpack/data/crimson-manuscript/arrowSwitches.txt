@@ -1,0 +1,6 @@
+0 ddlc/ddto dad
+0 ddlc/ddto bf
+62 ddlc/ddto/shadow dad
+62 ddlc/ddto/shadow bf
+79 ddlc/ddto dad
+79 ddlc/ddto bf

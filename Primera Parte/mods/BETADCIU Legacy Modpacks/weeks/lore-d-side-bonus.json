@@ -1,0 +1,44 @@
+{
+	"storyName": "BONUS SONGS Pt. 26",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Spin-Clash",
+			"sonic-rotw",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Spotlight-Fight",
+			"sonic-rotw",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Death-Toll",
+			"dad-de",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "BONUS SONGS Pt. 27"
+}

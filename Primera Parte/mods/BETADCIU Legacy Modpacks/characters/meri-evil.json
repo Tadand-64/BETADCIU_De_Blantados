@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "meri Evil idle",
+			"playerOffsets": [
+				0,
+				70
+			]
+		},
+		{
+			"offsets": [
+				10,
+				70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "meri Evil Left",
+			"playerOffsets": [
+				40,
+				70
+			]
+		},
+		{
+			"offsets": [
+				-60,
+				-47
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "meri evil Down",
+			"playerOffsets": [
+				60,
+				-47
+			]
+		},
+		{
+			"offsets": [
+				-1,
+				83
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "meri evil Up",
+			"playerOffsets": [
+				-31,
+				83
+			]
+		},
+		{
+			"offsets": [
+				-5,
+				70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "meri Evil right",
+			"playerOffsets": [
+				-5,
+				70
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				16,
+				-317
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "rip bozo",
+			"playerOffsets": [
+				16,
+				-317
+			],
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Meri_Evil_assets",
+	"position": [
+		-110,
+		0
+	],
+	"playerposition": [
+		-110,
+		0
+	],
+	"healthicon": "meri-evil",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		-10,
+		-50
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 1
+}

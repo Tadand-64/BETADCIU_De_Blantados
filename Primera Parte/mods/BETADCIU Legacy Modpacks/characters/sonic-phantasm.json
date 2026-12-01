@@ -1,0 +1,251 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Sonic idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				5
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Sonic left",
+			"indices": [],
+			"playerOffsets": [
+				29,
+				9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				-9
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Sonic down",
+			"indices": [],
+			"playerOffsets": [
+				-7,
+				-9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				26,
+				-2
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Sonic up",
+			"indices": [],
+			"playerOffsets": [
+				-11,
+				-2
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				3
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "MISS Sonic down",
+			"indices": [],
+			"playerOffsets": [
+				-3,
+				7
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-29,
+				0
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "MISS Sonic up",
+			"indices": [],
+			"playerOffsets": [
+				-7,
+				6
+			]
+		},
+		{
+			"offsets": [
+				30,
+				14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "MISS Sonic left",
+			"playerOffsets": [
+				37,
+				6
+			]
+		},
+		{
+			"offsets": [
+				17,
+				6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "MISS Sonic right",
+			"playerOffsets": [
+				-14,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-7,
+				-1
+			],
+			"anim": "firstDeath",
+			"fps": 24,
+			"name": "GAME OVER",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9
+			],
+			"playerOffsets": [
+				2,
+				-1
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-10,
+				-8
+			],
+			"anim": "deathLoop",
+			"fps": 24,
+			"name": "GAME OVER loop",
+			"indices": [],
+			"playerOffsets": [
+				-2,
+				-8
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				-5
+			],
+			"anim": "deathConfirm",
+			"fps": 24,
+			"name": "GAME OVER enter",
+			"indices": [],
+			"playerOffsets": [
+				-9,
+				-5
+			]
+		},
+		{
+			"offsets": [
+				-33,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"name": "Sonic right",
+			"playerOffsets": [
+				-13,
+				5
+			]
+		},
+		{
+			"offsets": [
+				6,
+				9
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "introR",
+			"loop": false,
+			"name": "GAME OVER REVERSE",
+			"playerOffsets": [
+				23,
+				9
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sonic_fw",
+	"position": [
+		10,
+		280
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		40,
+		280
+	],
+	"healthicon": "sonic-phantasm",
+	"flip_x": true,
+	"healthbar_colors": [
+		40,
+		66,
+		137
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "normal",
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": true,
+	"scale": 1
+}

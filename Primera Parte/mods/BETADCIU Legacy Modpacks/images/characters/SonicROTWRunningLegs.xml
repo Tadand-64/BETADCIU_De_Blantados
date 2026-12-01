@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SonicROTWRunningLegs.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SonicRunLegBack0000" x="0" y="0" width="179" height="158" pivotX="288.8" pivotY="144.15" frameX="-392" frameY="-81" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0001" x="184" y="0" width="245" height="257" frameX="-396" frameY="-114" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0002" x="434" y="0" width="185" height="255" frameX="-284" frameY="-116" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0003" x="624" y="0" width="286" height="240" frameX="-122" frameY="-117" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0004" x="915" y="0" width="395" height="133" frameX="0" frameY="-64" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0005" x="1315" y="0" width="342" height="190" frameX="-66" frameY="0" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0006" x="1662" y="0" width="193" height="198" frameX="-241" frameY="-82" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegBack0007" x="1860" y="0" width="206" height="181" frameX="-323" frameY="-111" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0000" x="0" y="262" width="179" height="158" pivotX="288.8" pivotY="144.15" frameX="-392" frameY="-81" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0001" x="184" y="262" width="245" height="257" frameX="-396" frameY="-114" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0002" x="434" y="262" width="185" height="254" frameX="-284" frameY="-116" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0003" x="624" y="262" width="286" height="240" frameX="-122" frameY="-117" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0004" x="915" y="262" width="395" height="135" frameX="0" frameY="-64" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0005" x="1315" y="262" width="338" height="190" frameX="-66" frameY="0" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0006" x="1658" y="262" width="193" height="198" frameX="-241" frameY="-82" frameWidth="641" frameHeight="371"/>
+	<SubTexture name="SonicRunLegFront0007" x="1856" y="262" width="206" height="181" frameX="-323" frameY="-111" frameWidth="641" frameHeight="371"/>
+</TextureAtlas>

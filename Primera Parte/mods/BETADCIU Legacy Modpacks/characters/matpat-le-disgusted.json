@@ -1,0 +1,128 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "matpat disgust idle dance"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle-loop",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [
+				10,
+				11,
+				12,
+				12
+			],
+			"name": "matpat disgust idle dance"
+		},
+		{
+			"offsets": [
+				133,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				133,
+				1
+			],
+			"indices": [],
+			"name": "matpat disgust sing left"
+		},
+		{
+			"offsets": [
+				5,
+				-14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				5,
+				-14
+			],
+			"indices": [],
+			"name": "matpat disgust sing down"
+		},
+		{
+			"offsets": [
+				82,
+				-3
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				82,
+				-3
+			],
+			"indices": [],
+			"name": "matpat disgust sing right"
+		},
+		{
+			"offsets": [
+				34,
+				75
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				34,
+				75
+			],
+			"indices": [],
+			"name": "matpat disgust sing up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/happymatpat_le",
+	"position": [
+		80,
+		10
+	],
+	"player_camera_position": [
+		141,
+		20
+	],
+	"playerposition": [
+		80,
+		10
+	],
+	"healthicon": "matpat-le-happy",
+	"flip_x": false,
+	"healthbar_colors": [
+		155,
+		22,
+		46
+	],
+	"camera_position": [
+		141,
+		20
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

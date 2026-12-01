@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				5
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"playerOffsets": [
+				-30,
+				5
+			],
+			"name": "PhilDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-136,
+				1
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"playerOffsets": [
+				-146,
+				31
+			],
+			"name": "PhilUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 12,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "PhilIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-alt",
+			"fps": 12,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "PhilAlt",
+			"indices": []
+		},
+		{
+			"offsets": [
+				170,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "PhilRight",
+			"playerOffsets": [
+				220,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-341,
+				2
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "PhilLeft",
+			"playerOffsets": [
+				-460,
+				10
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/philunwell",
+	"position": [
+		20,
+		110
+	],
+	"playerposition": [
+		-130,
+		110
+	],
+	"healthicon": "philunwell",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"camera_position": [
+		240,
+		-120
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 2
+}

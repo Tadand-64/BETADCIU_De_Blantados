@@ -1,0 +1,178 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				45,
+				102
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Dad Sing Note LEFT",
+			"playerOffsets": [
+				-5,
+				58
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				65
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Dad Sing Note DOWN",
+			"playerOffsets": [
+				-22,
+				65
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				89
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Dad Sing Note UP",
+			"playerOffsets": [
+				12,
+				89
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				58
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Dad Sing Note RIGHT",
+			"playerOffsets": [
+				17,
+				102
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Dad idle dance",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-95,
+				5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-alt",
+			"indices": [],
+			"name": "calm idle",
+			"playerOffsets": [
+				-118,
+				-5
+			]
+		},
+		{
+			"offsets": [
+				10,
+				49
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "left scream",
+			"playerOffsets": [
+				150,
+				-17
+			]
+		},
+		{
+			"offsets": [
+				10,
+				26
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "down scream",
+			"playerOffsets": [
+				30,
+				26
+			]
+		},
+		{
+			"offsets": [
+				50,
+				58
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "up scream",
+			"playerOffsets": [
+				-110,
+				58
+			]
+		},
+		{
+			"offsets": [
+				-60,
+				-17
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "right scream",
+			"playerOffsets": [
+				-70,
+				49
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Russia",
+	"position": [
+		-100,
+		250
+	],
+	"playerposition": [
+		-100,
+		250
+	],
+	"healthicon": "rushia",
+	"flip_x": false,
+	"healthbar_colors": [
+		23,
+		255,
+		178
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 0.9
+}

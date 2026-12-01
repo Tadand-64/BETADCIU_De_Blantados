@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-18,
+				70
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Beast_IDLE",
+			"playerOffsets": [
+				-18,
+				70
+			]
+		},
+		{
+			"offsets": [
+				22,
+				143
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Beast_UP",
+			"playerOffsets": [
+				11,
+				147
+			]
+		},
+		{
+			"offsets": [
+				5,
+				-25
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Beast_DOWN",
+			"playerOffsets": [
+				13,
+				-24
+			]
+		},
+		{
+			"offsets": [
+				-128,
+				-153
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "Beast_LAUGH",
+			"playerOffsets": [
+				102,
+				-151
+			]
+		},
+		{
+			"offsets": [
+				-128,
+				-153
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "laugh",
+			"loop": false,
+			"name": "Beast_LAUGH",
+			"playerOffsets": [
+				102,
+				-151
+			]
+		},
+		{
+			"offsets": [
+				177,
+				-24
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Beast_LEFT",
+			"playerOffsets": [
+				425,
+				9
+			]
+		},
+		{
+			"offsets": [
+				-259,
+				11
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Beast_RIGHT",
+			"playerOffsets": [
+				154,
+				-21
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Beast",
+	"position": [
+		-100,
+		-100
+	],
+	"playerposition": [
+		-60,
+		-100
+	],
+	"healthicon": "beast-sonic",
+	"flip_x": false,
+	"healthbar_colors": [
+		42,
+		5,
+		118
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

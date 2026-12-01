@@ -1,0 +1,139 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-1
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				-1,
+				-1
+			],
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-28,
+				-37
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-28,
+				-37
+			],
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-19,
+				37
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-19,
+				37
+			],
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-50
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-20,
+				-50
+			],
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-20
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				-30,
+				-20
+			],
+			"name": "hey",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-40,
+				20
+			],
+			"anim": "lore",
+			"fps": 24,
+			"playerOffsets": [
+				-40,
+				20
+			],
+			"name": "lore",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/matpat_am",
+	"position": [
+		-260,
+		-50
+	],
+	"player_camera_position": [
+		170,
+		-250
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-170,
+		190
+	],
+	"healthicon": "matpat-am",
+	"flip_x": true,
+	"healthbar_colors": [
+		155,
+		22,
+		46
+	],
+	"camera_position": [
+		170,
+		-50
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

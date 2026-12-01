@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-72,
+				-114
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-180,
+				-18
+			],
+			"name": "Tails right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				3,
+				34
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-177,
+				34
+			],
+			"name": "Tails up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-86,
+				-139
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-11,
+				-139
+			],
+			"name": "Tails down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				81,
+				-17
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				128,
+				-113
+			],
+			"name": "tails left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "Tails idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tails_m",
+	"position": [
+		-240,
+		30
+	],
+	"playerposition": [
+		-270,
+		30
+	],
+	"healthicon": "tails-m",
+	"flip_x": false,
+	"healthbar_colors": [
+		224,
+		145,
+		82
+	],
+	"camera_position": [
+		160,
+		200
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 0.9
+}

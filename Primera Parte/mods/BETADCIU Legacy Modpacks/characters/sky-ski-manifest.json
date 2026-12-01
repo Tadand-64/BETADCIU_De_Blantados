@@ -1,0 +1,178 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-100,
+				60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "SKY M ID",
+			"playerOffsets": [
+				-70,
+				60
+			]
+		},
+		{
+			"offsets": [
+				-28,
+				47
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "SKY M LEFT",
+			"playerOffsets": [
+				92,
+				27
+			]
+		},
+		{
+			"offsets": [
+				-130,
+				-97
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "SKY M DOWN",
+			"playerOffsets": [
+				40,
+				-97
+			]
+		},
+		{
+			"offsets": [
+				-34,
+				120
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "SKY M UP",
+			"playerOffsets": [
+				-54,
+				120
+			]
+		},
+		{
+			"offsets": [
+				-47,
+				24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "SKY M RIGHT",
+			"playerOffsets": [
+				-157,
+				38
+			]
+		},
+		{
+			"offsets": [
+				20,
+				240
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "SKY M SCREAM",
+			"playerOffsets": [
+				20,
+				240
+			]
+		},
+		{
+			"offsets": [
+				20,
+				240
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "SKY M SCREAM",
+			"playerOffsets": [
+				20,
+				240
+			]
+		},
+		{
+			"offsets": [
+				20,
+				240
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "SKY M SCREAM",
+			"playerOffsets": [
+				20,
+				240
+			]
+		},
+		{
+			"offsets": [
+				20,
+				240
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "SKY M SCREAM",
+			"playerOffsets": [
+				20,
+				240
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				20,
+				240
+			],
+			"anim": "scream",
+			"fps": 24,
+			"name": "SKY M SCREAM",
+			"indices": [],
+			"playerOffsets": [
+				20,
+				240
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sky_ski_manifest",
+	"position": [
+		-90,
+		100
+	],
+	"playerposition": [
+		-90,
+		100
+	],
+	"healthicon": "sky-ski-manifest",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 1
+}

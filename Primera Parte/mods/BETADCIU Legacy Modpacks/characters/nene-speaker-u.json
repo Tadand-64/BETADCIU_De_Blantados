@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "NeneIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-27,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-33,
+				0
+			],
+			"name": "NeneDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-34,
+				23
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-36,
+				29
+			],
+			"name": "NeneUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-22,
+				5
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				4
+			],
+			"name": "NeneLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-33,
+				4
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-36,
+				4
+			],
+			"name": "NeneRight",
+			"indices": []
+		},
+		{
+			"offsets": [
+				21,
+				34
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "landing",
+			"loop": false,
+			"name": "NeneLanding",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/UnloadedNeneSpeaker",
+	"position": [
+		-80,
+		340
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-80,
+		290
+	],
+	"healthicon": "nene-u",
+	"flip_x": false,
+	"healthbar_colors": [
+		234,
+		119,
+		195
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "pixel",
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 0.95
+}

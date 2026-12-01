@@ -1,0 +1,293 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				0,
+				-24
+			],
+			"indices": [],
+			"name": "sonic sing down"
+		},
+		{
+			"offsets": [
+				0,
+				24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				0,
+				24
+			],
+			"indices": [],
+			"name": "sonic sing up"
+		},
+		{
+			"offsets": [
+				-12,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "sonic sing right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "sonic idle"
+		},
+		{
+			"offsets": [
+				-12,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"playerOffsets": [
+				-12,
+				0
+			],
+			"indices": [
+				15,
+				16,
+				17,
+				18
+			],
+			"name": "sonic sing right"
+		},
+		{
+			"offsets": [
+				-12,
+				24
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP-loop",
+			"playerOffsets": [
+				-12,
+				24
+			],
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "sonic sing up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singDOWN-loop",
+			"playerOffsets": [
+				0,
+				-24
+			],
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "sonic sing down"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "sonic up miss",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "sonic right miss",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "sonic down miss",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "sonic left miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-24,
+				36
+			],
+			"anim": "dialogue peel",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				36
+			],
+			"name": "dialogue peelout",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				24,
+				-12
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				12,
+				0
+			],
+			"name": "sonic sing left",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				24,
+				-12
+			],
+			"anim": "singLEFT-loop",
+			"fps": 24,
+			"playerOffsets": [
+				12,
+				0
+			],
+			"name": "sonic sing left",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "sonic alt idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "alt-transition",
+			"indices": [],
+			"name": "sonic alt transition",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/peelout_sonic_sheet",
+	"position": [
+		160,
+		560
+	],
+	"player_camera_position": [
+		120,
+		-240
+	],
+	"playerposition": [
+		190,
+		560
+	],
+	"healthicon": "sonic-prey",
+	"flip_x": true,
+	"healthbar_colors": [
+		108,
+		108,
+		216
+	],
+	"camera_position": [
+		-1080,
+		-240
+	],
+	"noteSkin": "prey-pixel",
+	"sing_duration": 6.1,
+	"isPlayerChar": true,
+	"scale": 12
+}

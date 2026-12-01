@@ -1,0 +1,32 @@
+{
+				"storyName": "WEEK FILE",
+				"hideFreeplay": false,
+				"weekBackground": "bruh",
+				"difficulties": "Hard",
+				"weekBefore": "tutorial",
+				"startUnlocked": true,
+				"weekCharacters": [
+					"",
+					"bf",
+					""
+				],
+				"songs": [
+					[
+						"Ergh-Base",
+						"planeman",
+						[225,225,225]
+					],
+					[
+						"Randomizer-Base",
+						"rhm-i",
+						[255,95,55]
+					],
+					[
+						"Stirring-Skirmish",
+						"ved-guy",
+						[232,48,124]
+					]
+				],
+				"hideStoryMode": false,
+				"weekName": "Ergh Bonus"
+			}

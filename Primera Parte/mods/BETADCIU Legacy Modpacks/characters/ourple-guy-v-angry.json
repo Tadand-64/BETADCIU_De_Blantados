@@ -1,0 +1,169 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				38,
+				-60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				38,
+				-60
+			],
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				35,
+				-162
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				35,
+				-162
+			],
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-6,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-6,
+				50
+			],
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				36,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				36,
+				-20
+			],
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				35,
+				13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "altup",
+			"playerOffsets": [
+				35,
+				13
+			]
+		},
+		{
+			"offsets": [
+				40,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "altdown",
+			"playerOffsets": [
+				40,
+				-40
+			]
+		},
+		{
+			"offsets": [
+				20,
+				-35
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "altleft",
+			"playerOffsets": [
+				20,
+				-35
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "altright",
+			"playerOffsets": [
+				-10,
+				-40
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/ourple_kills_vloo_guy_in_real_time",
+	"position": [
+		50,
+		260
+	],
+	"player_camera_position": [
+		-40,
+		10
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-170,
+		10
+	],
+	"healthicon": "ourple-guy-v-angry",
+	"flip_x": false,
+	"healthbar_colors": [
+		163,
+		87,
+		171
+	],
+	"camera_position": [
+		-40,
+		10
+	],
+	"noteSkin": "vloo",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

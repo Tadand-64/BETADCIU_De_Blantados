@@ -1,0 +1,126 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				18,
+				115
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "transition",
+			"indices": [],
+			"name": "PicoBreakTransition",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				125,
+				113
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "PicoBreakDanceShootin",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "PicoBreakDance0",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				125,
+				113
+			],
+			"anim": "break-alt",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "PicoBreakDanceShootin",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "break",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "PicoBreakDance0",
+			"indices": []
+		},
+		{
+			"offsets": [
+				18,
+				115
+			],
+			"indices": [
+				22,
+				23,
+				24,
+				25,
+				26,
+				27
+			],
+			"fps": 24,
+			"anim": "leaves",
+			"loop": false,
+			"name": "PicoBreakTransition",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/picoBreakdance",
+	"position": [
+		-218,
+		264
+	],
+	"playerposition": [
+		0,
+		200
+	],
+	"healthicon": "pico",
+	"flip_x": false,
+	"healthbar_colors": [
+		183,
+		216,
+		85
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,26 @@
+{
+	"storyName": "Expurgation",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"songs": [
+		[
+			"Expurgation",
+			"face",
+			[
+				161,
+				161,
+				161
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Expurgation"
+}

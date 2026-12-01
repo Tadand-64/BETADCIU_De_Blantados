@@ -1,0 +1,37 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GFDeadEnd.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GFandBFIdle0000" x="0" y="0" width="513" height="529" pivotX="-27.65" pivotY="3.4" frameX="0" frameY="-12" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0001" x="0" y="0" width="513" height="529" frameX="0" frameY="-12" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0002" x="518" y="0" width="506" height="527" frameX="-6" frameY="-10" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0003" x="1029" y="0" width="506" height="527" frameX="-6" frameY="-10" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0004" x="1540" y="0" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0005" x="2051" y="0" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0006" x="2562" y="0" width="506" height="533" frameX="-6" frameY="-4" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0007" x="0" y="538" width="506" height="535" frameX="-6" frameY="-2" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0008" x="0" y="538" width="506" height="535" frameX="-6" frameY="-2" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0009" x="511" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0010" x="511" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0011" x="511" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0012" x="1022" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0013" x="1022" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0014" x="1022" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0015" x="1533" y="538" width="513" height="534" frameX="0" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0016" x="1533" y="538" width="513" height="534" frameX="0" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0017" x="2051" y="538" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0018" x="2562" y="538" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0019" x="0" y="1080" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0020" x="511" y="1080" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0021" x="511" y="1080" width="506" height="530" frameX="-6" frameY="-7" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0022" x="1022" y="1080" width="506" height="534" frameX="-6" frameY="-3" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0023" x="1533" y="1080" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0024" x="1533" y="1080" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0025" x="1533" y="1080" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0026" x="2044" y="1080" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0027" x="2044" y="1080" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0028" x="2044" y="1080" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0029" x="1022" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0030" x="1022" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+	<SubTexture name="GFandBFIdle0031" x="1022" y="538" width="506" height="537" frameX="-6" frameY="0" frameWidth="513" frameHeight="541"/>
+</TextureAtlas>

@@ -1,0 +1,273 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SonicIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				125,
+				-23
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				90,
+				-30
+			],
+			"name": "SonicLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-50
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				30,
+				-50
+			],
+			"name": "SonicDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				47
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				47
+			],
+			"name": "SonicUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-30
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				-23
+			],
+			"name": "SonicRight",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-130,
+				-300
+			],
+			"anim": "spindash",
+			"fps": 24,
+			"playerOffsets": [
+				-80,
+				-300
+			],
+			"name": "SonicSpindash",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				260
+			],
+			"anim": "firstDeath",
+			"fps": 24,
+			"playerOffsets": [
+				60,
+				240
+			],
+			"name": "SonicDies",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "deathLoop",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SonicDeathLoop",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "deathConfirm",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SonicDeathConfirm",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "scared",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SonicScared",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				125,
+				-23
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				90,
+				-30
+			],
+			"name": "SonicMissLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-50
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				30,
+				-50
+			],
+			"name": "SonicMissDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				47
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				47
+			],
+			"name": "SonicMissUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-30
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-30,
+				-23
+			],
+			"name": "SonicMissRight",
+			"indices": []
+		},
+		{
+			"offsets": [
+				60,
+				-110
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "SonicHey",
+			"playerOffsets": [
+				170,
+				-110
+			]
+		},
+		{
+			"offsets": [
+				30,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "transition",
+			"loop": false,
+			"name": "SonicTransition",
+			"playerOffsets": [
+				30,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SONIC_GBB_ANGRY",
+	"position": [
+		-30,
+		160
+	],
+	"player_camera_position": [
+		-50,
+		300
+	],
+	"playerposition": [
+		10,
+		160
+	],
+	"healthicon": "sonic-gbb-angry",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		107,
+		255
+	],
+	"camera_position": [
+		300,
+		300
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

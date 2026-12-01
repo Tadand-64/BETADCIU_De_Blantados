@@ -1,0 +1,14 @@
+{
+	"directory": "",
+	"defaultZoom": 1,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/ddlc/ddto/bad_ending/", ""],
+	"countdownAssets": ["ui/ddlc/ddto/bad_ending/ready", "ui/ddlc/ddto/bad_ending/set", "ui/ddlc/ddto/bad_ending/go"],
+
+	"boyfriend": [770, 100],
+	"girlfriend": [720, 160],
+	"opponent": [400, 100],
+	
+	"boyfriend_camera": [0, 0],
+	"opponent_camera": [0, 0]
+}

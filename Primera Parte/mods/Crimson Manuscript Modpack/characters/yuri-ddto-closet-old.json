@@ -1,0 +1,72 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [0, 0],
+			"indices": [],
+			"name": "BlurriIdle"
+		},
+		{
+			"offsets": [-10, 9],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [-20, 9],
+			"indices": [],
+			"name": "BlurriRight"
+		},
+		{
+			"offsets": [10, 54],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [10, 54],
+			"indices": [],
+			"name": "BlurriUp"
+		},
+		{
+			"offsets": [19, -91],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [19, -91],
+			"indices": [],
+			"name": "BlurriDown"
+		},
+		{
+			"offsets": [107, 19],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [77, 19],
+			"indices": [],
+			"name": "BlurriLeft"
+		},
+		{
+			"offsets": [2, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "appear",
+			"indices": [],
+			"name": "BlurriAppear",
+			"playerOffsets": [0, 0]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Yuri_Closet_Old",
+	"position": [-80, 50],
+	"player_camera_position": [-120, 9],
+	"healthicon": "yuri-ddto-closet",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 30],
+	"camera_position": [-120, 9],
+	"player_position": [-30, 30],
+	"sing_duration": 6,
+	"isPlayerChar": false,
+	"scale": 1.1,
+	"_editor_isPlayer": false
+}

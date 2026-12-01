@@ -1,0 +1,188 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				4,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				4,
+				-2
+			],
+			"indices": [],
+			"name": "dddifperidle"
+		},
+		{
+			"offsets": [
+				121,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				121,
+				-40
+			],
+			"indices": [],
+			"name": "dddifperleft"
+		},
+		{
+			"offsets": [
+				60,
+				-95
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				60,
+				-95
+			],
+			"indices": [],
+			"name": "dddifperdown"
+		},
+		{
+			"offsets": [
+				4,
+				7
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				4,
+				7
+			],
+			"indices": [],
+			"name": "dddifperup"
+		},
+		{
+			"offsets": [
+				6,
+				-4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "angry",
+			"playerOffsets": [
+				6,
+				-4
+			],
+			"indices": [],
+			"name": "dddifperangry"
+		},
+		{
+			"offsets": [
+				2,
+				-2
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "confused",
+			"playerOffsets": [
+				2,
+				-2
+			],
+			"indices": [],
+			"name": "dddifperconfused"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				6,
+				-4
+			],
+			"anim": "angryloop",
+			"fps": 24,
+			"playerOffsets": [
+				6,
+				-4
+			],
+			"name": "dddifperangry",
+			"indices": [
+				9,
+				10,
+				11,
+				12
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "youmf",
+			"indices": [],
+			"name": "dddifperyoumf",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				6,
+				1
+			],
+			"anim": "laser",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "dddifperlaser",
+			"indices": []
+		},
+		{
+			"offsets": [
+				27,
+				-3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "dddifperright",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/DDJimAssets",
+	"position": [
+		0,
+		100
+	],
+	"player_camera_position": [
+		80,
+		80
+	],
+	"playerposition": [
+		0,
+		100
+	],
+	"healthicon": "dad-de",
+	"flip_x": false,
+	"healthbar_colors": [
+		175,
+		102,
+		206
+	],
+	"camera_position": [
+		80,
+		80
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

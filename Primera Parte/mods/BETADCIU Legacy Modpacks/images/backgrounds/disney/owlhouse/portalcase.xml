@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="portalcase.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="portalcaseopencut0000" x="0" y="0" width="1281" height="1165" pivotX="-614.5" pivotY="1318.2"/>
+	<SubTexture name="portalcaseopencut0001" x="1286" y="0" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0002" x="2572" y="0" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0003" x="0" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0004" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0005" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0006" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0007" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0008" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0009" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0010" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0011" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0012" x="1286" y="1170" width="1281" height="1165"/>
+	<SubTexture name="portalcaseopencut0013" x="1286" y="1170" width="1281" height="1165"/>
+</TextureAtlas>

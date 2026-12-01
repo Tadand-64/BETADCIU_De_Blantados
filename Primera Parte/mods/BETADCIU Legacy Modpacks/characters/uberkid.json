@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-58,
+				-47
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "UberKidRight",
+			"playerOffsets": [
+				-4,
+				-8
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "UberKidIdle0",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle-alt",
+			"indices": [],
+			"name": "UberKidIdlePISSED",
+			"playerOffsets": [
+				21,
+				0
+			]
+		},
+		{
+			"offsets": [
+				88,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "UberKidsLeft",
+			"playerOffsets": [
+				161,
+				-49
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				-58
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "UberKidDown",
+			"playerOffsets": [
+				150,
+				-58
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "UberKidUp",
+			"playerOffsets": [
+				31,
+				29
+			]
+		},
+		{
+			"offsets": [
+				100,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "gonnapunch",
+			"indices": [],
+			"name": "UberKidGonnaPunch",
+			"playeroffsets": [
+				191,
+				-4
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/uberkid",
+	"position": [
+		20,
+		280
+	],
+	"playerposition": [
+		20,
+		280
+	],
+	"healthicon": "uberkid",
+	"flip_x": false,
+	"healthbar_colors": [
+		40,
+		95,
+		168
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 1
+}

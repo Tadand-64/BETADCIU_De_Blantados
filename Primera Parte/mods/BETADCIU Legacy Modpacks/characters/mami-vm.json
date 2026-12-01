@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "IDLE instance 1"
+		},
+		{
+			"offsets": [
+				240,
+				-11
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				240,
+				-11
+			],
+			"indices": [],
+			"name": "LEFT instance 1"
+		},
+		{
+			"offsets": [
+				-7,
+				-70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-7,
+				-70
+			],
+			"indices": [],
+			"name": "DOWN instance 1"
+		},
+		{
+			"offsets": [
+				17,
+				53
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				17,
+				53
+			],
+			"indices": [],
+			"name": "UP instance 1"
+		},
+		{
+			"offsets": [
+				-122,
+				-52
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-122,
+				-52
+			],
+			"indices": [],
+			"name": "RIGHT instance 1"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Mami_VM",
+	"position": [
+		0,
+		-100
+	],
+	"player_camera_position": [
+		160,
+		20
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		0,
+		-100
+	],
+	"healthicon": "mami-vm",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		241,
+		150
+	],
+	"camera_position": [
+		50,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 0.95
+}

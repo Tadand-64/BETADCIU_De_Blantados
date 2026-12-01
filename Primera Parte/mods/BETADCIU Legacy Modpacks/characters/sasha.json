@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-67,
+				27
+			],
+			"playerOffsets": [
+				-7,
+				27
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Sing Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				127,
+				159
+			],
+			"playerOffsets": [
+				-107,
+				159
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Sing Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-128,
+				-36
+			],
+			"playerOffsets": [
+				-128,
+				-89
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Sing Right0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				102,
+				-89
+			],
+			"playerOffsets": [
+				102,
+				-36
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Sing Left0",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Sasha_Assets",
+	"position": [
+		-110,
+		50
+	],
+	"healthicon": "sasha",
+	"flip_x": false,
+	"healthbar_colors": [
+		231,
+		71,
+		158
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 0.9
+}

@@ -1,0 +1,169 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "NatDIdle"
+		},
+		{
+			"offsets": [
+				34,
+				-28
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				168,
+				-38
+			],
+			"indices": [],
+			"name": "NatDLeft0"
+		},
+		{
+			"offsets": [
+				-118,
+				-39
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-18,
+				-29
+			],
+			"indices": [],
+			"name": "NatDRight0"
+		},
+		{
+			"offsets": [
+				-44,
+				-20
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				36,
+				-20
+			],
+			"indices": [],
+			"name": "NatDDown0"
+		},
+		{
+			"offsets": [
+				-38,
+				112
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singUP",
+			"playerOffsets": [
+				2,
+				112
+			],
+			"indices": [],
+			"name": "NatDUp0"
+		},
+		{
+			"offsets": [
+				12,
+				-62
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singLEFT-alt",
+			"playerOffsets": [
+				232,
+				18
+			],
+			"indices": [],
+			"name": "NatDLeftFire"
+		},
+		{
+			"offsets": [
+				-120,
+				17
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singRIGHT-alt",
+			"playerOffsets": [
+				20,
+				-63
+			],
+			"indices": [],
+			"name": "NatDRightFire"
+		},
+		{
+			"offsets": [
+				-21,
+				130
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singDOWN-alt",
+			"playerOffsets": [
+				109,
+				130
+			],
+			"indices": [],
+			"name": "NatDDownFire"
+		},
+		{
+			"offsets": [
+				-80,
+				70
+			],
+			"loop": false,
+			"fps": 26,
+			"anim": "singUP-alt",
+			"playerOffsets": [
+				240,
+				70
+			],
+			"indices": [],
+			"name": "NatDUpFire"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/NatD",
+	"position": [
+		-20,
+		210
+	],
+	"player_camera_position": [
+		160,
+		20
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		100,
+		200
+	],
+	"healthicon": "natsuki-d-side",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		155,
+		216
+	],
+	"camera_position": [
+		50,
+		-60
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

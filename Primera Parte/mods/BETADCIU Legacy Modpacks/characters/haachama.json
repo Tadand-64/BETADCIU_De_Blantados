@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				-70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "monster idle",
+			"playerOffsets": [
+				0,
+				-70
+			]
+		},
+		{
+			"offsets": [
+				5,
+				-23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "monster up note",
+			"playerOffsets": [
+				-25,
+				-23
+			]
+		},
+		{
+			"offsets": [
+				20,
+				-130
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "monster down",
+			"playerOffsets": [
+				-10,
+				-130
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Monster left note",
+			"playerOffsets": [
+				29,
+				-84
+			]
+		},
+		{
+			"offsets": [
+				-61,
+				-84
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Monster Right note",
+			"playerOffsets": [
+				-70,
+				-70
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Haachama_Assets",
+	"position": [
+		-10,
+		100
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		30,
+		100
+	],
+	"healthicon": "haachama",
+	"flip_x": false,
+	"healthbar_colors": [
+		245,
+		143,
+		43
+	],
+	"camera_position": [
+		60,
+		80
+	],
+	"noteSkin": "normal",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

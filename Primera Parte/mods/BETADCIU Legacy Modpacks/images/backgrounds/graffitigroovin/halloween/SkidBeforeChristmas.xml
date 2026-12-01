@@ -1,0 +1,53 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SkidBeforeChristmas.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SkidSpookyBeforeChristmas0000" x="0" y="0" width="322" height="432" pivotX="155.35" pivotY="262.35" frameX="0" frameY="0" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0001" x="0" y="0" width="322" height="432" frameX="0" frameY="0" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0002" x="327" y="0" width="313" height="411" frameX="-13" frameY="-21" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0003" x="645" y="0" width="255" height="411" frameX="-56" frameY="-21" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0004" x="905" y="0" width="291" height="316" frameX="-50" frameY="-123" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0005" x="905" y="0" width="291" height="316" frameX="-50" frameY="-123" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0006" x="0" y="437" width="281" height="334" frameX="-51" frameY="-106" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0007" x="0" y="437" width="281" height="334" frameX="-51" frameY="-106" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0008" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0009" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0010" x="574" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0011" x="574" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0012" x="862" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0013" x="862" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0014" x="1150" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0015" x="1150" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0016" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0017" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0018" x="0" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0019" x="0" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0020" x="288" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0021" x="288" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0022" x="576" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0023" x="576" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0024" x="864" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0025" x="864" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0026" x="1152" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0027" x="1152" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0028" x="0" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0029" x="0" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0030" x="288" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0031" x="288" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0032" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0033" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0034" x="576" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0035" x="576" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0036" x="864" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0037" x="864" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0038" x="574" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0039" x="574" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0040" x="1152" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0041" x="1152" y="1111" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0042" x="1152" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0043" x="1152" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0044" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0045" x="286" y="437" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0046" x="1152" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+	<SubTexture name="SkidSpookyBeforeChristmas0047" x="1152" y="776" width="283" height="330" frameX="-49" frameY="-110" frameWidth="341" frameHeight="440"/>
+</TextureAtlas>

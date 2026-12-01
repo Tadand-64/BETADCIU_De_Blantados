@@ -1,0 +1,41 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="notes_strumline.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="confirmDown0000" x="0" y="0" width="238" height="235" pivotX="31.15" pivotY="37.3"/>
+	<SubTexture name="confirmDown0001" x="240" y="0" width="238" height="235"/>
+	<SubTexture name="confirmDown0002" x="480" y="0" width="238" height="235"/>
+	<SubTexture name="confirmDown0003" x="480" y="0" width="238" height="235"/>
+	<SubTexture name="confirmLeft0000" x="720" y="0" width="228" height="231" pivotX="31.3" pivotY="31"/>
+	<SubTexture name="confirmLeft0001" x="0" y="237" width="228" height="231"/>
+	<SubTexture name="confirmLeft0002" x="230" y="237" width="228" height="231"/>
+	<SubTexture name="confirmLeft0003" x="230" y="237" width="228" height="231"/>
+	<SubTexture name="confirmRight0000" x="460" y="237" width="226" height="230" pivotX="30.9" pivotY="31"/>
+	<SubTexture name="confirmRight0001" x="688" y="237" width="226" height="230"/>
+	<SubTexture name="confirmRight0002" x="0" y="470" width="226" height="230"/>
+	<SubTexture name="confirmRight0003" x="0" y="470" width="226" height="230"/>
+	<SubTexture name="confirmUp0000" x="228" y="470" width="236" height="232" pivotX="35" pivotY="34.95"/>
+	<SubTexture name="confirmUp0001" x="466" y="470" width="236" height="232"/>
+	<SubTexture name="confirmUp0002" x="704" y="470" width="236" height="232"/>
+	<SubTexture name="confirmUp0003" x="704" y="470" width="236" height="232"/>
+	<SubTexture name="pressDown0000" x="0" y="704" width="157" height="154" pivotX="-0.4" pivotY="-0.4"/>
+	<SubTexture name="pressDown0001" x="0" y="704" width="157" height="154"/>
+	<SubTexture name="pressDown0002" x="159" y="704" width="157" height="154"/>
+	<SubTexture name="pressDown0003" x="159" y="704" width="157" height="154"/>
+	<SubTexture name="pressLeft0000" x="318" y="704" width="154" height="156" pivotX="-1.6" pivotY="1.05"/>
+	<SubTexture name="pressLeft0001" x="318" y="704" width="154" height="156"/>
+	<SubTexture name="pressLeft0002" x="474" y="704" width="154" height="156"/>
+	<SubTexture name="pressLeft0003" x="474" y="704" width="154" height="156"/>
+	<SubTexture name="pressRight0000" x="630" y="704" width="154" height="156" pivotX="-1.85" pivotY="1.25"/>
+	<SubTexture name="pressRight0001" x="630" y="704" width="154" height="156"/>
+	<SubTexture name="pressRight0002" x="786" y="704" width="154" height="156"/>
+	<SubTexture name="pressRight0003" x="786" y="704" width="154" height="156"/>
+	<SubTexture name="pressUp0000" x="0" y="862" width="156" height="153" pivotX="-0.2" pivotY="-0.15"/>
+	<SubTexture name="pressUp0001" x="0" y="862" width="156" height="153"/>
+	<SubTexture name="pressUp0002" x="158" y="862" width="156" height="153"/>
+	<SubTexture name="pressUp0003" x="158" y="862" width="156" height="153"/>
+	<SubTexture name="staticDown0000" x="316" y="862" width="162" height="157" pivotX="-168.65" pivotY="-45"/>
+	<SubTexture name="staticLeft0000" x="480" y="862" width="158" height="162" pivotX="-170.2" pivotY="-43.5"/>
+	<SubTexture name="staticRight0000" x="640" y="862" width="158" height="162" pivotX="-170.15" pivotY="-43.55"/>
+	<SubTexture name="staticUp0000" x="800" y="862" width="162" height="158" pivotX="-168.7" pivotY="-45.05"/>
+</TextureAtlas>

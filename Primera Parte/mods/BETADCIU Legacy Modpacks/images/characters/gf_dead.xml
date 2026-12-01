@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gf_dead.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Dead Bop0000" x="0" y="0" width="577" height="267" pivotX="0" pivotY="0" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0001" x="0" y="0" width="577" height="267" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0002" x="0" y="0" width="577" height="267" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0003" x="0" y="0" width="577" height="267" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0004" x="0" y="0" width="577" height="267" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0005" x="582" y="0" width="577" height="267" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0006" x="582" y="0" width="577" height="267" frameX="0" frameY="-2" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0007" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0008" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0009" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0010" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0011" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0012" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0013" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0014" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0015" x="0" y="275" width="572" height="264" frameX="-4" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0016" x="0" y="275" width="572" height="264" frameX="-4" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0017" x="0" y="275" width="572" height="264" frameX="-4" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0018" x="0" y="275" width="572" height="264" frameX="-4" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0019" x="0" y="275" width="572" height="264" frameX="-4" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0020" x="577" y="275" width="573" height="264" frameX="-3" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0021" x="577" y="275" width="573" height="264" frameX="-3" frameY="-4" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0022" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0023" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0024" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0025" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0026" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0027" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0028" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Dead Bop0029" x="1164" y="0" width="566" height="270" frameX="-6" frameY="0" frameWidth="577" frameHeight="270"/>
+	<SubTexture name="GF Fucking Dies0000" x="1155" y="275" width="358" height="405" pivotX="-90" pivotY="234.55" frameX="0" frameY="0" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0001" x="1518" y="275" width="414" height="369" frameX="-66" frameY="-121" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0002" x="0" y="685" width="586" height="260" frameX="-23" frameY="-333" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0003" x="0" y="685" width="586" height="260" frameX="-23" frameY="-333" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0004" x="591" y="685" width="552" height="276" frameX="-40" frameY="-322" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0005" x="591" y="685" width="552" height="276" frameX="-40" frameY="-322" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0006" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0007" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0008" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0009" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0010" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0011" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0012" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0013" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0014" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0015" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0016" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0017" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0018" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+	<SubTexture name="GF Fucking Dies0019" x="1148" y="685" width="566" height="271" frameX="-34" frameY="-326" frameWidth="609" frameHeight="598"/>
+</TextureAtlas>

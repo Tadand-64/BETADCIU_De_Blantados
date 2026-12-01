@@ -1,0 +1,363 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gf_nospeaker_advanced.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="GF Cheer0000" x="0" y="0" width="281" height="360" pivotX="-74.1" pivotY="251.5" frameX="-2" frameY="0" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0001" x="0" y="0" width="281" height="360" frameX="-2" frameY="0" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0002" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0003" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0004" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0005" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0006" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0007" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0008" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0009" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0010" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0011" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0012" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0013" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0014" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0015" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0016" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0017" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0018" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0019" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Cheer0020" x="286" y="0" width="285" height="357" frameX="0" frameY="-3" frameWidth="285" frameHeight="360"/>
+	<SubTexture name="GF Dancing Beat0000" x="576" y="0" width="267" height="315" pivotX="-70.25" pivotY="234.4" frameX="0" frameY="-32" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0001" x="576" y="0" width="267" height="315" frameX="0" frameY="-32" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0002" x="848" y="0" width="267" height="316" frameX="0" frameY="-31" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0003" x="1120" y="0" width="267" height="315" frameX="0" frameY="-31" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0004" x="1392" y="0" width="268" height="316" frameX="0" frameY="-30" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0005" x="1665" y="0" width="268" height="315" frameX="0" frameY="-30" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0006" x="1938" y="0" width="273" height="316" frameX="0" frameY="-29" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0007" x="2216" y="0" width="289" height="331" frameX="0" frameY="-14" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0008" x="2216" y="0" width="289" height="331" frameX="0" frameY="-14" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0009" x="2216" y="0" width="289" height="331" frameX="0" frameY="-14" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0010" x="2510" y="0" width="290" height="335" frameX="0" frameY="-10" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0011" x="2510" y="0" width="290" height="335" frameX="0" frameY="-10" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0012" x="2510" y="0" width="290" height="335" frameX="0" frameY="-10" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0013" x="2805" y="0" width="291" height="336" frameX="0" frameY="-9" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0014" x="2805" y="0" width="291" height="336" frameX="0" frameY="-9" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0015" x="3101" y="0" width="286" height="346" frameX="-2" frameY="-1" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0016" x="3101" y="0" width="286" height="346" frameX="-2" frameY="-1" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0017" x="3392" y="0" width="283" height="346" frameX="-2" frameY="-1" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0018" x="3680" y="0" width="284" height="345" frameX="-1" frameY="-1" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0019" x="3969" y="0" width="284" height="346" frameX="-1" frameY="0" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0020" x="0" y="365" width="285" height="345" frameX="0" frameY="0" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0021" x="290" y="365" width="290" height="342" frameX="0" frameY="-3" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0022" x="585" y="365" width="291" height="336" frameX="0" frameY="-9" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0023" x="585" y="365" width="291" height="336" frameX="0" frameY="-9" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0024" x="585" y="365" width="291" height="336" frameX="0" frameY="-9" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0025" x="2510" y="0" width="290" height="335" frameX="0" frameY="-10" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0026" x="2510" y="0" width="290" height="335" frameX="0" frameY="-10" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0027" x="2510" y="0" width="290" height="335" frameX="0" frameY="-10" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0028" x="881" y="365" width="290" height="333" frameX="0" frameY="-12" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF Dancing Beat0029" x="881" y="365" width="290" height="333" frameX="0" frameY="-12" frameWidth="291" frameHeight="347"/>
+	<SubTexture name="GF FEAR 0000" x="1176" y="365" width="251" height="323" pivotX="-109.2" pivotY="231.65"/>
+	<SubTexture name="GF FEAR 0001" x="1432" y="365" width="249" height="323" frameX="-1" frameY="0" frameWidth="251" frameHeight="323"/>
+	<SubTexture name="GF FEAR 0002" x="1686" y="365" width="251" height="321" frameX="0" frameY="-2" frameWidth="251" frameHeight="323"/>
+	<SubTexture name="GF FEAR 0003" x="1942" y="365" width="251" height="322" frameX="0" frameY="0" frameWidth="251" frameHeight="323"/>
+	<SubTexture name="GF Hair Cheer0000" x="2198" y="365" width="296" height="367" pivotX="-54.55" pivotY="318.4" frameX="-3" frameY="0" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0001" x="2198" y="365" width="296" height="367" frameX="-3" frameY="0" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0002" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0003" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0004" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0005" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0006" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0007" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0008" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0009" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0010" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0011" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0012" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0013" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0014" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0015" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0016" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0017" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0018" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0019" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Cheer0020" x="2499" y="365" width="300" height="364" frameX="0" frameY="-3" frameWidth="300" frameHeight="367"/>
+	<SubTexture name="GF Hair Dancing Beat0000" x="2804" y="365" width="292" height="364" pivotX="-37.35" pivotY="309.7" frameX="-16" frameY="-14" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0001" x="2804" y="365" width="292" height="364" frameX="-16" frameY="-14" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0002" x="3101" y="365" width="291" height="364" frameX="-15" frameY="-16" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0003" x="3101" y="365" width="291" height="364" frameX="-15" frameY="-16" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0004" x="3397" y="365" width="291" height="363" frameX="-16" frameY="-13" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0005" x="3397" y="365" width="291" height="363" frameX="-16" frameY="-13" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0006" x="3693" y="365" width="289" height="365" frameX="-18" frameY="-11" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0007" x="3987" y="365" width="304" height="363" frameX="-10" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0008" x="3987" y="365" width="304" height="363" frameX="-10" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0009" x="3987" y="365" width="304" height="363" frameX="-10" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0010" x="0" y="737" width="309" height="358" frameX="-1" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0011" x="0" y="737" width="309" height="358" frameX="-1" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0012" x="0" y="737" width="309" height="358" frameX="-1" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0013" x="314" y="737" width="310" height="358" frameX="0" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0014" x="314" y="737" width="310" height="358" frameX="0" frameY="0" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0015" x="629" y="737" width="321" height="347" frameX="-2" frameY="-12" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0016" x="629" y="737" width="321" height="347" frameX="-2" frameY="-12" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0017" x="955" y="737" width="320" height="349" frameX="-4" frameY="-12" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0018" x="955" y="737" width="320" height="349" frameX="-4" frameY="-12" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0019" x="1280" y="737" width="317" height="352" frameX="-6" frameY="-11" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0020" x="1280" y="737" width="317" height="352" frameX="-6" frameY="-11" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0021" x="1602" y="737" width="312" height="356" frameX="-10" frameY="-10" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0022" x="1919" y="737" width="288" height="365" frameX="-39" frameY="-5" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0023" x="1919" y="737" width="288" height="365" frameX="-39" frameY="-5" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0024" x="1919" y="737" width="288" height="365" frameX="-39" frameY="-5" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0025" x="2212" y="737" width="287" height="365" frameX="-39" frameY="-6" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0026" x="2212" y="737" width="287" height="365" frameX="-39" frameY="-6" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0027" x="2212" y="737" width="287" height="365" frameX="-39" frameY="-6" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0028" x="2504" y="737" width="288" height="365" frameX="-38" frameY="-6" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair Dancing Beat0029" x="2504" y="737" width="288" height="365" frameX="-38" frameY="-6" frameWidth="327" frameHeight="380"/>
+	<SubTexture name="GF Hair FEAR0000" x="2797" y="737" width="307" height="359" pivotX="-49.8" pivotY="301.9" frameX="-1" frameY="0" frameWidth="308" frameHeight="361"/>
+	<SubTexture name="GF Hair FEAR0001" x="2797" y="737" width="307" height="359" frameX="0" frameY="0" frameWidth="308" frameHeight="361"/>
+	<SubTexture name="GF Hair FEAR0002" x="2797" y="737" width="307" height="359" frameX="-1" frameY="-2" frameWidth="308" frameHeight="361"/>
+	<SubTexture name="GF Hair FEAR0003" x="2797" y="737" width="307" height="359" frameX="-1" frameY="0" frameWidth="308" frameHeight="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0000" x="3109" y="737" width="305" height="361" pivotX="-47.05" pivotY="310.5"/>
+	<SubTexture name="GF Hair Time to Die sequence0001" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0002" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0003" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0004" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0005" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0006" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0007" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0008" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0009" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0010" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0011" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0012" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0013" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0014" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0015" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0016" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0017" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0018" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0019" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0020" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0021" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0022" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0023" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0024" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0025" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0026" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0027" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0028" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0029" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0030" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0031" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0032" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0033" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0034" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0035" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0036" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0037" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Hair Time to Die sequence0038" x="3109" y="737" width="305" height="361"/>
+	<SubTexture name="GF Look0000" x="3419" y="737" width="291" height="336" pivotX="-70.4" pivotY="225.95"/>
+	<SubTexture name="GF Look0001" x="3419" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0002" x="3715" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0003" x="3715" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0004" x="4011" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0005" x="4011" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0006" x="4011" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0007" x="4011" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0008" x="4011" y="737" width="291" height="336"/>
+	<SubTexture name="GF Look0009" x="4011" y="737" width="291" height="336"/>
+	<SubTexture name="GF Time to Die sequence0000" x="0" y="1107" width="291" height="338" pivotX="-70.9" pivotY="270.45" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0001" x="0" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0002" x="296" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0003" x="296" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0004" x="592" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0005" x="592" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0006" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0007" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0008" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0009" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0010" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0011" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0012" x="888" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0013" x="1184" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0014" x="1184" y="1107" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0015" x="1480" y="1107" width="291" height="383"/>
+	<SubTexture name="GF Time to Die sequence0016" x="1776" y="1107" width="291" height="383"/>
+	<SubTexture name="GF Time to Die sequence0017" x="2072" y="1107" width="291" height="372" frameX="0" frameY="-11" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0018" x="2368" y="1107" width="291" height="347" frameX="0" frameY="-36" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0019" x="2664" y="1107" width="291" height="346" frameX="0" frameY="-37" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0020" x="2960" y="1107" width="291" height="346" frameX="0" frameY="-37" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0021" x="3256" y="1107" width="291" height="345" frameX="0" frameY="-38" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0022" x="3552" y="1107" width="291" height="344" frameX="0" frameY="-39" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0023" x="3848" y="1107" width="291" height="344" frameX="0" frameY="-39" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0024" x="4144" y="1107" width="291" height="343" frameX="0" frameY="-40" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0025" x="0" y="1495" width="291" height="343" frameX="0" frameY="-40" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0026" x="296" y="1495" width="291" height="342" frameX="0" frameY="-41" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0027" x="592" y="1495" width="291" height="341" frameX="0" frameY="-42" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0028" x="888" y="1495" width="291" height="341" frameX="0" frameY="-42" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0029" x="1184" y="1495" width="291" height="340" frameX="0" frameY="-43" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0030" x="1184" y="1495" width="291" height="340" frameX="0" frameY="-43" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0031" x="1480" y="1495" width="291" height="339" frameX="0" frameY="-44" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0032" x="1184" y="1495" width="291" height="340" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0033" x="1184" y="1495" width="291" height="340" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0034" x="1776" y="1495" width="291" height="338" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0035" x="1480" y="1495" width="291" height="339" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0036" x="1184" y="1495" width="291" height="340" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0037" x="1184" y="1495" width="291" height="340" frameX="0" frameY="-45" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="GF Time to Die sequence0038" x="1776" y="1495" width="291" height="338" frameX="0" frameY="-42" frameWidth="291" frameHeight="383"/>
+	<SubTexture name="gf hair sad0000" x="2072" y="1495" width="288" height="367" pivotX="-6.2" pivotY="-18.2" frameX="-2" frameY="-3" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0001" x="2072" y="1495" width="288" height="367" frameX="-2" frameY="-3" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0002" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0003" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0004" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0005" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0006" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0007" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0008" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0009" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0010" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0011" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0012" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0013" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0014" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0015" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0016" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0017" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0018" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0019" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0020" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0021" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0022" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0023" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0024" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0025" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0026" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0027" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0028" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0029" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0030" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0031" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0032" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0033" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0034" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0035" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0036" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0037" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0038" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0039" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0040" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0041" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0042" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0043" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0044" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0045" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0046" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0047" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0048" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0049" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0050" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0051" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0052" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0053" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0054" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0055" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0056" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0057" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0058" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0059" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0060" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0061" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0062" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0063" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0064" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0065" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0066" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0067" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0068" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0069" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0070" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0071" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0072" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0073" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0074" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0075" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0076" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0077" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0078" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf hair sad0079" x="2365" y="1495" width="288" height="367" frameX="0" frameY="0" frameWidth="290" frameHeight="370"/>
+	<SubTexture name="gf sad0000" x="2658" y="1495" width="284" height="307" pivotX="-14.3" pivotY="-112.55" frameX="-1" frameY="-2" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0001" x="2658" y="1495" width="284" height="307" frameX="-1" frameY="-2" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0002" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0003" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0004" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0005" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0006" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0007" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0008" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0009" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0010" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0011" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0012" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0013" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0014" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0015" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0016" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0017" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0018" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0019" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0020" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0021" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0022" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0023" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0024" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0025" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0026" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0027" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0028" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0029" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0030" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0031" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0032" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0033" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0034" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0035" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0036" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0037" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0038" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0039" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0040" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0041" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0042" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0043" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0044" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0045" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0046" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0047" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0048" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0049" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0050" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0051" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0052" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0053" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0054" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0055" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0056" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0057" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0058" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0059" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0060" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0061" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0062" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0063" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0064" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0065" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0066" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0067" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0068" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0069" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0070" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0071" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0072" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0073" x="3808" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0074" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0075" x="2947" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0076" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0077" x="3234" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0078" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+	<SubTexture name="gf sad0079" x="3521" y="1495" width="282" height="310" frameX="0" frameY="0" frameWidth="285" frameHeight="310"/>
+</TextureAtlas>

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="warpeffect.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="warpeffect0000" x="0" y="0" width="32" height="32" pivotX="157.9" pivotY="157.95" frameX="-7" frameY="-7" frameWidth="48" frameHeight="48"/>
+	<SubTexture name="warpeffect0001" x="37" y="0" width="32" height="32" frameX="-7" frameY="-7" frameWidth="48" frameHeight="48"/>
+	<SubTexture name="warpeffect0002" x="74" y="0" width="48" height="48"/>
+	<SubTexture name="warpeffect0003" x="0" y="53" width="32" height="32" frameX="-8" frameY="-8" frameWidth="48" frameHeight="48"/>
+	<SubTexture name="warpeffect0004" x="37" y="53" width="20" height="20" frameX="-14" frameY="-14" frameWidth="48" frameHeight="48"/>
+</TextureAtlas>

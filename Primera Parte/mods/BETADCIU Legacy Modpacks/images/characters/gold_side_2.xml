@@ -1,0 +1,79 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gold_side_2.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="lost_silver_idle0000" x="0" y="0" width="379" height="504" pivotX="-5.8" pivotY="44.8" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0001" x="0" y="0" width="379" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0002" x="384" y="0" width="385" height="506" frameX="0" frameY="0" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0003" x="774" y="0" width="384" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0004" x="774" y="0" width="384" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0005" x="0" y="0" width="379" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0006" x="0" y="0" width="379" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0007" x="384" y="0" width="385" height="506" frameX="0" frameY="0" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0008" x="774" y="0" width="384" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lost_silver_idle0009" x="774" y="0" width="384" height="504" frameX="-3" frameY="-1" frameWidth="387" frameHeight="506"/>
+	<SubTexture name="lostsilver_d0000" x="1163" y="0" width="432" height="475" pivotX="-101" pivotY="-229.8" frameX="-12" frameY="0" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0001" x="1163" y="0" width="432" height="475" frameX="-12" frameY="0" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0002" x="1600" y="0" width="437" height="398" frameX="-3" frameY="-32" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0003" x="1600" y="0" width="437" height="398" frameX="-3" frameY="-32" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0004" x="2042" y="0" width="440" height="426" frameX="0" frameY="-2" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0005" x="2042" y="0" width="440" height="426" frameX="0" frameY="-2" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0006" x="2042" y="0" width="440" height="426" frameX="0" frameY="-2" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0007" x="2042" y="0" width="440" height="426" frameX="0" frameY="-2" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_d0008" x="2042" y="0" width="440" height="426" frameX="0" frameY="-2" frameWidth="444" frameHeight="475"/>
+	<SubTexture name="lostsilver_imdead0000" x="2487" y="0" width="515" height="578" pivotX="403.45" pivotY="-52.65" frameX="-159" frameY="-41" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0001" x="2487" y="0" width="515" height="578" frameX="-159" frameY="-41" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0002" x="3007" y="0" width="445" height="602" frameX="-206" frameY="-17" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0003" x="3007" y="0" width="445" height="602" frameX="-206" frameY="-17" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0004" x="3457" y="0" width="404" height="611" frameX="-236" frameY="-7" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0005" x="3457" y="0" width="404" height="611" frameX="-236" frameY="-7" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0006" x="0" y="616" width="377" height="618" frameX="-257" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0007" x="0" y="616" width="377" height="618" frameX="-257" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0008" x="382" y="616" width="376" height="618" frameX="-257" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0009" x="382" y="616" width="376" height="618" frameX="-257" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0010" x="763" y="616" width="633" height="671" frameX="0" frameY="-1" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0011" x="763" y="616" width="633" height="671" frameX="0" frameY="-1" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0012" x="1401" y="616" width="632" height="672" frameX="0" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0013" x="2038" y="616" width="591" height="637" frameX="-102" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0014" x="2634" y="616" width="591" height="637" frameX="-102" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0015" x="3230" y="616" width="567" height="628" frameX="-166" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0016" x="0" y="1293" width="567" height="627" frameX="-166" frameY="-1" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0017" x="572" y="1293" width="584" height="619" frameX="-200" frameY="-1" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0018" x="1161" y="1293" width="584" height="620" frameX="-200" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0019" x="1750" y="1293" width="584" height="620" frameX="-200" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0020" x="1750" y="1293" width="584" height="620" frameX="-200" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0021" x="2339" y="1293" width="584" height="620" frameX="-200" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0022" x="2339" y="1293" width="584" height="620" frameX="-200" frameY="-1" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0023" x="1161" y="1293" width="584" height="620" frameX="-200" frameY="-1" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_imdead0024" x="1161" y="1293" width="584" height="620" frameX="-200" frameY="0" frameWidth="784" frameHeight="672"/>
+	<SubTexture name="lostsilver_l0000" x="2928" y="1293" width="555" height="494" pivotX="750.6" pivotY="-125.6" frameX="0" frameY="0" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0001" x="2928" y="1293" width="555" height="494" frameX="0" frameY="0" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0002" x="3488" y="1293" width="549" height="487" frameX="-13" frameY="-11" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0003" x="3488" y="1293" width="549" height="487" frameX="-13" frameY="-11" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0004" x="0" y="1925" width="542" height="471" frameX="-31" frameY="-27" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0005" x="0" y="1925" width="542" height="471" frameX="-31" frameY="-27" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0006" x="0" y="1925" width="542" height="471" frameX="-31" frameY="-27" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0007" x="0" y="1925" width="542" height="471" frameX="-31" frameY="-27" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0008" x="0" y="1925" width="542" height="471" frameX="-31" frameY="-27" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_l0009" x="0" y="1925" width="542" height="471" frameX="-31" frameY="-27" frameWidth="573" frameHeight="498"/>
+	<SubTexture name="lostsilver_r0000" x="547" y="1925" width="441" height="589" pivotX="-380.05" pivotY="-17.75" frameX="-36" frameY="0" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0001" x="547" y="1925" width="441" height="589" frameX="-36" frameY="0" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0002" x="993" y="1925" width="471" height="498" frameX="-10" frameY="-91" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0003" x="993" y="1925" width="471" height="498" frameX="-10" frameY="-91" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0004" x="1469" y="1925" width="448" height="515" frameX="0" frameY="-75" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0005" x="1469" y="1925" width="448" height="515" frameX="0" frameY="-75" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0006" x="1469" y="1925" width="448" height="515" frameX="0" frameY="-75" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0007" x="1469" y="1925" width="448" height="515" frameX="0" frameY="-75" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0008" x="1469" y="1925" width="448" height="515" frameX="0" frameY="-75" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_r0009" x="1469" y="1925" width="448" height="515" frameX="0" frameY="-75" frameWidth="481" frameHeight="590"/>
+	<SubTexture name="lostsilver_u0000" x="1922" y="1925" width="367" height="588" pivotX="-21.25" pivotY="-149.6" frameX="-28" frameY="0" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0001" x="1922" y="1925" width="367" height="588" frameX="-28" frameY="0" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0002" x="2294" y="1925" width="385" height="574" frameX="-17" frameY="-16" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0003" x="2294" y="1925" width="385" height="574" frameX="-17" frameY="-16" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0004" x="2684" y="1925" width="417" height="553" frameX="0" frameY="-38" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0005" x="2684" y="1925" width="417" height="553" frameX="0" frameY="-38" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0006" x="2684" y="1925" width="417" height="553" frameX="0" frameY="-38" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0007" x="2684" y="1925" width="417" height="553" frameX="0" frameY="-38" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0008" x="2684" y="1925" width="417" height="553" frameX="0" frameY="-38" frameWidth="417" frameHeight="591"/>
+	<SubTexture name="lostsilver_u0009" x="2684" y="1925" width="417" height="553" frameX="0" frameY="-38" frameWidth="417" frameHeight="591"/>
+</TextureAtlas>

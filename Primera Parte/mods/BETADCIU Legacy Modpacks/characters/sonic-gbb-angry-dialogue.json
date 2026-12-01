@@ -1,0 +1,153 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SonicOhNo",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-30
+			],
+			"anim": "skid",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-80
+			],
+			"name": "SonicSkid",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "oh no",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SonicOhNo",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				-2
+			],
+			"anim": "listen",
+			"fps": 24,
+			"playerOffsets": [
+				7,
+				0
+			],
+			"name": "SonicListenToMe",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "SonicOhNo",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "SonicOhNo",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "SonicOhNo",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "SonicOhNo",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SONIC_GBB_ANGRY_DIALOGUE",
+	"position": [
+		-35,
+		155
+	],
+	"player_camera_position": [
+		70,
+		0
+	],
+	"playerposition": [
+		-60,
+		155
+	],
+	"healthicon": "sonic-gbb-angry",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		107,
+		255
+	],
+	"camera_position": [
+		40,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="notes.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="noteDown0000" x="0" y="0" width="162" height="158" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="noteLeft0000" x="164" y="0" width="159" height="161" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="noteRight0000" x="0" y="163" width="159" height="161" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="noteUp0000" x="161" y="163" width="162" height="158" pivotX="-168.7" pivotY="-45.05"/>
+</TextureAtlas>

@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "TC Dance Left"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "TC Dance Right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "cheer",
+			"loop": false,
+			"name": "TC Cheer",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/TCSpeakers",
+	"position": [
+		-10,
+		-70
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-10,
+		-70
+	],
+	"healthicon": "tc",
+	"flip_x": false,
+	"healthbar_colors": [
+		215,
+		0,
+		121
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

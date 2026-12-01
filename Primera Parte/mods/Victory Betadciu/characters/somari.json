@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 12,
+			"name": "somari idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"name": "somari left0",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"name": "somari right0",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"name": "somari down0",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"name": "somari up0",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/Somari",
+	"position": [
+		180,
+		630
+	],
+	"player_camera_position": [
+		-50,
+		50
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		180,
+		630
+	],
+	"healthicon": "somari",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		191
+	],
+	"camera_position": [
+		-50,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 4.00000000000001
+}

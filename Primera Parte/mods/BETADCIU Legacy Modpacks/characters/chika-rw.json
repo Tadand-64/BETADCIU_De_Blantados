@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				42,
+				43
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				71,
+				73
+			],
+			"name": "Chika Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-2
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				49,
+				28
+			],
+			"name": "Chika Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-71,
+				-85
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-42,
+				-85
+			],
+			"name": "Chika Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				29,
+				30
+			],
+			"name": "Chika Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-40,
+				65
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-11,
+				95
+			],
+			"name": "Chika Up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Chika_RW",
+	"position": [
+		-20,
+		140
+	],
+	"player_camera_position": [
+		155,
+		55
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-20,
+		140
+	],
+	"healthicon": "chika-rw",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		189,
+		201
+	],
+	"camera_position": [
+		155,
+		55
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

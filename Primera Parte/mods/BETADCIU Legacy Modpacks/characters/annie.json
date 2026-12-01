@@ -1,0 +1,104 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Pico Idle Dance",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				85,
+				15
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Pico Note Right0",
+			"playerOffsets": [
+				76,
+				-4
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-70,
+				-5
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Pico NOTE LEFT0",
+			"playerOffsets": [
+				-81,
+				15
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-37,
+				37
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "pico Up note0",
+			"playerOffsets": [
+				39,
+				37
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				240,
+				-81
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Pico Down Note0",
+			"playerOffsets": [
+				-239,
+				-84
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/annie",
+	"position": [
+		-200,
+		270
+	],
+	"playerposition": [
+		-160,
+		270
+	],
+	"healthicon": "annie",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		32,
+		67
+	],
+	"camera_position": [
+		-90,
+		-40
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1.2
+}

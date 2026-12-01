@@ -1,0 +1,104 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "RuvIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				0
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				160,
+				0
+			],
+			"name": "RuvUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				5
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				110,
+				5
+			],
+			"name": "RuvDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				-60
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				90,
+				0
+			],
+			"name": "RuvLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				100,
+				-60
+			],
+			"name": "RuvRight",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ruv_sheet",
+	"position": [
+		0,
+		-100
+	],
+	"playerposition": [
+		30,
+		-100
+	],
+	"healthicon": "ruv",
+	"flip_x": false,
+	"healthbar_colors": [
+		151,
+		138,
+		166
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

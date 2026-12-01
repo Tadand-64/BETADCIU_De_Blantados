@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				75,
+				-231
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				125,
+				-231
+			],
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				20,
+				-16
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				70,
+				13
+			],
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-58,
+				47
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-8,
+				47
+			],
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-113,
+				13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				7,
+				-16
+			],
+			"indices": [],
+			"name": "right"
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/jota",
+	"position": [
+		-30,
+		40
+	],
+	"player_camera_position": [
+		230,
+		80
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		50,
+		40
+	],
+	"healthicon": "jota-v",
+	"flip_x": false,
+	"healthbar_colors": [
+		101,
+		76,
+		78
+	],
+	"camera_position": [
+		-70,
+		80
+	],
+	"noteSkin": "vloo",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

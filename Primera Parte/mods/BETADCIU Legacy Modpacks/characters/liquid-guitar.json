@@ -1,0 +1,182 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				101,
+				-3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				101,
+				-3
+			],
+			"name": "liquid chris guitar left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-16,
+				-32
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-16,
+				-32
+			],
+			"name": "liquid chris down guitar",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-14,
+				20
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-14,
+				20
+			],
+			"name": "liquid chris up guitar",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-39,
+				1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-39,
+				1
+			],
+			"name": "liquid chris right guitar",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				4,
+				-5
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				4,
+				-5
+			],
+			"name": "liquid chris hey guitar",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				8
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"playerOffsets": [
+				5,
+				8
+			],
+			"name": "liquid chris post solo",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				22,
+				137
+			],
+			"anim": "shocked",
+			"fps": 24,
+			"playerOffsets": [
+				22,
+				137
+			],
+			"name": "liquid chris shocked",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1760,
+				99
+			],
+			"anim": "transition",
+			"fps": 24,
+			"playerOffsets": [
+				1760,
+				99
+			],
+			"name": "liquid back to mic",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "liquid chris idle guitar",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/liquid_guitar",
+	"position": [
+		10,
+		-40
+	],
+	"player_camera_position": [
+		-860,
+		-79
+	],
+	"playerposition": [
+		10,
+		-40
+	],
+	"healthicon": "liquid",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		153,
+		51
+	],
+	"camera_position": [
+		-20,
+		-10
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

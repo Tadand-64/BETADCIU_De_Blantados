@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "garcellotired idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				-9
+			],
+			"playerOffsets": [
+				6,
+				-9
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "garcellotired down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				1
+			],
+			"playerOffsets": [
+				2,
+				1
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "garcellotired up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				-6
+			],
+			"playerOffsets": [
+				0,
+				-7
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "garcellotired right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				28,
+				-7
+			],
+			"playerOffsets": [
+				8,
+				-6
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "garcellotired left0",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tord_assets_2",
+	"position": [
+		50,
+		80
+	],
+	"healthicon": "tord2",
+	"flip_x": false,
+	"healthbar_colors": [
+		193,
+		17,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,26 @@
+{
+    "storyName": "Betadciu1 BETADCIU",
+    "difficulties": "betadciu",
+    "hideFreeplay": false,
+    "weekBackground": "bruh",
+    "weekBefore": "tutorial",
+    "startUnlocked": true,
+    "songs": [
+        [
+            "Victory",
+            "victorytrio",
+            [
+                0,
+                0,
+                0
+            ]
+        ]
+    ],
+    "weekCharacters": [
+        "",
+        "bf",
+        ""
+    ],
+    "hideStoryMode": false,
+    "weekName": "Betadciu1 BETADCIU"
+}

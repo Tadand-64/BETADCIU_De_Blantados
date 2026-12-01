@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				16
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "EddEnterLeft",
+			"indices": [],
+			"playerOffsets": [
+				20,
+				18
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				4
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "EddEnterDown",
+			"indices": [],
+			"playerOffsets": [
+				20,
+				4
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				29
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "EddEnterUp",
+			"indices": [],
+			"playerOffsets": [
+				20,
+				29
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				18
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "EddEnterRight",
+			"indices": [],
+			"playerOffsets": [
+				20,
+				16
+			]
+		},
+		{
+			"offsets": [
+				20,
+				27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "EddEnterIdle",
+			"playerOffsets": [
+				20,
+				27
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SlideTom_Unwell",
+	"position": [
+		-100,
+		50
+	],
+	"playerposition": [
+		-100,
+		50
+	],
+	"healthicon": "tom-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		51,
+		173,
+		51
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 0.7
+}

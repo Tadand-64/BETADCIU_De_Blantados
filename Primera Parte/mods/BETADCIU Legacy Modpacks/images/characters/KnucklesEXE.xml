@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="KnucklesEXE.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Knux Down0000" x="0" y="0" width="398" height="356" pivotX="-460.55" pivotY="-306.7" frameX="0" frameY="-19" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0001" x="0" y="0" width="398" height="356" frameX="0" frameY="-19" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0002" x="403" y="0" width="392" height="366" frameX="-3" frameY="-9" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0003" x="403" y="0" width="392" height="366" frameX="-3" frameY="-9" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0004" x="800" y="0" width="387" height="372" frameX="-5" frameY="-3" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0005" x="800" y="0" width="387" height="372" frameX="-5" frameY="-3" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0006" x="1192" y="0" width="385" height="374" frameX="-6" frameY="-1" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0007" x="1192" y="0" width="385" height="374" frameX="-6" frameY="-1" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0008" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0009" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0010" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0011" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0012" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0013" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Down0014" x="1582" y="0" width="384" height="375" frameX="-7" frameY="0" frameWidth="398" frameHeight="375"/>
+	<SubTexture name="Knux Idle0000" x="1971" y="0" width="295" height="444" pivotX="-431.55" pivotY="-199.75" frameX="0" frameY="-28" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0001" x="1971" y="0" width="295" height="444" frameX="0" frameY="-28" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0002" x="2271" y="0" width="290" height="445" frameX="-5" frameY="-27" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0003" x="2271" y="0" width="290" height="445" frameX="-5" frameY="-27" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0004" x="2566" y="0" width="278" height="452" frameX="-17" frameY="-20" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0005" x="2566" y="0" width="278" height="452" frameX="-17" frameY="-20" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0006" x="2849" y="0" width="278" height="463" frameX="-17" frameY="-9" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0007" x="2849" y="0" width="278" height="463" frameX="-17" frameY="-9" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0008" x="0" y="468" width="279" height="470" frameX="-16" frameY="-2" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0009" x="0" y="468" width="279" height="470" frameX="-16" frameY="-2" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0010" x="284" y="468" width="279" height="472" frameX="-16" frameY="0" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0011" x="284" y="468" width="279" height="472" frameX="-16" frameY="0" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0012" x="284" y="468" width="279" height="472" frameX="-16" frameY="0" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0013" x="284" y="468" width="279" height="472" frameX="-16" frameY="0" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Idle0014" x="284" y="468" width="279" height="472" frameX="-16" frameY="0" frameWidth="295" frameHeight="472"/>
+	<SubTexture name="Knux Left0000" x="568" y="468" width="403" height="407" pivotX="-531.35" pivotY="-320.25" frameX="0" frameY="-2" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0001" x="568" y="468" width="403" height="407" frameX="0" frameY="-2" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0002" x="976" y="468" width="400" height="407" frameX="-3" frameY="-2" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0003" x="976" y="468" width="400" height="407" frameX="-3" frameY="-2" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0004" x="1381" y="468" width="388" height="409" frameX="-13" frameY="0" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0005" x="1381" y="468" width="388" height="409" frameX="-13" frameY="0" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0006" x="1774" y="468" width="378" height="409" frameX="-20" frameY="0" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0007" x="1774" y="468" width="378" height="409" frameX="-20" frameY="0" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0008" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0009" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0010" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0011" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0012" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0013" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Left0014" x="2157" y="468" width="377" height="408" frameX="-21" frameY="-1" frameWidth="403" frameHeight="409"/>
+	<SubTexture name="Knux Right0000" x="2539" y="468" width="404" height="402" pivotX="-489.55" pivotY="-311.9" frameX="0" frameY="-6" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0001" x="2539" y="468" width="404" height="402" frameX="0" frameY="-6" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0002" x="0" y="945" width="394" height="401" frameX="-6" frameY="-7" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0003" x="0" y="945" width="394" height="401" frameX="-6" frameY="-7" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0004" x="399" y="945" width="363" height="407" frameX="-24" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0005" x="399" y="945" width="363" height="407" frameX="-24" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0006" x="767" y="945" width="353" height="408" frameX="-23" frameY="0" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0007" x="767" y="945" width="353" height="408" frameX="-23" frameY="0" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0008" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0009" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0010" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0011" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0012" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0013" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Right0014" x="1125" y="945" width="352" height="407" frameX="-23" frameY="-1" frameWidth="404" frameHeight="408"/>
+	<SubTexture name="Knux Up0000" x="1482" y="945" width="327" height="520" pivotX="-409.8" pivotY="-155.65" frameX="-10" frameY="0" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0001" x="1482" y="945" width="327" height="520" frameX="-10" frameY="0" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0002" x="1814" y="945" width="338" height="508" frameX="-4" frameY="-12" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0003" x="1814" y="945" width="338" height="508" frameX="-4" frameY="-12" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0004" x="2157" y="945" width="344" height="503" frameX="-1" frameY="-17" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0005" x="2157" y="945" width="344" height="503" frameX="-1" frameY="-17" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0006" x="2506" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0007" x="2506" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0008" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0009" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0010" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0011" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0012" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0013" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+	<SubTexture name="Knux Up0014" x="2857" y="945" width="346" height="500" frameX="0" frameY="-20" frameWidth="346" frameHeight="520"/>
+</TextureAtlas>

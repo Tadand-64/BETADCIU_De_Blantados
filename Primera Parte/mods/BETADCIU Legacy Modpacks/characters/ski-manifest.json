@@ -1,0 +1,183 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-2
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "m ski idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				-2
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-loop",
+			"fps": 24,
+			"name": "m ski loop idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				97,
+				48
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "m ski up",
+			"indices": [],
+			"playerOffsets": [
+				-43,
+				38
+			]
+		},
+		{
+			"offsets": [
+				130,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "m ski left",
+			"playerOffsets": [
+				-130,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				13,
+				-10
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "m ski right",
+			"indices": [],
+			"playerOffsets": [
+				133,
+				-20
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				50,
+				-3
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "m ski down",
+			"indices": [],
+			"playerOffsets": [
+				30,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				106,
+				48
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "m ski miss up",
+			"playerOffsets": [
+				-34,
+				48
+			]
+		},
+		{
+			"offsets": [
+				128,
+				15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "m ski miss left",
+			"playerOffsets": [
+				-132,
+				-5
+			]
+		},
+		{
+			"offsets": [
+				15,
+				-15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "m ski miss right",
+			"playerOffsets": [
+				145,
+				-35
+			]
+		},
+		{
+			"offsets": [
+				47,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "m ski miss down",
+			"playerOffsets": [
+				27,
+				-10
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ski_manifest",
+	"position": [
+		30,
+		120
+	],
+	"player_camera_position": [
+		90,
+		80
+	],
+	"playerposition": [
+		30,
+		120
+	],
+	"healthicon": "ski-manifest",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		90,
+		80
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

@@ -1,0 +1,124 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				41,
+				-26
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				41,
+				-26
+			],
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				65,
+				-91
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				65,
+				-91
+			],
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-51,
+				37
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-51,
+				37
+			],
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-53,
+				-27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-53,
+				-27
+			],
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				-58,
+				-55
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"playerOffsets": [
+				-58,
+				-55
+			],
+			"indices": [],
+			"name": "hey"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/steph_am",
+	"position": [
+		-410,
+		-20
+	],
+	"player_camera_position": [
+		220,
+		-80
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-85,
+		-20
+	],
+	"healthicon": "steph-am",
+	"flip_x": true,
+	"healthbar_colors": [
+		98,
+		44,
+		38
+	],
+	"camera_position": [
+		540,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

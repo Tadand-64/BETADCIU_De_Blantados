@@ -1,0 +1,168 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				108,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "Fleet left"
+		},
+		{
+			"offsets": [
+				31,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-37,
+				-23
+			],
+			"indices": [],
+			"name": "Fleet down"
+		},
+		{
+			"offsets": [
+				103,
+				-53
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-58,
+				-52
+			],
+			"indices": [],
+			"name": "Fleet up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-60,
+				-8
+			],
+			"indices": [],
+			"name": "Fleet right"
+		},
+		{
+			"offsets": [
+				-11,
+				-4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"playerOffsets": [
+				-60,
+				-12
+			],
+			"indices": [],
+			"name": "MISS Fleet right"
+		},
+		{
+			"offsets": [
+				118,
+				-11
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"playerOffsets": [
+				7,
+				-3
+			],
+			"indices": [],
+			"name": "MISS Fleet left"
+		},
+		{
+			"offsets": [
+				106,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"playerOffsets": [
+				-57,
+				-21
+			],
+			"indices": [],
+			"name": "MISS Fleet up"
+		},
+		{
+			"offsets": [
+				48,
+				-34
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"playerOffsets": [
+				-31,
+				-35
+			],
+			"indices": [],
+			"name": "MISS Fleet down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Fleet left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/fleetway_phantasm",
+	"position": [
+		50,
+		215
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		0,
+		215
+	],
+	"healthicon": "fleetway-phantasm",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		170,
+		48
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "normal",
+	"sing_duration": 6.1,
+	"isPlayerChar": true,
+	"scale": 1
+}

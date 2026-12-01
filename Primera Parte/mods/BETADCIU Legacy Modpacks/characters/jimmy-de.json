@@ -1,0 +1,213 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				130,
+				-40
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				119,
+				-7
+			],
+			"name": "JimLeftDifPer0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				130,
+				30
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				124,
+				66
+			],
+			"name": "JimLeftDifPerMISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				-15
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				35,
+				11
+			],
+			"name": "JimDownDifPer0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				55
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				60,
+				79
+			],
+			"name": "JimDownDifPerMISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				84,
+				-49
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				71,
+				-9
+			],
+			"name": "JimUpDifPer0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				94,
+				-9
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				78,
+				33
+			],
+			"name": "JimUpDifPerMISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				49,
+				-78
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				12,
+				-48
+			],
+			"name": "JimRightDifPer0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				49,
+				-68
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				10,
+				-40
+			],
+			"name": "JimRightDifPerMISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				4,
+				-32
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "JimIdleDifPer0",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				-26
+			],
+			"anim": "mad",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "JimIdleDifPerMAD",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-28
+			],
+			"anim": "laugh",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "JimIdleDifPerLaugh",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"playerOffsets": [
+				58,
+				-100
+			],
+			"name": "JimDodgeDifPer",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/JimDeadEnd",
+	"position": [
+		-90,
+		0
+	],
+	"player_camera_position": [
+		250,
+		-80
+	],
+	"playerposition": [
+		-90,
+		0
+	],
+	"healthicon": "jimmy-de",
+	"flip_x": true,
+	"healthbar_colors": [
+		75,
+		222,
+		26
+	],
+	"camera_position": [
+		250,
+		-80
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": true,
+	"scale": 1
+}

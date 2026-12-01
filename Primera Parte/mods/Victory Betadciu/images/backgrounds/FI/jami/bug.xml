@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bug.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Bug0000" x="0" y="0" width="101" height="69" frameX="0" frameY="-1" frameWidth="101" frameHeight="70"/>
+	<SubTexture name="Bug0001" x="0" y="0" width="101" height="69" frameX="0" frameY="-1" frameWidth="101" frameHeight="70"/>
+	<SubTexture name="Bug0002" x="106" y="0" width="101" height="69" frameX="0" frameY="0" frameWidth="101" frameHeight="70"/>
+	<SubTexture name="Bug0003" x="106" y="0" width="101" height="69" frameX="0" frameY="0" frameWidth="101" frameHeight="70"/>
+	<SubTexture name="Bug0004" x="0" y="74" width="101" height="70"/>
+	<SubTexture name="Bug0005" x="0" y="74" width="101" height="70"/>
+	<SubTexture name="Bug0006" x="106" y="74" width="101" height="68" frameX="0" frameY="-1" frameWidth="101" frameHeight="70"/>
+	<SubTexture name="Bug0007" x="106" y="74" width="101" height="68" frameX="0" frameY="-1" frameWidth="101" frameHeight="70"/>
+</TextureAtlas>

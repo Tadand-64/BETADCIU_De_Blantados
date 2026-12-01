@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "neo idle"
+		},
+		{
+			"offsets": [
+				70,
+				-13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				40,
+				-35
+			],
+			"indices": [],
+			"name": "neo left"
+		},
+		{
+			"offsets": [
+				35,
+				-35
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-70,
+				-13
+			],
+			"indices": [],
+			"name": "neo right"
+		},
+		{
+			"offsets": [
+				100,
+				-62
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				0,
+				-62
+			],
+			"indices": [],
+			"name": "neo down"
+		},
+		{
+			"offsets": [
+				-10,
+				34
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				10,
+				34
+			],
+			"indices": [],
+			"name": "neo up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/neonight_le",
+	"position": [
+		-30,
+		40
+	],
+	"player_camera_position": [
+		90,
+		60
+	],
+	"playerposition": [
+		-40,
+		40
+	],
+	"healthicon": "neonight",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		82,
+		146
+	],
+	"camera_position": [
+		40,
+		60
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 0.9
+}

@@ -1,0 +1,102 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [0, 0],
+			"name": "kyoko_idle",
+			"indices": [30, 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+		},
+		{
+			"loop": false,
+			"offsets": [-206, 114],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [1, 27],
+			"name": "kyoko_right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [264, 209],
+			"anim": "entrance",
+			"fps": 24,
+			"playerOffsets": [213, 213],
+			"name": "kyoko_enterance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [368, 93],
+			"anim": "attack",
+			"fps": 24,
+			"playerOffsets": [782, 95],
+			"name": "kyoko_attack",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [123, 23],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [-40, 115],
+			"name": "kyoko_left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-168, 67],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [45, 66],
+			"name": "kyoko_down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [190, 227],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [-61, 232],
+			"name": "kyoko_up",
+			"indices": []
+		},
+		{
+			"offsets": [123, 23],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT-loop",
+			"indices": [6, 7, 8],
+			"name": "kyoko_left",
+			"playerOffsets": [0, 27]
+		},
+		{
+			"offsets": [190, 227],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP-loop",
+			"indices": [6, 7, 8],
+			"name": "kyoko_up",
+			"playerOffsets": [-60, 233]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/kyoko",
+	"position": [-180, 50],
+	"player_camera_position": [800, 0],
+	"playerposition": [
+		-180,
+		50
+	],
+	"healthicon": "kyoko",
+	"flip_x": false,
+	"healthbar_colors": [251, 0, 88],
+	"camera_position": [800, 0],
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

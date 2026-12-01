@@ -1,0 +1,318 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-24,
+				68
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-24,
+				68
+			],
+			"name": "solid guitar up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				4,
+				5
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				4,
+				5
+			],
+			"name": "solid guitar down",
+			"indices": []
+		},
+		{
+			"offsets": [
+				11,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				11,
+				23
+			],
+			"indices": [],
+			"name": "solid guitar left"
+		},
+		{
+			"offsets": [
+				-37,
+				31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-37,
+				31
+			],
+			"indices": [],
+			"name": "solid guitar right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				16
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				16
+			],
+			"name": "solid guitar miss down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-48,
+				75
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-48,
+				75
+			],
+			"name": "solid guitar miss up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-33,
+				65
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-33,
+				65
+			],
+			"name": "solid guitar miss right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				32
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				15,
+				32
+			],
+			"name": "solid guitar miss left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-14,
+				27
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				-14,
+				27
+			],
+			"name": "solid guitar hey",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				3,
+				20
+			],
+			"anim": "idle-loop",
+			"fps": 24,
+			"playerOffsets": [
+				3,
+				20
+			],
+			"name": "solid guitar idle",
+			"indices": [
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				3,
+				20
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				3,
+				20
+			],
+			"name": "solid guitar idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				33
+			],
+			"anim": "reaction",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				33
+			],
+			"name": "live chris reaction",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-10,
+				33
+			],
+			"anim": "reaction-loop",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				33
+			],
+			"name": "live chris reaction",
+			"indices": [
+				25,
+				26,
+				27,
+				28,
+				29,
+				30,
+				31,
+				32,
+				33,
+				34,
+				35,
+				36,
+				37,
+				38,
+				39,
+				40,
+				41,
+				42,
+				43,
+				44,
+				45
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				33
+			],
+			"anim": "stop",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				33
+			],
+			"name": "live chris reaction",
+			"indices": [
+				69,
+				70,
+				71,
+				72,
+				73,
+				74,
+				75,
+				76,
+				77,
+				78
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-10,
+				33
+			],
+			"anim": "stop-loop",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				33
+			],
+			"name": "live chris reaction",
+			"indices": [
+				79,
+				80,
+				81,
+				82
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "transition",
+			"loop": false,
+			"name": "solid guitar transition",
+			"playerOffsets": [
+				17,
+				26
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/solid_guitar",
+	"position": [
+		35,
+		260
+	],
+	"player_camera_position": [
+		210,
+		-15
+	],
+	"playerposition": [
+		25,
+		290
+	],
+	"healthicon": "solid",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		55,
+		60
+	],
+	"camera_position": [
+		210,
+		-15
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Sasha_Assets.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Idle0000" x="0" y="0" width="673" height="706" pivotX="386.9" pivotY="393.15" frameX="-6" frameY="-22" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0001" x="0" y="0" width="673" height="706" frameX="-6" frameY="-22" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0002" x="678" y="0" width="683" height="712" frameX="-2" frameY="-16" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0003" x="678" y="0" width="683" height="712" frameX="-2" frameY="-16" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0004" x="1366" y="0" width="687" height="717" frameX="0" frameY="-11" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0005" x="1366" y="0" width="687" height="717" frameX="0" frameY="-11" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0006" x="2058" y="0" width="687" height="723" frameX="0" frameY="-5" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0007" x="2058" y="0" width="687" height="723" frameX="0" frameY="-5" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0008" x="2750" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0009" x="2750" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0010" x="3436" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0011" x="3436" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0012" x="3436" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0013" x="3436" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Idle0014" x="3436" y="0" width="681" height="728" frameX="-3" frameY="0" frameWidth="687" frameHeight="728"/>
+	<SubTexture name="Sing Down0000" x="4122" y="0" width="578" height="745" pivotX="300.95" pivotY="420.3" frameX="0" frameY="-28" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0001" x="4122" y="0" width="578" height="745" frameX="0" frameY="-28" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0002" x="0" y="750" width="525" height="773" frameX="-26" frameY="0" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0003" x="0" y="750" width="525" height="773" frameX="-26" frameY="0" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0004" x="0" y="750" width="525" height="773" frameX="-26" frameY="0" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0005" x="0" y="750" width="525" height="773" frameX="-26" frameY="0" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0006" x="0" y="750" width="525" height="773" frameX="-26" frameY="0" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Down0007" x="0" y="750" width="525" height="773" frameX="-26" frameY="0" frameWidth="578" frameHeight="773"/>
+	<SubTexture name="Sing Left0000" x="530" y="750" width="688" height="616" pivotX="522.45" pivotY="286.8" frameX="0" frameY="-10" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0001" x="530" y="750" width="688" height="616" frameX="0" frameY="-10" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0002" x="1223" y="750" width="681" height="623" frameX="-18" frameY="0" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0003" x="1223" y="750" width="681" height="623" frameX="-18" frameY="0" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0004" x="1223" y="750" width="681" height="623" frameX="-18" frameY="0" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0005" x="1223" y="750" width="681" height="623" frameX="-18" frameY="0" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0006" x="1223" y="750" width="681" height="623" frameX="-18" frameY="0" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Left0007" x="1223" y="750" width="681" height="623" frameX="-18" frameY="0" frameWidth="699" frameHeight="626"/>
+	<SubTexture name="Sing Right0000" x="1909" y="750" width="690" height="678" pivotX="183.45" pivotY="347.8" frameX="0" frameY="0" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0001" x="1909" y="750" width="690" height="678" frameX="0" frameY="0" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0002" x="2604" y="750" width="702" height="671" frameX="-1" frameY="-4" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0003" x="2604" y="750" width="702" height="671" frameX="-1" frameY="-4" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0004" x="2604" y="750" width="702" height="671" frameX="-1" frameY="-4" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0005" x="2604" y="750" width="702" height="671" frameX="-1" frameY="-4" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0006" x="2604" y="750" width="702" height="671" frameX="-1" frameY="-4" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Right0007" x="2604" y="750" width="702" height="671" frameX="-1" frameY="-4" frameWidth="703" frameHeight="678"/>
+	<SubTexture name="Sing Up0000" x="3311" y="750" width="714" height="893" pivotX="469.45" pivotY="568.6" frameX="-3" frameY="0" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0001" x="3311" y="750" width="714" height="893" frameX="-3" frameY="0" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0002" x="4030" y="750" width="713" height="863" frameX="0" frameY="-31" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0003" x="4030" y="750" width="713" height="863" frameX="0" frameY="-31" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0004" x="4030" y="750" width="713" height="863" frameX="0" frameY="-31" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0005" x="4030" y="750" width="713" height="863" frameX="0" frameY="-31" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0006" x="4030" y="750" width="713" height="863" frameX="0" frameY="-31" frameWidth="717" frameHeight="894"/>
+	<SubTexture name="Sing Up0007" x="4030" y="750" width="713" height="863" frameX="0" frameY="-31" frameWidth="717" frameHeight="894"/>
+</TextureAtlas>

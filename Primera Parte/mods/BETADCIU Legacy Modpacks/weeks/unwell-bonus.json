@@ -1,0 +1,44 @@
+{
+	"storyName": "BONUS SONGS Pt. 26",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Roasted-Remix",
+			"bendy-da",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Tone-It-Down",
+			"tord-c",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Food Theory",
+			"matpat-o",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "BONUS SONGS Pt. 27"
+}

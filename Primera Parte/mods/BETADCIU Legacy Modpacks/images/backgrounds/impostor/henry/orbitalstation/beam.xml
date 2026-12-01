@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="beam.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="beam0000" x="0" y="0" width="311" height="627" pivotX="0" pivotY="0" frameX="0" frameY="0" frameWidth="312" frameHeight="627"/>
+	<SubTexture name="beam0001" x="316" y="0" width="311" height="627" frameX="0" frameY="0" frameWidth="312" frameHeight="627"/>
+	<SubTexture name="beam0002" x="632" y="0" width="311" height="627" frameX="0" frameY="0" frameWidth="312" frameHeight="627"/>
+	<SubTexture name="beam0003" x="948" y="0" width="312" height="627"/>
+	<SubTexture name="blur0000" x="1265" y="0" width="234" height="406" pivotX="0" pivotY="33" frameX="0" frameY="-33" frameWidth="234" frameHeight="462"/>
+	<SubTexture name="blur0001" x="1504" y="0" width="140" height="462" frameX="-57" frameY="0" frameWidth="234" frameHeight="462"/>
+	<SubTexture name="blur0002" x="1649" y="0" width="2" height="2" frameX="-139" frameY="-211" frameWidth="234" frameHeight="462"/>
+</TextureAtlas>

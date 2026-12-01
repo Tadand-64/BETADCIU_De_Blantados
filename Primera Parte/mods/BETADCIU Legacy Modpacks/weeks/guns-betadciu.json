@@ -1,0 +1,26 @@
+{
+	"storyName": "BETADCIU Pt. 1",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Guns",
+			"tankman",
+			[
+				231,
+				139,
+				7
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "BETADCIU Pt. 1"
+}

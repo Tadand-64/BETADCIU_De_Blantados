@@ -1,0 +1,214 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				-5,
+				0
+			],
+			"name": "BF idle dance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				27
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-5,
+				23
+			],
+			"name": "BF NOTE UP0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				5
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				8,
+				6
+			],
+			"name": "BF NOTE DOWN0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-9,
+				27
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				26
+			],
+			"name": "BF NOTE UP MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-21,
+				1
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				9,
+				1
+			],
+			"name": "BF NOTE DOWN MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				1
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				1
+			],
+			"name": "BF HEY",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				1
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				0
+			],
+			"name": "BF HEY",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-82,
+				-6
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-1,
+				0
+			],
+			"name": "BF NOTE LEFT0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-8,
+				-1
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				2,
+				-2
+			],
+			"name": "BF NOTE RIGHT0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-81,
+				-4
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-1
+			],
+			"name": "BF NOTE LEFT MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				1
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				1
+			],
+			"name": "BF NOTE RIGHT MISS",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-4,
+				0
+			],
+			"anim": "scared",
+			"fps": 24,
+			"playerOffsets": [
+				-4,
+				0
+			],
+			"name": "BF idle shaking",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/foob",
+	"position": [
+		-80,
+		280
+	],
+	"player_camera_position": [
+		130,
+		0
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		0,
+		280
+	],
+	"healthicon": "foob",
+	"flip_x": true,
+	"healthbar_colors": [
+		55,
+		192,
+		253
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

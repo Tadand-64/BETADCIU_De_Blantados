@@ -1,0 +1,11 @@
+{
+	"directory": "",
+	"defaultZoom": 0.6,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/impostor/", ""],
+
+	"boyfriend": [1000, 120],
+	"girlfriend": [400, 100],
+	"opponent": [210, 100],
+	"hide_girlfriend": true
+}

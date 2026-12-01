@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				12,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "TomLeft",
+			"playerOffsets": [
+				-2,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				25,
+				-72
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "TomDown",
+			"playerOffsets": [
+				-15,
+				-72
+			]
+		},
+		{
+			"offsets": [
+				-15,
+				27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "TomUp",
+			"playerOffsets": [
+				-80,
+				27
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				-3
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "TomRight",
+			"playerOffsets": [
+				-63,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "TomIdle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				8,
+				-3
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "TomHEY!!",
+			"indices": [],
+			"playerOffsets": [
+				-71,
+				-3
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tom_c",
+	"position": [
+		30,
+		80
+	],
+	"playerposition": [
+		-30,
+		80
+	],
+	"healthicon": "tom-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		55,
+		22,
+		206
+	],
+	"camera_position": [
+		-90,
+		80
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

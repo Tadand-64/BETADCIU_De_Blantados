@@ -1,0 +1,172 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				-171
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "phone dance",
+			"playerOffsets": [
+				0,
+				-171
+			]
+		},
+		{
+			"offsets": [
+				7,
+				-28
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "phone left",
+			"playerOffsets": [
+				7,
+				-28
+			]
+		},
+		{
+			"offsets": [
+				-38,
+				-63
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "phone right",
+			"playerOffsets": [
+				-38,
+				-63
+			]
+		},
+		{
+			"offsets": [
+				28,
+				-187
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "phone down",
+			"playerOffsets": [
+				28,
+				-187
+			]
+		},
+		{
+			"offsets": [
+				-19,
+				-60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "phone up",
+			"playerOffsets": [
+				-19,
+				-60
+			]
+		},
+		{
+			"offsets": [
+				26,
+				64
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "ring-end",
+			"indices": [],
+			"name": "phone ring end",
+			"playerOffsets": [
+				26,
+				64
+			]
+		},
+		{
+			"offsets": [
+				113,
+				196
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "ring-mid",
+			"indices": [
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16
+			],
+			"name": "phone ring0",
+			"playerOffsets": [
+				113,
+				196
+			]
+		},
+		{
+			"offsets": [
+				113,
+				196
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "ring-start",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5
+			],
+			"name": "phone ring0",
+			"playerOffsets": [
+				113,
+				196
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/phone",
+	"position": [
+		190,
+		100
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		190,
+		50
+	],
+	"healthicon": "phone-guy",
+	"flip_x": false,
+	"healthbar_colors": [
+		234,
+		40,
+		77
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				110,
+				46
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Skeleton NOTE LEFT",
+			"indices": [],
+			"playerOffsets": [
+				80,
+				6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Skeleton NOTE Right",
+			"indices": [],
+			"playerOffsets": [
+				-5,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				-351
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Skeleton NOTE DOWN",
+			"indices": [],
+			"playerOffsets": [
+				-40,
+				-251
+			]
+		},
+		{
+			"offsets": [
+				95,
+				107
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Skeleton NOTE UP",
+			"playerOffsets": [
+				64,
+				69
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft",
+			"indices": [],
+			"name": "Skeleton Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight",
+			"indices": [],
+			"name": "Skeleton Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/skeleton",
+	"position": [
+		60,
+		190
+	],
+	"playerposition": [
+		90,
+		270
+	],
+	"healthicon": "skeleton",
+	"flip_x": false,
+	"healthbar_colors": [
+		142,
+		82,
+		89
+	],
+	"camera_position": [
+		-70,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1.4
+}

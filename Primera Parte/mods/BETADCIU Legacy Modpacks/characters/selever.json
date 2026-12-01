@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-50
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-50
+			],
+			"name": "SelIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				5
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-60,
+				5
+			],
+			"name": "SelUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				-107
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				15,
+				-107
+			],
+			"name": "SelDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-37,
+				-56
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				29,
+				-30
+			],
+			"name": "SelLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-30
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				13,
+				-56
+			],
+			"name": "SelRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-40,
+				-32
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				10,
+				-32
+			],
+			"name": "SelHey",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/fuckboi_sheet",
+	"position": [
+		-50,
+		-75
+	],
+	"playerposition": [
+		-20,
+		-75
+	],
+	"healthicon": "selever",
+	"flip_x": false,
+	"healthbar_colors": [
+		150,
+		34,
+		79
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,115 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="sky_ski_manifest.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SKY M DOWN0000" x="0" y="2573" width="459" height="472" pivotX="13.6" pivotY="-122.8" frameX="-13" frameY="-3" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0001" x="1275" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0002" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0003" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0004" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0005" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0006" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0007" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0008" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0009" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0010" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0011" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0012" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M DOWN0013" x="1765" y="2571" width="485" height="485" frameX="0" frameY="-4" frameWidth="485" frameHeight="489"/>
+	<SubTexture name="SKY M ID0000" x="0" y="1353" width="420" height="609" pivotX="-10" pivotY="17"/>
+	<SubTexture name="SKY M ID0001" x="0" y="1353" width="420" height="609"/>
+	<SubTexture name="SKY M ID0002" x="1299" y="1949" width="420" height="605" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0003" x="1299" y="1949" width="420" height="605" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0004" x="425" y="1953" width="420" height="601" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0005" x="425" y="1953" width="420" height="601" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0006" x="850" y="2543" width="420" height="594" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0007" x="850" y="2543" width="420" height="594" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0008" x="1724" y="1967" width="420" height="599" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0009" x="1724" y="1967" width="420" height="599" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0010" x="0" y="1967" width="420" height="601" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M ID0011" x="0" y="1967" width="420" height="601" frameX="0" frameY="0" frameWidth="420" frameHeight="609"/>
+	<SubTexture name="SKY M LEFT0000" x="1243" y="1353" width="432" height="591" pivotX="62.5" pivotY="2.15"/>
+	<SubTexture name="SKY M LEFT0001" x="425" y="1359" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0002" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0003" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0004" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0005" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0006" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0007" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0008" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0009" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0010" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0011" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0012" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M LEFT0013" x="862" y="1949" width="432" height="589" frameX="0" frameY="0" frameWidth="432" frameHeight="591"/>
+	<SubTexture name="SKY M RIGHT0000" x="1245" y="779" width="640" height="569" pivotX="69.35" pivotY="-14.2" frameX="-2" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0001" x="0" y="776" width="621" height="572" frameX="-21" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0002" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0003" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0004" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0005" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0006" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0007" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0008" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0009" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0010" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0011" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0012" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M RIGHT0013" x="626" y="781" width="612" height="573" frameX="-30" frameY="0" frameWidth="642" frameHeight="573"/>
+	<SubTexture name="SKY M SCREAM0000" x="1245" y="0" width="615" height="774" pivotX="83.25" pivotY="168.4" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0001" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0002" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0003" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0004" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0005" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0006" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0007" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0008" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0009" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0010" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0011" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0012" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0013" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0014" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0015" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0016" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0017" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0018" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0019" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0020" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0021" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0022" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0023" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0024" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0025" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0026" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0027" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0028" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0029" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0030" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0031" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0032" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0033" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0034" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0035" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0036" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0037" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0038" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0039" x="1245" y="0" width="615" height="774" frameX="-3" frameY="-6" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0040" x="626" y="0" width="614" height="776" frameX="-3" frameY="-2" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M SCREAM0041" x="0" y="0" width="621" height="771" frameX="-3" frameY="-11" frameWidth="627" frameHeight="782"/>
+	<SubTexture name="SKY M UP0000" x="1890" y="1314" width="495" height="648" pivotX="50.85" pivotY="84.7" frameX="0" frameY="0" frameWidth="495" frameHeight="652"/>
+	<SubTexture name="SKY M UP0001" x="1865" y="0" width="495" height="652"/>
+	<SubTexture name="SKY M UP0002" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0003" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0004" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0005" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0006" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0007" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0008" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0009" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0010" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0011" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0012" x="1890" y="657" width="495" height="652"/>
+	<SubTexture name="SKY M UP0013" x="1890" y="657" width="495" height="652"/>
+</TextureAtlas>

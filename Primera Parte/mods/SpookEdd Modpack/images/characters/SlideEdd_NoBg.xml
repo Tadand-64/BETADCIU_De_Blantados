@@ -1,0 +1,42 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SlideEdd_NoBG.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EddEnterDown0000" x="0" y="0" width="335" height="357" pivotX="-68.6" pivotY="-57.7" frameX="0" frameY="-4" frameWidth="335" frameHeight="361"/>
+	<SubTexture name="EddEnterDown0001" x="0" y="0" width="335" height="357" frameX="0" frameY="-4" frameWidth="335" frameHeight="361"/>
+	<SubTexture name="EddEnterDown0002" x="340" y="0" width="326" height="356" frameX="-3" frameY="0" frameWidth="335" frameHeight="361"/>
+	<SubTexture name="EddEnterDown0003" x="340" y="0" width="326" height="356" frameX="-3" frameY="0" frameWidth="335" frameHeight="361"/>
+	<SubTexture name="EddEnterDown0004" x="671" y="0" width="326" height="356" frameX="-3" frameY="0" frameWidth="335" frameHeight="361"/>
+	<SubTexture name="EddEnterDown0005" x="671" y="0" width="326" height="356" frameX="-3" frameY="0" frameWidth="335" frameHeight="361"/>
+	<SubTexture name="EddEnterIdle0000" x="1002" y="0" width="299" height="371" pivotX="-71.5" pivotY="-13" frameX="-9" frameY="-9" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0001" x="1002" y="0" width="299" height="371" frameX="-9" frameY="-9" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0002" x="1306" y="0" width="301" height="371" frameX="-5" frameY="-12" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0003" x="1306" y="0" width="301" height="371" frameX="-5" frameY="-12" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0004" x="1612" y="0" width="306" height="380" frameX="0" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0005" x="1612" y="0" width="306" height="380" frameX="0" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0006" x="0" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0007" x="0" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0008" x="310" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0009" x="310" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0010" x="0" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0011" x="0" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0012" x="310" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterIdle0013" x="310" y="385" width="305" height="380" frameX="-1" frameY="0" frameWidth="308" frameHeight="383"/>
+	<SubTexture name="EddEnterLeft0000" x="620" y="385" width="351" height="357" pivotX="-37.75" pivotY="-44.1"/>
+	<SubTexture name="EddEnterLeft0001" x="620" y="385" width="351" height="357"/>
+	<SubTexture name="EddEnterLeft0002" x="976" y="385" width="341" height="357" frameX="-10" frameY="0" frameWidth="351" frameHeight="357"/>
+	<SubTexture name="EddEnterLeft0003" x="976" y="385" width="341" height="357" frameX="-10" frameY="0" frameWidth="351" frameHeight="357"/>
+	<SubTexture name="EddEnterLeft0004" x="1322" y="385" width="341" height="357" frameX="-10" frameY="0" frameWidth="351" frameHeight="357"/>
+	<SubTexture name="EddEnterLeft0005" x="1322" y="385" width="341" height="357" frameX="-10" frameY="0" frameWidth="351" frameHeight="357"/>
+	<SubTexture name="EddEnterRight0000" x="1668" y="385" width="302" height="379" pivotX="-85.9" pivotY="-33.35"/>
+	<SubTexture name="EddEnterRight0001" x="1668" y="385" width="302" height="379"/>
+	<SubTexture name="EddEnterRight0002" x="0" y="770" width="302" height="376" frameX="0" frameY="-1" frameWidth="302" frameHeight="379"/>
+	<SubTexture name="EddEnterRight0003" x="0" y="770" width="302" height="376" frameX="0" frameY="-1" frameWidth="302" frameHeight="379"/>
+	<SubTexture name="EddEnterRight0004" x="307" y="770" width="302" height="375" frameX="0" frameY="-2" frameWidth="302" frameHeight="379"/>
+	<SubTexture name="EddEnterRight0005" x="307" y="770" width="302" height="375" frameX="0" frameY="-2" frameWidth="302" frameHeight="379"/>
+	<SubTexture name="EddEnterUp0000" x="614" y="770" width="295" height="379" pivotX="-76.2" pivotY="-14.15" frameX="0" frameY="0" frameWidth="302" frameHeight="382"/>
+	<SubTexture name="EddEnterUp0001" x="614" y="770" width="295" height="379" frameX="0" frameY="0" frameWidth="302" frameHeight="382"/>
+	<SubTexture name="EddEnterUp0002" x="914" y="770" width="296" height="375" frameX="-6" frameY="-7" frameWidth="302" frameHeight="382"/>
+	<SubTexture name="EddEnterUp0003" x="914" y="770" width="296" height="375" frameX="-6" frameY="-7" frameWidth="302" frameHeight="382"/>
+	<SubTexture name="EddEnterUp0004" x="1215" y="770" width="296" height="375" frameX="-6" frameY="-7" frameWidth="302" frameHeight="382"/>
+</TextureAtlas>

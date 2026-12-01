@@ -1,0 +1,128 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-1,
+				-28
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "matpat idle",
+			"playerOffsets": [
+				-1,
+				-28
+			]
+		},
+		{
+			"offsets": [
+				197,
+				-153
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "matpat left",
+			"playerOffsets": [
+				157,
+				-73
+			]
+		},
+		{
+			"offsets": [
+				93,
+				-70
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "matpat right",
+			"playerOffsets": [
+				84,
+				-140
+			]
+		},
+		{
+			"offsets": [
+				122,
+				-236
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "matpat down",
+			"playerOffsets": [
+				122,
+				-230
+			]
+		},
+		{
+			"offsets": [
+				44,
+				71
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "matpat up",
+			"playerOffsets": [
+				30,
+				61
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-1,
+				-28
+			],
+			"anim": "idle-loop",
+			"fps": 24,
+			"name": "matpat idle",
+			"indices": [
+				10,
+				11,
+				12,
+				13
+			],
+			"playerOffsets": [
+				-1,
+				-28
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/mack",
+	"position": [
+		10,
+		50
+	],
+	"player_camera_position": [
+		-140,
+		140
+	],
+	"playerposition": [
+		10,
+		50
+	],
+	"healthicon": "mack",
+	"flip_x": false,
+	"healthbar_colors": [
+		54,
+		186,
+		132
+	],
+	"camera_position": [
+		-140,
+		140
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

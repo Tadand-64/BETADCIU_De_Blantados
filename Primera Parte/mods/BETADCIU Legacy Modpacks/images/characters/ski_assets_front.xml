@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ski_assets_front.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="ski down0000" x="0" y="0" width="435" height="446" pivotX="496.7" pivotY="482.1"/>
+	<SubTexture name="ski down0001" x="0" y="0" width="435" height="446"/>
+	<SubTexture name="ski down0002" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0003" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0004" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0005" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0006" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0007" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0008" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0009" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0010" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0011" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0012" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0013" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0014" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0015" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0016" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0017" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0018" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0019" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0020" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0021" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0022" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski down0023" x="440" y="0" width="431" height="440" frameX="-2" frameY="-6" frameWidth="435" frameHeight="446"/>
+	<SubTexture name="ski idle0000" x="876" y="0" width="439" height="460" pivotX="501.1" pivotY="507.4" frameX="-3" frameY="-11" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0001" x="876" y="0" width="439" height="460" frameX="-3" frameY="-11" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0002" x="1320" y="0" width="445" height="466" frameX="0" frameY="-5" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0003" x="1320" y="0" width="445" height="466" frameX="0" frameY="-5" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0004" x="1770" y="0" width="431" height="471" frameX="-7" frameY="0" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0005" x="1770" y="0" width="431" height="471" frameX="-7" frameY="0" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0006" x="0" y="476" width="431" height="467" frameX="-7" frameY="-4" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0007" x="0" y="476" width="431" height="467" frameX="-7" frameY="-4" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0008" x="436" y="476" width="431" height="464" frameX="-7" frameY="-7" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0009" x="436" y="476" width="431" height="464" frameX="-7" frameY="-7" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0010" x="436" y="476" width="431" height="464" frameX="-7" frameY="-7" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0011" x="436" y="476" width="431" height="464" frameX="-7" frameY="-7" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0012" x="436" y="476" width="431" height="464" frameX="-7" frameY="-7" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski idle0013" x="436" y="476" width="431" height="464" frameX="-7" frameY="-7" frameWidth="445" frameHeight="471"/>
+	<SubTexture name="ski left0000" x="872" y="476" width="429" height="482" pivotX="553.7" pivotY="520.05" frameX="0" frameY="-2" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0001" x="872" y="476" width="429" height="482" frameX="0" frameY="-2" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0002" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0003" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0004" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0005" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0006" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0007" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0008" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0009" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0010" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0011" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0012" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0013" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0014" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0015" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0016" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0017" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0018" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0019" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0020" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0021" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0022" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski left0023" x="1306" y="476" width="430" height="484" frameX="-7" frameY="0" frameWidth="437" frameHeight="484"/>
+	<SubTexture name="ski right0000" x="1741" y="476" width="432" height="471" pivotX="459.4" pivotY="508.95" frameX="-3" frameY="0" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0001" x="1741" y="476" width="432" height="471" frameX="-3" frameY="0" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0002" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0003" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0004" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0005" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0006" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0007" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0008" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0009" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0010" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0011" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0012" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0013" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0014" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0015" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0016" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0017" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0018" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0019" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0020" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0021" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0022" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski right0023" x="0" y="965" width="430" height="464" frameX="0" frameY="-7" frameWidth="435" frameHeight="471"/>
+	<SubTexture name="ski up0000" x="435" y="965" width="414" height="462" pivotX="491.6" pivotY="498.8" frameX="-6" frameY="0" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0001" x="435" y="965" width="414" height="462" frameX="-6" frameY="0" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0002" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0003" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0004" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0005" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0006" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0007" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0008" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0009" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0010" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0011" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0012" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0013" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0014" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0015" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0016" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0017" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0018" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0019" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0020" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+	<SubTexture name="ski up0021" x="854" y="965" width="425" height="460" frameX="0" frameY="-2" frameWidth="425" frameHeight="462"/>
+</TextureAtlas>

@@ -1,0 +1,131 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="JimDeadEnd.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="JimDodgeDifPer0000" x="0" y="0" width="617" height="767" pivotX="232.55" pivotY="15.9" frameX="0" frameY="-3" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0001" x="0" y="0" width="617" height="767" frameX="0" frameY="-3" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0002" x="622" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0003" x="622" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0004" x="1257" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0005" x="1892" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0006" x="1892" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0007" x="1892" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0008" x="1892" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDodgeDifPer0009" x="1892" y="0" width="630" height="756" frameX="-29" frameY="0" frameWidth="659" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0000" x="2527" y="0" width="611" height="767" pivotX="182.55" pivotY="42.6" frameX="0" frameY="-3" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0001" x="2527" y="0" width="611" height="767" frameX="0" frameY="-3" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0002" x="3143" y="0" width="630" height="756" frameX="-6" frameY="-2" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0003" x="3143" y="0" width="630" height="756" frameX="-6" frameY="-2" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0004" x="3778" y="0" width="629" height="758" frameX="-6" frameY="0" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0005" x="4412" y="0" width="629" height="758" frameX="-6" frameY="0" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0006" x="4412" y="0" width="629" height="758" frameX="-6" frameY="0" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0007" x="4412" y="0" width="629" height="758" frameX="-6" frameY="0" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0008" x="4412" y="0" width="629" height="758" frameX="-6" frameY="0" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPer0009" x="4412" y="0" width="629" height="758" frameX="-6" frameY="0" frameWidth="636" frameHeight="770"/>
+	<SubTexture name="JimDownDifPerMISS0000" x="5046" y="0" width="611" height="767" pivotX="202.1" pivotY="112.75" frameX="-20" frameY="-73" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0001" x="0" y="772" width="613" height="849" frameX="-20" frameY="0" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0002" x="0" y="772" width="613" height="849" frameX="-20" frameY="0" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0003" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0004" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0005" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0006" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0007" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0008" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimDownDifPerMISS0009" x="618" y="772" width="648" height="834" frameX="0" frameY="-15" frameWidth="648" frameHeight="849"/>
+	<SubTexture name="JimIdleDifPer0000" x="1271" y="772" width="619" height="769" pivotX="135" pivotY="25.85" frameX="-7" frameY="0" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0001" x="1271" y="772" width="619" height="769" frameX="-7" frameY="0" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0002" x="1895" y="772" width="629" height="745" frameX="-8" frameY="-29" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0003" x="1895" y="772" width="629" height="745" frameX="-8" frameY="-29" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0004" x="2529" y="772" width="636" height="739" frameX="-10" frameY="-10" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0005" x="2529" y="772" width="636" height="739" frameX="-10" frameY="-10" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0006" x="3170" y="772" width="656" height="730" frameX="-3" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0007" x="3170" y="772" width="656" height="730" frameX="-3" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0008" x="3831" y="772" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0009" x="3831" y="772" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0010" x="4496" y="772" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0011" x="4496" y="772" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0012" x="4496" y="772" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPer0013" x="4496" y="772" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0000" x="5161" y="772" width="619" height="769" pivotX="132.9" pivotY="25.85" frameX="-4" frameY="0" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0001" x="5161" y="772" width="619" height="769" frameX="-4" frameY="0" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0002" x="0" y="1626" width="629" height="745" frameX="-5" frameY="-29" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0003" x="0" y="1626" width="629" height="745" frameX="-5" frameY="-29" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0004" x="634" y="1626" width="636" height="739" frameX="-7" frameY="-10" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0005" x="634" y="1626" width="636" height="739" frameX="-7" frameY="-10" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0006" x="1275" y="1626" width="656" height="730" frameX="0" frameY="-4" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerLaugh0007" x="1275" y="1626" width="656" height="730" frameX="0" frameY="-4" frameWidth="656" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0000" x="1936" y="1626" width="619" height="769" pivotX="135" pivotY="25.85" frameX="-7" frameY="0" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0001" x="1936" y="1626" width="619" height="769" frameX="-7" frameY="0" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0002" x="2560" y="1626" width="629" height="745" frameX="-8" frameY="-29" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0003" x="2560" y="1626" width="629" height="745" frameX="-8" frameY="-29" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0004" x="3194" y="1626" width="636" height="739" frameX="-10" frameY="-10" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0005" x="3194" y="1626" width="636" height="739" frameX="-10" frameY="-10" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0006" x="3835" y="1626" width="656" height="730" frameX="-3" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0007" x="3835" y="1626" width="656" height="730" frameX="-3" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0008" x="4496" y="1626" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0009" x="4496" y="1626" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0010" x="0" y="2400" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0011" x="0" y="2400" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0012" x="0" y="2400" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimIdleDifPerMAD0013" x="0" y="2400" width="660" height="730" frameX="0" frameY="-4" frameWidth="660" frameHeight="774"/>
+	<SubTexture name="JimLeftDifPer0000" x="665" y="2400" width="724" height="684" pivotX="263.7" pivotY="18.95" frameX="0" frameY="-23" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0001" x="665" y="2400" width="724" height="684" frameX="0" frameY="-23" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0002" x="1394" y="2400" width="711" height="707" frameX="-13" frameY="0" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0003" x="1394" y="2400" width="711" height="707" frameX="-13" frameY="0" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0004" x="2110" y="2400" width="714" height="701" frameX="-13" frameY="-6" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0005" x="2110" y="2400" width="714" height="701" frameX="-13" frameY="-6" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0006" x="2110" y="2400" width="714" height="701" frameX="-13" frameY="-6" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0007" x="2110" y="2400" width="714" height="701" frameX="-13" frameY="-6" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0008" x="2110" y="2400" width="714" height="701" frameX="-13" frameY="-6" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPer0009" x="2110" y="2400" width="714" height="701" frameX="-13" frameY="-6" frameWidth="727" frameHeight="707"/>
+	<SubTexture name="JimLeftDifPerMISS0000" x="2829" y="2400" width="724" height="684" pivotX="263.7" pivotY="90.7" frameX="0" frameY="-95" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0001" x="3558" y="2400" width="714" height="790" frameX="-3" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0002" x="3558" y="2400" width="714" height="790" frameX="-3" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0003" x="4277" y="2400" width="706" height="790" frameX="-1" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0004" x="4277" y="2400" width="706" height="790" frameX="-1" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0005" x="4277" y="2400" width="706" height="790" frameX="-1" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0006" x="4277" y="2400" width="706" height="790" frameX="-1" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0007" x="4277" y="2400" width="706" height="790" frameX="-1" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimLeftDifPerMISS0008" x="4277" y="2400" width="706" height="790" frameX="-1" frameY="0" frameWidth="724" frameHeight="790"/>
+	<SubTexture name="JimRightDifPer0000" x="4988" y="2400" width="774" height="670" pivotX="175.45" pivotY="-18.4" frameX="-11" frameY="-1" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPer0001" x="4988" y="2400" width="774" height="670" frameX="-11" frameY="-1" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPer0002" x="0" y="3195" width="788" height="671" frameX="0" frameY="0" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPer0003" x="0" y="3195" width="788" height="671" frameX="0" frameY="0" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPer0004" x="793" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPer0005" x="1588" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPer0006" x="1588" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPer0007" x="1588" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPerChuckle0000" x="2383" y="3195" width="759" height="664" pivotX="175.45" pivotY="-18.4" frameX="-11" frameY="-7" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPerChuckle0001" x="2383" y="3195" width="759" height="664" frameX="-11" frameY="-7" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPerChuckle0002" x="3147" y="3195" width="784" height="670" frameX="0" frameY="-1" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPerChuckle0003" x="3147" y="3195" width="784" height="670" frameX="0" frameY="-1" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPerChuckle0004" x="3936" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPerChuckle0005" x="3936" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPerChuckle0006" x="3936" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPerChuckle0007" x="3936" y="3195" width="790" height="671"/>
+	<SubTexture name="JimRightDifPerMISS0000" x="4988" y="2400" width="774" height="670" pivotX="175.45" pivotY="-18.4" frameX="-2" frameY="-8" frameWidth="790" frameHeight="671"/>
+	<SubTexture name="JimRightDifPerMISS0001" x="4731" y="3195" width="757" height="706" frameX="0" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimRightDifPerMISS0002" x="4731" y="3195" width="757" height="706" frameX="0" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimRightDifPerMISS0003" x="0" y="3906" width="774" height="706" frameX="-6" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimRightDifPerMISS0004" x="0" y="3906" width="774" height="706" frameX="-6" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimRightDifPerMISS0005" x="0" y="3906" width="774" height="706" frameX="-6" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimRightDifPerMISS0006" x="0" y="3906" width="774" height="706" frameX="-6" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimRightDifPerMISS0007" x="0" y="3906" width="774" height="706" frameX="-6" frameY="0" frameWidth="780" frameHeight="706"/>
+	<SubTexture name="JimUpDifPer0000" x="779" y="3906" width="751" height="688" pivotX="202.85" pivotY="13.15" frameX="-18" frameY="-13" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0001" x="779" y="3906" width="751" height="688" frameX="-18" frameY="-13" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0002" x="1535" y="3906" width="763" height="709" frameX="0" frameY="0" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0003" x="1535" y="3906" width="763" height="709" frameX="0" frameY="0" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0004" x="2303" y="3906" width="762" height="705" frameX="0" frameY="-4" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0005" x="2303" y="3906" width="762" height="705" frameX="0" frameY="-4" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0006" x="2303" y="3906" width="762" height="705" frameX="0" frameY="-4" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPer0007" x="2303" y="3906" width="762" height="705" frameX="0" frameY="-4" frameWidth="769" frameHeight="709"/>
+	<SubTexture name="JimUpDifPerMISS0000" x="3070" y="3906" width="751" height="688" pivotX="206.65" pivotY="56.05" frameX="-22" frameY="-56" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0001" x="3826" y="3906" width="744" height="751" frameX="0" frameY="-10" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0002" x="3826" y="3906" width="744" height="751" frameX="0" frameY="-10" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0003" x="4575" y="3906" width="735" height="761" frameX="-4" frameY="0" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0004" x="4575" y="3906" width="735" height="761" frameX="-4" frameY="0" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0005" x="4575" y="3906" width="735" height="761" frameX="-4" frameY="0" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0006" x="4575" y="3906" width="735" height="761" frameX="-4" frameY="0" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0007" x="4575" y="3906" width="735" height="761" frameX="-4" frameY="0" frameWidth="773" frameHeight="761"/>
+	<SubTexture name="JimUpDifPerMISS0008" x="4575" y="3906" width="735" height="761" frameX="-4" frameY="0" frameWidth="773" frameHeight="761"/>
+</TextureAtlas>

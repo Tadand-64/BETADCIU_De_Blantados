@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "dorkly idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				69,
+				-27
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "dorkly left",
+			"indices": [],
+			"playerOffsets": [
+				43,
+				-6
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				55,
+				-16
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "dorkly down",
+			"indices": [],
+			"playerOffsets": [
+				24,
+				-16
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				24,
+				45
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "dorkly up",
+			"indices": [],
+			"playerOffsets": [
+				67,
+				45
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				29,
+				-6
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "dorkly right",
+			"indices": [],
+			"playerOffsets": [
+				-14,
+				-26
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/dorkly_assets",
+	"position": [
+		10,
+		270
+	],
+	"player_camera_position": [
+		0,
+		50
+	],
+	"playerposition": [
+		40,
+		270
+	],
+	"healthicon": "dorkly-sonic",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		51,
+		255
+	],
+	"camera_position": [
+		0,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 2,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "aftonNight idle"
+		},
+		{
+			"offsets": [
+				-41,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-41,
+				0
+			],
+			"indices": [],
+			"name": "aftonNight down"
+		},
+		{
+			"offsets": [
+				-6,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				-6,
+				0
+			],
+			"indices": [],
+			"name": "aftonNight left"
+		},
+		{
+			"offsets": [
+				28,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				28,
+				0
+			],
+			"indices": [],
+			"name": "aftonNight right"
+		},
+		{
+			"offsets": [
+				28,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"playerOffsets": [
+				28,
+				0
+			],
+			"indices": [],
+			"name": "aftonNight up"
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/aftonMad_faf",
+	"position": [
+		190,
+		340
+	],
+	"playerposition": [
+		190,
+		340
+	],
+	"healthicon": "afton-mad-faf",
+	"flip_x": false,
+	"healthbar_colors": [
+		163,
+		87,
+		171
+	],
+	"camera_position": [
+		-160,
+		-220
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 5.34999999999999
+}

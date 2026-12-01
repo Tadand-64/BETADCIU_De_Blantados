@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				444,
+				305
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-80,
+				140
+			],
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				158,
+				26
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-66,
+				3
+			],
+			"name": "Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1303,
+				-200
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				343,
+				-295
+			],
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-75,
+				-589
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-50,
+				-100
+			],
+			"name": "Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Devil",
+	"position": [
+		-130,
+		-695
+	],
+	"playerposition": [
+		-220,
+		-215
+	],
+	"healthicon": "devil",
+	"flip_x": false,
+	"healthbar_colors": [
+		35,
+		50,
+		78
+	],
+	"camera_position": [
+		0,
+		-500
+	],
+	"noteSkin": "cuphead",
+	"sing_duration": 6.09999999999999,
+	"scale": 2
+}

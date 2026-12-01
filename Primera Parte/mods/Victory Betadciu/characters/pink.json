@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [0, 0],
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [10, -12],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [10, -12],
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [42, -10],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [42, -10],
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [1, -2],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [1, -2],
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [-40, 11],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [-40, 11],
+			"indices": [],
+			"name": "Up"
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/pink",
+	"position": [-120, 210],
+	"player_camera_position": [200, 120],
+	"playerposition": [
+		-120,
+		210
+	],
+	"healthicon": "pink",
+	"flip_x": false,
+	"healthbar_colors": [238, 100, 204],
+	"camera_position": [200, 120],
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 0.9,
+	"_editor_isPlayer": true
+}

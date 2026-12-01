@@ -1,0 +1,102 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Jack_idleMicsong3",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				9,
+				37
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Jack_Micsong3 Up0",
+			"playerOffsets": [
+				-33,
+				36
+			]
+		},
+		{
+			"offsets": [
+				-23,
+				-7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Jack_Micsong3 Right0",
+			"playerOffsets": [
+				-37,
+				-2
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				-40
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Jack_Micsong3 Down0",
+			"playerOffsets": [
+				0,
+				-40
+			]
+		},
+		{
+			"offsets": [
+				23,
+				-2
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Jack_Micsong3 Left0",
+			"playerOffsets": [
+				41,
+				-8
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Jacksing3",
+	"position": [
+		130,
+		225
+	],
+	"playerposition": [
+		105,
+		230
+	],
+	"healthicon": "jack",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

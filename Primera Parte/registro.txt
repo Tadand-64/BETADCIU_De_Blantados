@@ -1,0 +1,61 @@
+source/backend/CoolUtil.hx:22: checking for updates...
+source/backend/CoolUtil.hx:27: version online: 1.2.0, your version: 1.2.0
+source/backend/Discord.hx:78: Discord Client initialized
+source/objects/FunkinSoundTray.hx:78: Custom tray added!
+source/objects/Alphabet.hx:325: Reloaded letters successfully (assets/shared/images/alphabet.json)!
+source/states/betadciu/BonusSongsState.hx:716: CURRENT WEEK: spookedd-bonus
+source/states/betadciu/BonusSongsState.hx:525: CHANGED MOD DIRECTORY, RELOADING STUFF
+source/states/LoadingState.hx:653: Removed invalid images: NOTE_assets
+source/states/LoadingState.hx:365: Setting asset folder to shared
+source/backend/Conductor.hx:123: new BPM map BUDDY []
+source/states/PlayState.hx:4793: Setting asset folder to 
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/stages/eddhouse-c-halloween.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:assets/shared/characters/spooky.lua
+source/states/PlayState.hx:1703: ["SPOOKEDD-BASE" CHART INFO]: Ghost Notes Cleared: 0
+source/backend/CoolUtil.hx:182: heh. just removed a dupe of edd-c-extras. no need to thank me
+source/backend/CoolUtil.hx:182: heh. just removed a dupe of slide-edd-c-nobg. no need to thank me
+source/states/PlayState.hx:4711: Character Loaded: edd-c-extras!
+source/states/PlayState.hx:4711: Character Loaded: eduardo-c!
+source/states/PlayState.hx:4711: Character Loaded: edd-c-side!
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/characters/tord-in-bot.lua
+source/states/PlayState.hx:4711: Character Loaded: tord-in-bot!
+source/states/PlayState.hx:4711: Character Loaded: slide-edd-c-nobg!
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/characters/spooky-perspective-flipped.lua
+source/states/PlayState.hx:4711: Character Loaded: spooky-perspective-flipped!
+source/states/PlayState.hx:4711: Character Loaded: slide-eduardo-c-nobg!
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/characters/tord-in-bot-angry.lua
+source/states/PlayState.hx:4711: Character Loaded: tord-in-bot-angry!
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_notetypes/D Type Note.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_notetypes/D Type Note Minus.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_notetypes/Rocket Note.lua
+source/backend/Paths.hx:597: SOUND NOT FOUND: sounds/tordRocketFire, PATH: null
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_events/Blank Event.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_events/Snap Moving Camera To Target.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_events/Flash Camera.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_events/Object Play Animation.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/custom_events/Rocket Warning.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/data/spookedd-base/cameraFollow.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/data/spookedd-base/charGhost.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/data/spookedd-base/CustomHUD.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/data/spookedd-base/script.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/data/spookedd-base/utils.lua
+source/psychlua/HScript.hx:54: initializing haxe interp for: mods/SpookEdd Modpack/data/spookedd-base/utils.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/data/spookedd-base/zCameraFix.lua
+source/backend/Paths.hx:338: Bitmap not found: assets/shared/images/notes/Rocket Note.png | key: images/notes/Rocket Note.png
+source/psychlua/HScript.hx:54: initializing haxe interp for: mods/SpookEdd Modpack/data/spookedd-base/script.lua
+source/psychlua/FunkinLua.hx:570: Closing lua script mods/SpookEdd Modpack/characters/tord-in-bot.lua
+source/psychlua/FunkinLua.hx:2536: lua file loaded succesfully:mods/SpookEdd Modpack/characters/tord-in-bot.lua
+[DBG] hit dType=1 stage=eddhouse-c-halloween boyfriend1.x=-28.15 pos=-28.15 strum0=92 og1=92 og5=732
+[DBG] hit dType=1 stage=eddhouse-c-halloween boyfriend1.x=271.85 pos=-28.15 strum0=92 og1=92 og5=732
+[DBG] timer slideboyfriend1 songSec=tord
+[DBG] timer slideboyfriend1 songSec=tord
+[DBG] timer slideboyfriend1 songSec=tord
+[DBG] hit dType=0 stage=eddhouse-c-halloween boyfriend.x=1249.025 pos=1249.025 strum0=92 og1=92 og5=732
+[DBG] hit dType=0 stage=eddhouse-c-halloween boyfriend.x=949.025 pos=1249.025 strum0=92 og1=92 og5=732
+[DBG] timer slideboyfriend songSec=tord
+source/backend/Paths.hx:597: SOUND NOT FOUND: sounds/tordRocketFire, PATH: null
+[DBG] timer slideboyfriend songSec=tord
+[DBG] hit dType=0 stage=eddhouse-c-halloween boyfriend.x=949.025 pos=1249.025 strum0=92 og1=92 og5=732
+[DBG] timer slideboyfriend songSec=tord
+[DBG] hit dType=1 stage=eddhouse-c-halloween boyfriend1.x=-28.15 pos=-28.15 strum0=92 og1=92 og5=732
+[DBG] hit dType=1 stage=eddhouse-c-halloween boyfriend1.x=271.85 pos=-28.15 strum0=92 og1=92 og5=732

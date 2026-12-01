@@ -1,0 +1,117 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-3,
+				3
+			],
+			"playerOffsets": [
+				-48,
+				3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "cheer",
+			"loop": false,
+			"name": "Cheer"
+		},
+		{
+			"offsets": [
+				0,
+				-33
+			],
+			"playerOffsets": [
+				-47,
+				-33
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Down pose"
+		},
+		{
+			"offsets": [
+				-1,
+				-6
+			],
+			"playerOffsets": [
+				-66,
+				11
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Right pose"
+		},
+		{
+			"offsets": [
+				86,
+				11
+			],
+			"playerOffsets": [
+				-8,
+				-6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Left pose"
+		},
+		{
+			"offsets": [
+				4,
+				27
+			],
+			"playerOffsets": [
+				-45,
+				27
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Up pose"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Giddy Idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/2VPLUS_giddysenpai",
+	"position": [
+		30,
+		17
+	],
+	"playerposition": [
+		-50,
+		17
+	],
+	"healthicon": "2vplus-senpai-giddy",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		170,
+		111
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

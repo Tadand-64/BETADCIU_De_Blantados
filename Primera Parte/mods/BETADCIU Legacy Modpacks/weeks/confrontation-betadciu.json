@@ -1,0 +1,26 @@
+{
+	"storyName": "BETADCIU Pt. 1",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Confrontation",
+			"tails-m",
+			[
+				224,
+				145,
+				82
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "BETADCIU Pt. 1"
+}

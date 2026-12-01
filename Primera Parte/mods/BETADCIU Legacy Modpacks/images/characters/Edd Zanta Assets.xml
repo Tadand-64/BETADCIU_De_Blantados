@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Edd Zanta Assets.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="edd down0000" x="0" y="0" width="361" height="425" pivotX="-14.65" pivotY="-13"/>
+	<SubTexture name="edd idle0000" x="366" y="0" width="380" height="425" pivotX="-2.7" pivotY="0"/>
+	<SubTexture name="edd left0000" x="751" y="0" width="338" height="427" pivotX="-1" pivotY="-6.9"/>
+	<SubTexture name="edd right0000" x="1094" y="0" width="395" height="431" pivotX="-7.15" pivotY="2.3"/>
+	<SubTexture name="edd up0000" x="1494" y="0" width="368" height="441" pivotX="-24.95" pivotY="26.75"/>
+</TextureAtlas>

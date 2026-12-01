@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				180,
+				-30
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				190,
+				0
+			],
+			"name": "darksonic_left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-120
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				120,
+				-120
+			],
+			"name": "darksonic_down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				131
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-20,
+				131
+			],
+			"name": "darksonic_up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-30
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				90,
+				-70
+			],
+			"name": "darksonic_right",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "darksonic_idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/dark_sonic_v",
+	"position": [
+		0,
+		-20
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		120,
+		-20
+	],
+	"healthicon": "dark-sonic-v",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1.2
+}

@@ -1,0 +1,11 @@
+{
+	"directory": "",
+	"defaultZoom": 0.9,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/holofunk/", ""],
+	"countdownAssets": ["ui/holofunk/ready", "ui/holofunk/set", "ui/holofunk/go"],
+
+	"boyfriend": [1090, 400],
+	"girlfriend": [400, 430],
+	"opponent": [100, 400]
+}

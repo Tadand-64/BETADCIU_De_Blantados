@@ -1,0 +1,26 @@
+{
+	"storyName": "Monster",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Easy, Normal, Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"songs": [
+		[
+			"Monster",
+			"monster",
+			[
+				161,
+				161,
+				161
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Monster"
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="numbersSparrow.png" width="773" height="88">
+	<SubTexture name="0" x="211" y="1" width="78" height="86" frameX="-0" frameY="-0" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="1" x="1" y="1" width="45" height="85" frameX="-14" frameY="-1" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="2" x="292" y="1" width="78" height="86" frameX="-0" frameY="-0" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="3" x="373" y="1" width="78" height="86" frameX="-0" frameY="-0" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="4" x="49" y="1" width="78" height="85" frameX="-0" frameY="-1" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="5" x="454" y="1" width="78" height="86" frameX="-0" frameY="-0" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="6" x="535" y="1" width="76" height="86" frameX="-1" frameY="-0" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="7" x="130" y="1" width="78" height="85" frameX="-0" frameY="-1" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="8" x="614" y="1" width="78" height="86" frameX="-0" frameY="-0" frameWidth="78" frameHeight="86"/>
+	<SubTexture name="9" x="695" y="1" width="77" height="86" frameX="-1" frameY="-0" frameWidth="78" frameHeight="86"/>
+</TextureAtlas>

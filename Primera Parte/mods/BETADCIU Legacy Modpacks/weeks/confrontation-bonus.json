@@ -1,0 +1,44 @@
+{
+	"storyName": "Bonus Songs Pt. 1",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"No Good",
+			"ski",
+			[
+				224,
+				145,
+				82
+			]
+		],
+		[
+			"Drowning",
+			"ben-drowned",
+			[
+				224,
+				145,
+				82
+			]
+		],
+		[
+			"Dark-Secrets",
+			"tord-c",
+			[
+				224,
+				145,
+				82
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "Bonus Songs Pt. 1"
+}

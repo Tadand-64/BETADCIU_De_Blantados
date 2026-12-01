@@ -1,0 +1,26 @@
+{
+	"storyName": "BETADCIU Pt. 1",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Lore-D-Side",
+			"mack",
+			[
+				225,
+				108,
+				140
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "BETADCIU Pt. 1"
+}

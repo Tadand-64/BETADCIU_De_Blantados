@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SONIC_GBB_PEELOUT_LEGS.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SonicPeeloutLegs0000" x="0" y="0" width="503" height="384" pivotX="-9.7" pivotY="-224.2" frameX="-11" frameY="0" frameWidth="528" frameHeight="384"/>
+	<SubTexture name="SonicPeeloutLegs0001" x="508" y="0" width="432" height="344" frameX="-47" frameY="-33" frameWidth="528" frameHeight="384"/>
+	<SubTexture name="SonicPeeloutLegs0002" x="945" y="0" width="527" height="378" frameX="-1" frameY="-1" frameWidth="528" frameHeight="384"/>
+	<SubTexture name="SonicPeeloutLegs0003" x="1477" y="0" width="512" height="312" frameX="0" frameY="-66" frameWidth="528" frameHeight="384"/>
+</TextureAtlas>

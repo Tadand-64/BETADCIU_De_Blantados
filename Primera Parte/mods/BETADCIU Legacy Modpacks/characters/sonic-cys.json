@@ -1,0 +1,89 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				120,
+				110
+			],
+			"loop": true,
+			"anim": "idle",
+			"fps": 24,
+			"name": "sonic Idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				120,
+				110
+			],
+			"loop": false,
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "sonic alt",
+			"indices": []
+		},
+		{
+			"offsets": [
+				117,
+				112
+			],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "sonic Up",
+			"indices": []
+		},
+		{
+			"offsets": [
+				120,
+				111
+			],
+			"loop": false,
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "sonic Left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				120,
+				110
+			],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "sonic Right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				121,
+				111
+			],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "sonic Down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sonic-cys",
+	"position": [
+		10,
+		160
+	],
+	"healthicon": "sonic-cys",
+	"flip_x": true,
+	"healthbar_colors": [
+		100,
+		100,
+		255
+	],
+	"camera_position": [
+		250,
+		-55
+	],
+	"sing_duration": 4,
+	"scale": 0.9
+}

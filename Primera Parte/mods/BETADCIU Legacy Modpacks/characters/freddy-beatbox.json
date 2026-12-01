@@ -1,0 +1,122 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				210
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "freddy idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				207
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "freddy right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				207
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "freddy right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				207
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "freddy right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				207
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "freddy right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				208
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "freddy up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				208
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "freddy up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				208
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "freddy up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				208
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "freddy up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/freddybeatbox",
+	"position": [
+		110,
+		290
+	],
+	"healthicon": "freddy-beatbox",
+	"flip_x": false,
+	"healthbar_colors": [
+		215,
+		155,
+		115
+	],
+	"camera_position": [
+		-100,
+		-400
+	],
+	"sing_duration": 4,
+	"scale": 1.8
+}

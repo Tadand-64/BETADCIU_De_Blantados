@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tord_c.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TordIdleDown0000" x="0" y="0" width="423" height="655" pivotX="125.55" pivotY="-23.5" frameX="0" frameY="-9" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0001" x="0" y="0" width="423" height="655" frameX="0" frameY="-9" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0002" x="428" y="0" width="417" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0003" x="428" y="0" width="417" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0004" x="850" y="0" width="418" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0005" x="850" y="0" width="418" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0006" x="1273" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0007" x="1273" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0008" x="1694" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0009" x="1694" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0010" x="2115" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0011" x="2115" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0012" x="2536" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleDown0013" x="2536" y="0" width="416" height="664" frameX="-7" frameY="0" frameWidth="425" frameHeight="664"/>
+	<SubTexture name="TordIdleHEY!!0000" x="2957" y="0" width="428" height="742" pivotX="141.45" pivotY="53.15" frameX="-2" frameY="0" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0001" x="2957" y="0" width="428" height="742" frameX="-2" frameY="0" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0002" x="3390" y="0" width="432" height="739" frameX="-1" frameY="-4" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0003" x="3390" y="0" width="432" height="739" frameX="-1" frameY="-4" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0004" x="3827" y="0" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0005" x="3827" y="0" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0006" x="4267" y="0" width="428" height="742" frameX="-2" frameY="0" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0007" x="4267" y="0" width="428" height="742" frameX="-2" frameY="0" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0008" x="0" y="747" width="432" height="739" frameX="-1" frameY="-4" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0009" x="0" y="747" width="432" height="739" frameX="-1" frameY="-4" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0010" x="437" y="747" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0011" x="437" y="747" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0012" x="877" y="747" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0013" x="877" y="747" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleHEY!!0014" x="3827" y="0" width="435" height="736" frameX="0" frameY="-6" frameWidth="435" frameHeight="743"/>
+	<SubTexture name="TordIdleLeft0000" x="1317" y="747" width="366" height="731" pivotX="143.95" pivotY="45.3" frameX="0" frameY="-3" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0001" x="1317" y="747" width="366" height="731" frameX="0" frameY="-3" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0002" x="1688" y="747" width="382" height="735" frameX="-11" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0003" x="1688" y="747" width="382" height="735" frameX="-11" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0004" x="2075" y="747" width="384" height="734" frameX="-10" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0005" x="2075" y="747" width="384" height="734" frameX="-10" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0006" x="2464" y="747" width="377" height="735" frameX="-11" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0007" x="2464" y="747" width="377" height="735" frameX="-11" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0008" x="2846" y="747" width="374" height="734" frameX="-10" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdleLeft0009" x="2846" y="747" width="374" height="734" frameX="-10" frameY="0" frameWidth="394" frameHeight="735"/>
+	<SubTexture name="TordIdlePlayable0000" x="3225" y="747" width="437" height="726" pivotX="110.35" pivotY="50.95" frameX="0" frameY="-13" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0001" x="3225" y="747" width="437" height="726" frameX="0" frameY="-13" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0002" x="3667" y="747" width="428" height="726" frameX="-2" frameY="-13" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0003" x="3667" y="747" width="428" height="726" frameX="-2" frameY="-13" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0004" x="4100" y="747" width="431" height="736" frameX="-5" frameY="-3" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0005" x="4100" y="747" width="431" height="736" frameX="-5" frameY="-3" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0006" x="0" y="1491" width="426" height="739" frameX="-6" frameY="-1" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0007" x="0" y="1491" width="426" height="739" frameX="-6" frameY="-1" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0008" x="431" y="1491" width="425" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0009" x="431" y="1491" width="425" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0010" x="861" y="1491" width="434" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0011" x="861" y="1491" width="434" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0012" x="1300" y="1491" width="437" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0013" x="1300" y="1491" width="437" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0014" x="1742" y="1491" width="430" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0015" x="1742" y="1491" width="430" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0016" x="2177" y="1491" width="429" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0017" x="2177" y="1491" width="429" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0018" x="2611" y="1491" width="425" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0019" x="2611" y="1491" width="425" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0020" x="431" y="1491" width="425" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0021" x="431" y="1491" width="425" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0022" x="861" y="1491" width="434" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0023" x="861" y="1491" width="434" height="740" frameX="-6" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdlePlayable0024" x="1300" y="1491" width="437" height="739" frameX="-5" frameY="0" frameWidth="442" frameHeight="740"/>
+	<SubTexture name="TordIdleRight0000" x="3041" y="1491" width="469" height="743" pivotX="116.1" pivotY="54.5" frameX="0" frameY="0" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0001" x="3041" y="1491" width="469" height="743" frameX="0" frameY="0" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0002" x="3515" y="1491" width="478" height="741" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0003" x="3515" y="1491" width="478" height="741" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0004" x="3998" y="1491" width="479" height="740" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0005" x="3998" y="1491" width="479" height="740" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0006" x="0" y="2239" width="474" height="741" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0007" x="0" y="2239" width="474" height="741" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0008" x="479" y="2239" width="471" height="740" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0009" x="479" y="2239" width="471" height="740" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0010" x="955" y="2239" width="469" height="741" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0011" x="955" y="2239" width="469" height="741" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleRight0012" x="1429" y="2239" width="467" height="740" frameX="-2" frameY="-3" frameWidth="481" frameHeight="744"/>
+	<SubTexture name="TordIdleUp0000" x="1901" y="2239" width="361" height="764" pivotX="97.45" pivotY="76.6" frameX="0" frameY="0" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0001" x="1901" y="2239" width="361" height="764" frameX="0" frameY="0" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0002" x="2267" y="2239" width="374" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0003" x="2267" y="2239" width="374" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0004" x="2646" y="2239" width="375" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0005" x="2646" y="2239" width="375" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0006" x="3026" y="2239" width="370" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0007" x="3026" y="2239" width="370" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0008" x="3401" y="2239" width="367" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0009" x="3401" y="2239" width="367" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+	<SubTexture name="TordIdleUp0010" x="3773" y="2239" width="364" height="755" frameX="-6" frameY="-7" frameWidth="381" frameHeight="764"/>
+</TextureAtlas>

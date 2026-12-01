@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="SMonika.png"><SubTexture name="SMonika idle0000" x="0" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0001" x="0" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0002" x="0" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0003" x="900" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0004" x="900" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0005" x="1800" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0006" x="1800" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0007" x="2700" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0008" x="2700" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0009" x="3600" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0010" x="3600" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0011" x="4500" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0012" x="4500" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0013" x="4500" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0014" x="4500" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika idle0015" x="4500" y="0" width="900" height="1100"  />
+<SubTexture name="SMonika down0001" x="0" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika down0002" x="900" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika down0003" x="1800" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika down0004" x="1800" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika left0000" x="0" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika left0001" x="900" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika left0002" x="1800" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika left0003" x="1800" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika right0000" x="2700" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika right0001" x="3600" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika right0002" x="4500" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika right0003" x="4500" y="2200" width="900" height="1100"  />
+<SubTexture name="SMonika up0000" x="2700" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika up0001" x="3600" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika up0002" x="4500" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika up0003" x="4500" y="1100" width="900" height="1100"  />
+<SubTexture name="SMonika angry0000" x="0" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0001" x="0" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0002" x="0" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0003" x="900" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0004" x="900" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0005" x="900" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0006" x="1800" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0007" x="1800" y="3300" width="900" height="1100"  />
+<SubTexture name="SMonika angry0008" x="1800" y="3300" width="900" height="1100"  />
+</TextureAtlas>

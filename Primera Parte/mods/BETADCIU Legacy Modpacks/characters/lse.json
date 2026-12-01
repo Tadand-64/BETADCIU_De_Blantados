@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				64,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "sing_left",
+			"playerOffsets": [
+				4,
+				-53
+			]
+		},
+		{
+			"offsets": [
+				16,
+				-65
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "sing_down",
+			"playerOffsets": [
+				13,
+				-65
+			]
+		},
+		{
+			"offsets": [
+				10,
+				62
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "sing_up",
+			"playerOffsets": [
+				-70,
+				62
+			]
+		},
+		{
+			"offsets": [
+				-5,
+				-53
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "sing_right",
+			"playerOffsets": [
+				-56,
+				-20
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "sing_idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/lse_assets",
+	"position": [
+		20,
+		150
+	],
+	"player_camera_position": [
+		0,
+		-50
+	],
+	"playerposition": [
+		-60,
+		150
+	],
+	"healthicon": "lse",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		62,
+		62
+	],
+	"camera_position": [
+		0,
+		-50
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

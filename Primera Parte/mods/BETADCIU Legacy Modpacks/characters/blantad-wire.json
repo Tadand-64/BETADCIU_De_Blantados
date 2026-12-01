@@ -1,0 +1,104 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				22,
+				-87
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-148,
+				3
+			],
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				188,
+				1
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				181,
+				-79
+			],
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				26,
+				-119
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				26,
+				-119
+			],
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				77,
+				99
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-73,
+				109
+			],
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Blantad_Wire",
+	"position": [
+		-50,
+		0
+	],
+	"playerposition": [
+		-50,
+		0
+	],
+	"healthicon": "blantad-scream2",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		21,
+		254
+	],
+	"camera_position": [
+		-10,
+		80
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

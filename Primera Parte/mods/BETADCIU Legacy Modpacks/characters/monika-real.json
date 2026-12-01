@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-107,
+				14
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-35,
+				14
+			],
+			"name": "Sing Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-10
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-74,
+				39
+			],
+			"name": "Sing Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-23,
+				-52
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-82,
+				-52
+			],
+			"name": "Sing Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-40,
+				39
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				-9,
+				-10
+			],
+			"name": "Sing Left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Doki_MonikaNonPixel_Assets",
+	"position": [
+		-80,
+		-10
+	],
+	"playerposition": [
+		-125,
+		-10
+	],
+	"healthicon": "monika-real",
+	"flip_x": false,
+	"healthbar_colors": [
+		140,
+		212,
+		101
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "doki",
+	"sing_duration": 4,
+	"scale": 0.9
+}

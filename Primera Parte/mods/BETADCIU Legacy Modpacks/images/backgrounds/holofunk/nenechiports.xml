@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="nenechiports.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="NeneDefault Determined Copy0000" x="0" y="0" width="499" height="697" pivotX="-272.85" pivotY="203.35"/>
+	<SubTexture name="NeneForward Hyped0000" x="504" y="0" width="514" height="636" pivotX="-340.9" pivotY="142.65"/>
+</TextureAtlas>

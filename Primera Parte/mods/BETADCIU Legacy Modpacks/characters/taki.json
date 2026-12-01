@@ -1,0 +1,138 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-5,
+				-62
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "takiup",
+			"playerOffsets": [
+				154,
+				-61
+			]
+		},
+		{
+			"offsets": [
+				21,
+				-242
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "takidown",
+			"playerOffsets": [
+				190,
+				-236
+			]
+		},
+		{
+			"offsets": [
+				40,
+				-84
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "takileft",
+			"playerOffsets": [
+				-30,
+				-76
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				-76
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "takiright",
+			"playerOffsets": [
+				15,
+				-84
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-70
+			],
+			"anim": "danceRight",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-70
+			],
+			"name": "takiidle",
+			"indices": [
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15,
+				16,
+				17
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-70
+			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-70
+			],
+			"name": "takiidle",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Taki_Assets",
+	"position": [
+		-20,
+		-110
+	],
+	"playerposition": [
+		-10,
+		-110
+	],
+	"healthicon": "taki",
+	"flip_x": false,
+	"healthbar_colors": [
+		211,
+		68,
+		112
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "taki",
+	"sing_duration": 4,
+	"scale": 1
+}

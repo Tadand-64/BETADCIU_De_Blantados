@@ -1,0 +1,188 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Furnace idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				84,
+				36
+			],
+			"anim": "singLEFT-loop",
+			"fps": 24,
+			"name": "Furnace left",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			],
+			"playerOffsets": [
+				600,
+				12
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-12,
+				120
+			],
+			"anim": "singUP-loop",
+			"fps": 24,
+			"name": "Furnace up",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			],
+			"playerOffsets": [
+				60,
+				120
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				12,
+				-23
+			],
+			"anim": "singDOWN-loop",
+			"fps": 24,
+			"name": "Furnace down",
+			"indices": [
+				12,
+				13,
+				14,
+				15
+			],
+			"playerOffsets": [
+				-120,
+				-24
+			]
+		},
+		{
+			"offsets": [
+				-60,
+				12
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT-loop",
+			"indices": [
+				15,
+				16,
+				17,
+				18
+			],
+			"name": "Furnace right",
+			"playerOffsets": [
+				0,
+				36
+			]
+		},
+		{
+			"offsets": [
+				84,
+				36
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Furnace left",
+			"playerOffsets": [
+				600,
+				12
+			]
+		},
+		{
+			"offsets": [
+				12,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Furnace down",
+			"playerOffsets": [
+				-120,
+				-24
+			]
+		},
+		{
+			"offsets": [
+				-12,
+				120
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Furnace up",
+			"playerOffsets": [
+				60,
+				120
+			]
+		},
+		{
+			"offsets": [
+				-60,
+				12
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Furnace right",
+			"playerOffsets": [
+				0,
+				36
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/furnace_sheet",
+	"position": [
+		40,
+		360
+	],
+	"player_camera_position": [
+		670,
+		-300
+	],
+	"playerposition": [
+		240,
+		360
+	],
+	"healthicon": "furnace",
+	"flip_x": false,
+	"healthbar_colors": [
+		78,
+		78,
+		78
+	],
+	"camera_position": [
+		60,
+		-300
+	],
+	"noteSkin": "",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 12
+}

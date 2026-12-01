@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				20,
+				4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				20,
+				4
+			],
+			"indices": [],
+			"name": "EddEnterLeft"
+		},
+		{
+			"offsets": [
+				20,
+				4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				20,
+				4
+			],
+			"indices": [],
+			"name": "EddEnterDown"
+		},
+		{
+			"offsets": [
+				20,
+				4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				20,
+				4
+			],
+			"indices": [],
+			"name": "EddEnterUp"
+		},
+		{
+			"offsets": [
+				20,
+				4
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				20,
+				4
+			],
+			"indices": [],
+			"name": "EddEnterRight"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				4
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				20,
+				4
+			],
+			"name": "EddEnterIdle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SlideEdd",
+	"position": [
+		-100,
+		50
+	],
+	"playerposition": [
+		-100,
+		50
+	],
+	"healthicon": "edd-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		51,
+		173,
+		51
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 0.7
+}

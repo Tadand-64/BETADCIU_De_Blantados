@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+Created with Funkin Packer v0.1.3 https://neeeoo.github.io/funkin-packer/
+-->
+<TextureAtlas imagePath="texture.png" width="4623" height="4244">
+	<SubTexture name="MightyZIPDown0000" x="686" y="2584" width="667" height="468" frameX="-0" frameY="-20" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0001" x="2257" y="2583" width="667" height="468" frameX="-0" frameY="-20" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0002" x="2563" y="3054" width="630" height="486" frameX="-19" frameY="-0" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0003" x="1927" y="3065" width="633" height="485" frameX="-17" frameY="-0" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0004" x="644" y="3170" width="639" height="482" frameX="-14" frameY="-3" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0005" x="1286" y="3065" width="638" height="483" frameX="-15" frameY="-3" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0006" x="1" y="3170" width="640" height="482" frameX="-14" frameY="-3" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0007" x="644" y="3170" width="639" height="482" frameX="-14" frameY="-3" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPDown0008" x="1286" y="3065" width="638" height="483" frameX="-15" frameY="-3" frameWidth="667" frameHeight="489"/>
+	<SubTexture name="MightyZIPIdle0000" x="3657" y="1764" width="464" height="578" frameX="-1" frameY="-16" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0001" x="3655" y="2972" width="466" height="577" frameX="-0" frameY="-16" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0002" x="3657" y="598" width="458" height="580" frameX="-4" frameY="-13" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0003" x="3692" y="1" width="457" height="581" frameX="-4" frameY="-13" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0004" x="1" y="3655" width="454" height="588" frameX="-6" frameY="-6" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0005" x="458" y="3655" width="454" height="587" frameX="-6" frameY="-6" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0006" x="3196" y="2982" width="456" height="590" frameX="-9" frameY="-3" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0007" x="3196" y="2388" width="455" height="591" frameX="-10" frameY="-3" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0008" x="2694" y="1963" width="461" height="594" frameX="-6" frameY="-0" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0009" x="3228" y="1" width="461" height="594" frameX="-6" frameY="-0" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0010" x="3196" y="598" width="458" height="594" frameX="-7" frameY="-0" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0011" x="3196" y="1195" width="458" height="594" frameX="-7" frameY="-0" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0012" x="3196" y="1792" width="458" height="593" frameX="-7" frameY="-0" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPIdle0013" x="3196" y="598" width="458" height="594" frameX="-7" frameY="-0" frameWidth="467" frameHeight="594"/>
+	<SubTexture name="MightyZIPLaugh0000" x="3655" y="3552" width="470" height="573" frameX="-0" frameY="-23" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0001" x="4152" y="1" width="470" height="573" frameX="-0" frameY="-23" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0002" x="3657" y="1181" width="459" height="580" frameX="-11" frameY="-5" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0003" x="3654" y="2388" width="458" height="581" frameX="-12" frameY="-5" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0004" x="915" y="3655" width="462" height="586" frameX="-13" frameY="-0" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0005" x="1380" y="3551" width="463" height="586" frameX="-12" frameY="-0" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0006" x="1846" y="3575" width="462" height="584" frameX="-12" frameY="-2" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0007" x="2775" y="3575" width="462" height="583" frameX="-12" frameY="-2" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0008" x="2311" y="3575" width="461" height="584" frameX="-13" frameY="-2" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLaugh0009" x="1846" y="3575" width="462" height="584" frameX="-12" frameY="-2" frameWidth="475" frameHeight="596"/>
+	<SubTexture name="MightyZIPLeft0000" x="1841" y="1" width="696" height="582" frameX="-0" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0001" x="1140" y="1305" width="697" height="583" frameX="-0" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0002" x="1571" y="2480" width="683" height="582" frameX="-17" frameY="-2" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0003" x="1" y="2584" width="682" height="583" frameX="-18" frameY="-2" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0004" x="1571" y="1895" width="685" height="582" frameX="-14" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0005" x="1" y="1963" width="686" height="583" frameX="-13" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0006" x="2540" y="1" width="685" height="584" frameX="-14" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0007" x="1571" y="1895" width="685" height="582" frameX="-14" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPLeft0008" x="1" y="1963" width="686" height="583" frameX="-13" frameY="-1" frameWidth="700" frameHeight="585"/>
+	<SubTexture name="MightyZIPRight0000" x="1" y="1" width="716" height="651" frameX="-0" frameY="-0" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0001" x="1" y="655" width="716" height="652" frameX="-0" frameY="-0" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0002" x="1841" y="586" width="688" height="652" frameX="-0" frameY="-0" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0003" x="1841" y="1241" width="687" height="651" frameX="-1" frameY="-0" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0004" x="1140" y="1" width="698" height="649" frameX="-0" frameY="-2" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0005" x="1" y="1310" width="697" height="650" frameX="-0" frameY="-2" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0006" x="1140" y="653" width="698" height="649" frameX="-0" frameY="-2" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPRight0007" x="1140" y="1" width="698" height="649" frameX="-0" frameY="-2" frameWidth="716" frameHeight="652"/>
+	<SubTexture name="MightyZIPUp0000" x="720" y="703" width="417" height="698" frameX="-8" frameY="-0" frameWidth="433" frameHeight="699"/>
+	<SubTexture name="MightyZIPUp0001" x="720" y="1" width="417" height="699" frameX="-8" frameY="-0" frameWidth="433" frameHeight="699"/>
+	<SubTexture name="MightyZIPUp0002" x="2259" y="1895" width="432" height="685" frameX="-0" frameY="-14" frameWidth="433" frameHeight="699"/>
+	<SubTexture name="MightyZIPUp0003" x="2694" y="1276" width="431" height="684" frameX="-1" frameY="-14" frameWidth="433" frameHeight="699"/>
+	<SubTexture name="MightyZIPUp0004" x="701" y="1404" width="432" height="686" frameX="-0" frameY="-13" frameWidth="433" frameHeight="699"/>
+	<SubTexture name="MightyZIPUp0005" x="1136" y="1895" width="432" height="686" frameX="-0" frameY="-13" frameWidth="433" frameHeight="699"/>
+	<SubTexture name="MightyZIPUp0006" x="2694" y="588" width="431" height="685" frameX="-1" frameY="-13" frameWidth="433" frameHeight="699"/>
+</TextureAtlas>

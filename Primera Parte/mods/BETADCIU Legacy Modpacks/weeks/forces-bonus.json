@@ -1,0 +1,44 @@
+{
+	"storyName": "BONUS SONGS Pt. 26",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"himura",
+		""
+	],
+	"songs": [
+		[
+			"Powerless",
+			"sonic-phantasm",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Game-Play",
+			"matpat-o",
+			[
+				146,
+				113,
+				253
+			]
+		],
+		[
+			"Predation",
+			"starved-pixel",
+			[
+				146,
+				113,
+				253
+			]
+		]
+	],
+	"hideStoryMode": false,
+	"weekName": "BONUS SONGS Pt. 27"
+}

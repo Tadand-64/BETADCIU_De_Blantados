@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				1,
+				3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle-alt",
+			"loop": true,
+			"name": "sunday alt idle",
+			"playerOffsets": [
+				28,
+				3
+			]
+		},
+		{
+			"offsets": [
+				1,
+				1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "sunday idle",
+			"playerOffsets": [
+				1,
+				1
+			]
+		},
+		{
+			"offsets": [
+				137,
+				147
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "sunday up",
+			"playerOffsets": [
+				87,
+				147
+			]
+		},
+		{
+			"offsets": [
+				137,
+				147
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "sunday alt up",
+			"playerOffsets": [
+				475,
+				147
+			]
+		},
+		{
+			"offsets": [
+				157,
+				-27
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "sunday down",
+			"playerOffsets": [
+				117,
+				-27
+			]
+		},
+		{
+			"offsets": [
+				39,
+				-1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "sunday left",
+			"playerOffsets": [
+				220,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-71,
+				-10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "sunday right",
+			"playerOffsets": [
+				-11,
+				-1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sunday_assets",
+	"position": [
+		55,
+		255
+	],
+	"playerposition": [
+		55,
+		250
+	],
+	"healthicon": "sunday",
+	"flip_x": false,
+	"healthbar_colors": [
+		102,
+		153,
+		153
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

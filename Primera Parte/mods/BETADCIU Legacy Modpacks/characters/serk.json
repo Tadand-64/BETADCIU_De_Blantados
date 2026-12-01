@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				70,
+				9
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				94,
+				-3
+			],
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				2,
+				2
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				80,
+				2
+			],
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				42,
+				47
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-8,
+				47
+			],
+			"name": "up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-17,
+				-3
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				13,
+				9
+			],
+			"name": "right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/serk",
+	"position": [
+		70,
+		140
+	],
+	"player_camera_position": [
+		0,
+		30
+	],
+	"playerposition": [
+		40,
+		140
+	],
+	"healthicon": "serk",
+	"flip_x": false,
+	"healthbar_colors": [
+		57,
+		87,
+		219
+	],
+	"camera_position": [
+		0,
+		30
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

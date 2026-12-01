@@ -1,0 +1,102 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "PSYCHIC IDLE",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				20
+			],
+			"playerOffsets": [
+				0,
+				-50
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "PSYCHIC LEFT",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-15,
+				42
+			],
+			"playerOffsets": [
+				-55,
+				42
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "PSYCHIC UP",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-50
+			],
+			"playerOffsets": [
+				-100,
+				20
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "PSYCHIC RIGHT",
+			"indices": []
+		},
+		{
+			"offsets": [
+				50,
+				-55
+			],
+			"playerOffsets": [
+				-50,
+				-55
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "PSYCHIC DOWN"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Psychic",
+	"position": [
+		40,
+		-130
+	],
+	"playerposition": [
+		-150,
+		-130
+	],
+	"healthicon": "psychic",
+	"flip_x": false,
+	"healthbar_colors": [
+		88,
+		7,
+		135
+	],
+	"camera_position": [
+		50,
+		50
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

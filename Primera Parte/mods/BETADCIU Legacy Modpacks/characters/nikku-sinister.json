@@ -1,0 +1,215 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-152,
+				-46
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				-152,
+				-46
+			],
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-153,
+				-76
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-153,
+				-76
+			],
+			"name": "down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-162,
+				-52
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-162,
+				-52
+			],
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-162,
+				-28
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-162,
+				-28
+			],
+			"name": "up",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-162,
+				6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"playerOffsets": [
+				-162,
+				6
+			],
+			"indices": [],
+			"name": "miss up"
+		},
+		{
+			"offsets": [
+				-148,
+				-59
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"playerOffsets": [
+				-148,
+				-59
+			],
+			"indices": [],
+			"name": "miss down"
+		},
+		{
+			"offsets": [
+				-160,
+				-40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"playerOffsets": [
+				-160,
+				-40
+			],
+			"indices": [],
+			"name": "miss right"
+		},
+		{
+			"offsets": [
+				-153,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"playerOffsets": [
+				-153,
+				-20
+			],
+			"indices": [],
+			"name": "miss left"
+		},
+		{
+			"offsets": [
+				-152,
+				-27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight",
+			"playerOffsets": [
+				-152,
+				-27
+			],
+			"indices": [
+				12,
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27
+			],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-152,
+				-27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft",
+			"playerOffsets": [
+				-152,
+				-27
+			],
+			"indices": [
+				28,
+				29,
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			],
+			"name": "idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/nikku_sinister",
+	"position": [
+		-180,
+		160
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-170,
+		160
+	],
+	"healthicon": "skarlet-nikku",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		25,
+		82
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

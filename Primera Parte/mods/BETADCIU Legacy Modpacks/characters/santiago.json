@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "santiago idle"
+		},
+		{
+			"offsets": [
+				20,
+				-1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				20,
+				-1
+			],
+			"indices": [],
+			"name": "santiago left"
+		},
+		{
+			"offsets": [
+				-45,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-45,
+				-24
+			],
+			"indices": [],
+			"name": "santiago down"
+		},
+		{
+			"offsets": [
+				-25,
+				34
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-25,
+				34
+			],
+			"indices": [],
+			"name": "santiago up"
+		},
+		{
+			"offsets": [
+				-37,
+				6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-37,
+				6
+			],
+			"indices": [],
+			"name": "santiago right"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/santiagoAssets",
+	"position": [
+		-10,
+		290
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-10,
+		290
+	],
+	"healthicon": "santiago",
+	"flip_x": false,
+	"healthbar_colors": [
+		85,
+		133,
+		244
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

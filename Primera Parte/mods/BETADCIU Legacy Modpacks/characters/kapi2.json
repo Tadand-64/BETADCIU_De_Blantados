@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-10,
+				10
+			],
+			"loop": false,
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Dad Sing Note LEFT",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				25
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-30
+			],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Dad Sing Note DOWN",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				-30
+			]
+		},
+		{
+			"offsets": [
+				-4,
+				50
+			],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Dad Sing Note UP",
+			"indices": [],
+			"playerOffsets": [
+				6,
+				50
+			]
+		},
+		{
+			"offsets": [
+				0,
+				25
+			],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Dad Sing Note RIGHT",
+			"indices": [],
+			"playerOffsets": [
+				10,
+				10
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"anim": "idle",
+			"fps": 24,
+			"name": "Dad idle dance",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/KAPI2",
+	"position": [
+		30,
+		-50
+	],
+	"playerposition": [
+		-170,
+		-50
+	],
+	"healthicon": "kapi2",
+	"flip_x": false,
+	"healthbar_colors": [
+		116,
+		117,
+		133
+	],
+	"camera_position": [
+		-50,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

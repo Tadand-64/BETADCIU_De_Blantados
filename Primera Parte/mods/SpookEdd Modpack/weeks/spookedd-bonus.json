@@ -1,0 +1,26 @@
+{
+    "songs": [
+        [
+            "SpookEdd-Base",
+            "edd-c",
+            [
+                51,
+                173,
+                51
+            ]
+        ]
+    ],
+    "hideFreeplay": false,
+    "weekBackground": "bruh",
+    "difficulties": "Hard",
+    "weekCharacters": [
+        "",
+        "bf",
+        ""
+    ],
+    "storyName": "Spookedd Bonus",
+    "weekName": "Spookedd Bonus",
+    "hideStoryMode": false,
+    "weekBefore": "tutorial",
+    "startUnlocked": true
+}

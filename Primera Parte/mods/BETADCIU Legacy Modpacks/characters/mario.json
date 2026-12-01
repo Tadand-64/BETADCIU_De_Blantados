@@ -1,0 +1,153 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				39,
+				-11
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				131,
+				-36
+			],
+			"name": "Mario Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-32,
+				-85
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				22,
+				-84
+			],
+			"name": "Mario Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-43,
+				8
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				65,
+				2
+			],
+			"name": "Mario Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-13,
+				-42
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				10,
+				-14
+			],
+			"name": "Mario Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Mario Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				41,
+				0
+			],
+			"anim": "ugh",
+			"fps": 24,
+			"playerOffsets": [
+				65,
+				-2
+			],
+			"name": "Mario Ugh",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-7
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				33,
+				-8
+			],
+			"name": "Mario Peace Sign",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				-16
+			],
+			"anim": "thumbsup",
+			"fps": 24,
+			"playerOffsets": [
+				12,
+				-15
+			],
+			"name": "Mario Thumbs Up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/MarioAssets",
+	"position": [
+		-50,
+		190
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-10,
+		190
+	],
+	"healthicon": "mario",
+	"flip_x": false,
+	"healthbar_colors": [
+		237,
+		28,
+		36
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

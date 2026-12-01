@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				99,
+				-21
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				150,
+				-18
+			],
+			"name": "yupod left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-91,
+				-3
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				80,
+				-98
+			],
+			"name": "yupod right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-19,
+				-40
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				110,
+				-190
+			],
+			"name": "yupod down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-26,
+				35
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				30,
+				120
+			],
+			"name": "yupod up",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "yupod idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-40,
+				2
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "what",
+			"loop": false,
+			"name": "yupod what",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/yupod_dside",
+	"position": [
+		40,
+		285
+	],
+	"player_camera_position": [
+		220,
+		140
+	],
+	"playerposition": [
+		40,
+		85
+	],
+	"healthicon": "yupod-d-side",
+	"flip_x": false,
+	"healthbar_colors": [
+		102,
+		0,
+		102
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

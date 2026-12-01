@@ -1,0 +1,178 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-5,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "BF idle dance",
+			"playerOffsets": [
+				-5,
+				0
+			]
+		},
+		{
+			"offsets": [
+				1,
+				27
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "BF NOTE UP0",
+			"playerOffsets": [
+				-29,
+				33
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				-35
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "BF NOTE DOWN0",
+			"playerOffsets": [
+				-21,
+				-27
+			]
+		},
+		{
+			"offsets": [
+				-19,
+				27
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "BF NOTE UP MISS",
+			"playerOffsets": [
+				-31,
+				35
+			]
+		},
+		{
+			"offsets": [
+				-21,
+				-19
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "BF NOTE DOWN MISS",
+			"playerOffsets": [
+				-21,
+				-19
+			]
+		},
+		{
+			"offsets": [
+				30,
+				1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "BF NOTE LEFT0",
+			"playerOffsets": [
+				5,
+				12
+			]
+		},
+		{
+			"offsets": [
+				-18,
+				8
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "BF NOTE RIGHT0",
+			"playerOffsets": [
+				-39,
+				3
+			]
+		},
+		{
+			"offsets": [
+				23,
+				4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "BF NOTE LEFT MISS",
+			"playerOffsets": [
+				5,
+				13
+			]
+		},
+		{
+			"offsets": [
+				-28,
+				14
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "BF NOTE RIGHT MISS",
+			"playerOffsets": [
+				-38,
+				3
+			]
+		},
+		{
+			"offsets": [
+				-17,
+				1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "scream",
+			"loop": false,
+			"name": "BF SCREAM",
+			"playerOffsets": [
+				-15,
+				1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Nene_Assets_Scream",
+	"position": [
+		-10,
+		280
+	],
+	"playerposition": [
+		0,
+		280
+	],
+	"healthicon": "nenechi",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		242,
+		158
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "holofunk",
+	"sing_duration": 4,
+	"scale": 1
+}

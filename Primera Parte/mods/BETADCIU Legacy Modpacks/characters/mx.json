@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "BFSlideInIdle"
+		},
+		{
+			"offsets": [
+				0,
+				-5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				240,
+				15
+			],
+			"indices": [],
+			"name": "BFSlideInLeft"
+		},
+		{
+			"offsets": [
+				-40,
+				-145
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				289,
+				-147
+			],
+			"indices": [],
+			"name": "BFSlideInDown"
+		},
+		{
+			"offsets": [
+				-25,
+				100
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				90,
+				95
+			],
+			"indices": [],
+			"name": "BFSlideInUp"
+		},
+		{
+			"offsets": [
+				-130,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				60,
+				1
+			],
+			"indices": [],
+			"name": "BFSlideInRight"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/MX",
+	"position": [
+		-160,
+		-110
+	],
+	"playerposition": [
+		-40,
+		-110
+	],
+	"healthicon": "mx",
+	"flip_x": false,
+	"healthbar_colors": [
+		57,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 0.999999999999998
+}

@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="finn-roasting.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="fan down0000" x="0" y="0" width="236" height="436" pivotX="69" pivotY="154.55" frameX="0" frameY="-9" frameWidth="236" frameHeight="445"/>
+	<SubTexture name="fan down0001" x="241" y="0" width="236" height="445"/>
+	<SubTexture name="fan left0000" x="482" y="0" width="229" height="445" pivotX="78.9" pivotY="155.1" frameX="0" frameY="0" frameWidth="232" frameHeight="445"/>
+	<SubTexture name="fan left0001" x="716" y="0" width="223" height="445" frameX="-9" frameY="0" frameWidth="232" frameHeight="445"/>
+	<SubTexture name="fan right0000" x="944" y="0" width="417" height="445" pivotX="157.45" pivotY="154.55" frameX="-15" frameY="0" frameWidth="432" frameHeight="445"/>
+	<SubTexture name="fan right0001" x="1366" y="0" width="413" height="445" frameX="0" frameY="0" frameWidth="432" frameHeight="445"/>
+	<SubTexture name="fan up0000" x="1784" y="0" width="220" height="451" pivotX="69.2" pivotY="159.8" frameX="0" frameY="0" frameWidth="223" frameHeight="451"/>
+	<SubTexture name="fan up0001" x="0" y="456" width="223" height="445" frameX="0" frameY="-5" frameWidth="223" frameHeight="451"/>
+	<SubTexture name="idle0000" x="228" y="456" width="232" height="450" pivotX="76.55" pivotY="159.95" frameX="0" frameY="0" frameWidth="304" frameHeight="450"/>
+	<SubTexture name="idle0001" x="465" y="456" width="295" height="443" frameX="-9" frameY="-7" frameWidth="304" frameHeight="450"/>
+	<SubTexture name="idle0002" x="765" y="456" width="295" height="448" frameX="-9" frameY="-2" frameWidth="304" frameHeight="450"/>
+	<SubTexture name="idle0003" x="1065" y="456" width="295" height="450" frameX="-9" frameY="0" frameWidth="304" frameHeight="450"/>
+	<SubTexture name="idle0004" x="1365" y="456" width="230" height="450" frameX="0" frameY="0" frameWidth="304" frameHeight="450"/>
+	<SubTexture name="idle0005" x="1365" y="456" width="230" height="450" frameX="0" frameY="0" frameWidth="304" frameHeight="450"/>
+</TextureAtlas>

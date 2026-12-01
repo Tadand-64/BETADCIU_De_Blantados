@@ -1,0 +1,124 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-6,
+				42
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-12,
+				42
+			],
+			"indices": [],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				23,
+				-127
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-45,
+				-127
+			],
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				127,
+				33
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				47,
+				3
+			],
+			"name": "right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				48,
+				2
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-52,
+				32
+			],
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				76,
+				273
+			],
+			"anim": "ok",
+			"fps": 24,
+			"playerOffsets": [
+				46,
+				273
+			],
+			"name": "hi",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/cassette_hank_db",
+	"position": [
+		100,
+		140
+	],
+	"player_camera_position": [
+		180,
+		-30
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		80,
+		140
+	],
+	"healthicon": "cassette-hank-v",
+	"flip_x": false,
+	"healthbar_colors": [
+		158,
+		155,
+		135
+	],
+	"camera_position": [
+		20,
+		-30
+	],
+	"noteSkin": "vloo",
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1.7
+}

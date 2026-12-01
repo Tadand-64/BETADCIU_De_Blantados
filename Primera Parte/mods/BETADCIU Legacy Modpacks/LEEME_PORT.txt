@@ -1,0 +1,18 @@
+BETADCIU Legacy Modpacks -> Engine Reworked 1.2.0
+=================================================
+Contiene los 8 modpacks del Engine Legacy 1.8.1 (32 canciones):
+Lore, Forces, Guns, Confronting Yourself, Lore D-Side, Unwell, Confrontation y Ergh.
+Salen en Freeplay, en las pestañas BETADCIU y BONUS.
+
+Cambios hechos para que corran en el Reworked:
+- Cada script .lua lleva al inicio un bloque "Compat" que recrea las funciones del
+  Legacy que el Reworked ya no trae (RGBColor, addEffect, shakeCam, flashCam,
+  changeDadCharacter, addCamZoom, changeBFIcon, stopIdle, etc.).
+- Al final de cada script hay un "puente" que conecta los callbacks antiguos
+  (start, update, beatHit, stepHit, playerOneSing/playerTwoSing, bfNoteHit/dadNoteHit,
+  playerOneTurn/playerTwoTurn) con los del Reworked.
+- Propiedades renombradas: healthBarBG -> healthBar.bg, timeBarBG -> timeBar.bg,
+  camFollowPos -> camFollow.
+- Se copiaron 6 archivos que solo existian en el motor Legacy (lol.png, Neonight.png,
+  notesplashes, restart.png, nogood.ogg).
+- Activado en modsList.txt como "BETADCIU Legacy Modpacks|1".

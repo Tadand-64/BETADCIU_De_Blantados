@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-57
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-57
+			],
+			"name": "EddDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				9
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-23,
+				4
+			],
+			"name": "EddRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				17,
+				4
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				119,
+				9
+			],
+			"name": "EddLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				33
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-33,
+				33
+			],
+			"name": "EddUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EddIdle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				15,
+				7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "EddHEY",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/EddC",
+	"position": [
+		30,
+		110
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		30,
+		110
+	],
+	"healthicon": "edd-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		51,
+		173,
+		51
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

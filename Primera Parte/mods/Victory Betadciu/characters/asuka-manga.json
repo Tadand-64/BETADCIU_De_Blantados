@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				88,
+				64
+			],
+			"loop": false,
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "LEFT",
+			"indices": [],
+			"playerOffsets": [
+				240,
+				-26
+			]
+		},
+		{
+			"offsets": [
+				48,
+				-44
+			],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DOWN",
+			"indices": [],
+			"playerOffsets": [
+				48,
+				-44
+			]
+		},
+		{
+			"offsets": [
+				48,
+				77
+			],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "UP",
+			"indices": [],
+			"playerOffsets": [
+				-2,
+				76
+			]
+		},
+		{
+			"offsets": [
+				-34,
+				-27
+			],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "RIGHT",
+			"indices": [],
+			"playerOffsets": [
+				-14,
+				63
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "IDLE",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Asuka_Manga",
+	"position": [
+		0,
+		-40
+	],
+	"player_camera_position": [
+		20,
+		0
+	],
+	"playerposition": [
+		60,
+		-40
+	],
+	"healthicon": "asuka-manga",
+	"flip_x": false,
+	"healthbar_colors": [
+		223,
+		223,
+		223
+	],
+	"camera_position": [
+		20,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

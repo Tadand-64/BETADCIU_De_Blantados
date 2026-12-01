@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				160,
+				-30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left",
+			"playerOffsets": [
+				130,
+				-60
+			]
+		},
+		{
+			"offsets": [
+				-80,
+				-190
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down",
+			"playerOffsets": [
+				-2,
+				-194
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				60
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up",
+			"playerOffsets": [
+				-80,
+				60
+			]
+		},
+		{
+			"offsets": [
+				-13,
+				-80
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right",
+			"playerOffsets": [
+				-54,
+				-30
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				89,
+				52
+			],
+			"anim": "break",
+			"fps": 35,
+			"name": "break",
+			"indices": [],
+			"playerOffsets": [
+				102,
+				50
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/police_guy",
+	"position": [
+		-110,
+		-40
+	],
+	"player_camera_position": [
+		70,
+		50
+	],
+	"playerposition": [
+		-60,
+		-40
+	],
+	"healthicon": "police-guy",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		20,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 0.8
+}

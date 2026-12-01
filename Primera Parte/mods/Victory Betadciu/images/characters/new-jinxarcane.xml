@@ -1,0 +1,80 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Jinx Vargy.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Jinx Down instancia 10000" x="0" y="0" width="1088" height="878" frameX="-3" frameY="-7" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10001" x="1088" y="0" width="1080" height="867" frameX="-4" frameY="-11" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10002" x="2168" y="0" width="1102" height="887" frameX="-1" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10003" x="3270" y="0" width="1102" height="887" frameX="-1" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10004" x="4372" y="0" width="1112" height="896"/>
+	<SubTexture name="Jinx Down instancia 10005" x="5484" y="0" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10006" x="5484" y="0" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10007" x="6594" y="0" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10008" x="6594" y="0" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10009" x="0" y="896" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10010" x="0" y="896" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10011" x="1110" y="896" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10012" x="1110" y="896" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10013" x="1110" y="896" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Down instancia 10014" x="1110" y="896" width="1110" height="893" frameX="0" frameY="0" frameWidth="1112" frameHeight="896"/>
+	<SubTexture name="Jinx Idle instancia 10000" x="2220" y="896" width="1043" height="1011" frameX="0" frameY="-15" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10001" x="2220" y="896" width="1043" height="1011" frameX="0" frameY="-15" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10002" x="3263" y="896" width="1057" height="1026" frameX="-6" frameY="0" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10003" x="3263" y="896" width="1057" height="1026" frameX="-6" frameY="0" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10004" x="4320" y="896" width="1030" height="997" frameX="-8" frameY="-29" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10005" x="4320" y="896" width="1030" height="997" frameX="-8" frameY="-29" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10006" x="5350" y="896" width="1007" height="977" frameX="-9" frameY="-49" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10007" x="5350" y="896" width="1007" height="977" frameX="-9" frameY="-49" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10008" x="6357" y="896" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10009" x="6357" y="896" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10010" x="0" y="1922" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10011" x="0" y="1922" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10012" x="0" y="1922" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10013" x="0" y="1922" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Idle instancia 10014" x="0" y="1922" width="1005" height="975" frameX="-9" frameY="-51" frameWidth="1063" frameHeight="1026"/>
+	<SubTexture name="Jinx Left instancia 10000" x="1005" y="1922" width="1095" height="1072"/>
+	<SubTexture name="Jinx Left instancia 10001" x="1005" y="1922" width="1095" height="1072"/>
+	<SubTexture name="Jinx Left instancia 10002" x="2100" y="1922" width="1070" height="1041" frameX="-18" frameY="-31" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10003" x="2100" y="1922" width="1070" height="1041" frameX="-18" frameY="-31" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10004" x="3170" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10005" x="3170" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10006" x="4250" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10007" x="4250" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10008" x="5330" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10009" x="5330" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10010" x="6410" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10011" x="6410" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10012" x="6410" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10013" x="6410" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Left instancia 10014" x="6410" y="1922" width="1080" height="1053" frameX="-14" frameY="-19" frameWidth="1095" frameHeight="1072"/>
+	<SubTexture name="Jinx Right instancia 10000" x="0" y="2994" width="1140" height="1134" frameX="0" frameY="-16" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10001" x="0" y="2994" width="1140" height="1134" frameX="0" frameY="-16" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10002" x="1140" y="2994" width="1149" height="1150" frameX="-4" frameY="0" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10003" x="1140" y="2994" width="1149" height="1150" frameX="-4" frameY="0" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10004" x="2289" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10005" x="2289" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10006" x="3436" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10007" x="3436" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10008" x="4583" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10009" x="4583" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10010" x="5730" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10011" x="5730" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10012" x="5730" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10013" x="5730" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Right instancia 10014" x="5730" y="2994" width="1147" height="1145" frameX="-3" frameY="-5" frameWidth="1153" frameHeight="1150"/>
+	<SubTexture name="Jinx Up instancia 10000" x="6877" y="2994" width="869" height="1108" frameX="-6" frameY="0" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10001" x="0" y="4144" width="869" height="1108" frameX="-6" frameY="0" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10002" x="869" y="4144" width="879" height="1103" frameX="0" frameY="-6" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10003" x="1748" y="4144" width="879" height="1103" frameX="0" frameY="-6" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10004" x="2627" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10005" x="2627" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10006" x="3499" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10007" x="3499" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10008" x="4371" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10009" x="4371" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10010" x="5243" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10011" x="5243" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10012" x="5243" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10013" x="5243" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+	<SubTexture name="Jinx Up instancia 10014" x="5243" y="4144" width="872" height="1106" frameX="-4" frameY="-2" frameWidth="879" frameHeight="1109"/>
+</TextureAtlas>

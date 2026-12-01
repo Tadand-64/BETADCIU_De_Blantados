@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SlideTom_Unwell.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EddEnterDown0000" x="0" y="0" width="500" height="448" pivotX="0" pivotY="14.75" frameX="0" frameY="-4" frameWidth="500" frameHeight="452"/>
+	<SubTexture name="EddEnterDown0001" x="0" y="0" width="500" height="448" frameX="0" frameY="-4" frameWidth="500" frameHeight="452"/>
+	<SubTexture name="EddEnterDown0002" x="505" y="0" width="500" height="452"/>
+	<SubTexture name="EddEnterDown0003" x="505" y="0" width="500" height="452"/>
+	<SubTexture name="EddEnterDown0004" x="1010" y="0" width="500" height="452"/>
+	<SubTexture name="EddEnterIdle0000" x="1515" y="0" width="500" height="484" pivotX="0" pivotY="47.35" frameX="0" frameY="-1" frameWidth="500" frameHeight="485"/>
+	<SubTexture name="EddEnterIdle0001" x="1515" y="0" width="500" height="484" frameX="0" frameY="-1" frameWidth="500" frameHeight="485"/>
+	<SubTexture name="EddEnterIdle0002" x="0" y="489" width="500" height="484" frameX="0" frameY="-1" frameWidth="500" frameHeight="485"/>
+	<SubTexture name="EddEnterIdle0003" x="0" y="489" width="500" height="484" frameX="0" frameY="-1" frameWidth="500" frameHeight="485"/>
+	<SubTexture name="EddEnterIdle0004" x="505" y="489" width="500" height="485"/>
+	<SubTexture name="EddEnterIdle0005" x="505" y="489" width="500" height="485"/>
+	<SubTexture name="EddEnterIdle0006" x="1010" y="489" width="500" height="485"/>
+	<SubTexture name="EddEnterIdle0007" x="1010" y="489" width="500" height="485"/>
+	<SubTexture name="EddEnterLeft0000" x="1515" y="489" width="500" height="466" pivotX="0" pivotY="31.35" frameX="0" frameY="-3" frameWidth="500" frameHeight="469"/>
+	<SubTexture name="EddEnterLeft0001" x="1515" y="489" width="500" height="466" frameX="0" frameY="-3" frameWidth="500" frameHeight="469"/>
+	<SubTexture name="EddEnterLeft0002" x="0" y="979" width="500" height="469"/>
+	<SubTexture name="EddEnterLeft0003" x="0" y="979" width="500" height="469"/>
+	<SubTexture name="EddEnterLeft0004" x="505" y="979" width="500" height="469"/>
+	<SubTexture name="EddEnterRight0000" x="1010" y="979" width="500" height="472" pivotX="0" pivotY="34.5"/>
+	<SubTexture name="EddEnterRight0001" x="1010" y="979" width="500" height="472"/>
+	<SubTexture name="EddEnterRight0002" x="1515" y="979" width="500" height="471" frameX="0" frameY="-1" frameWidth="500" frameHeight="472"/>
+	<SubTexture name="EddEnterRight0003" x="1515" y="979" width="500" height="471" frameX="0" frameY="-1" frameWidth="500" frameHeight="472"/>
+	<SubTexture name="EddEnterRight0004" x="0" y="1456" width="500" height="471" frameX="0" frameY="-1" frameWidth="500" frameHeight="472"/>
+	<SubTexture name="EddEnterUp0000" x="505" y="1456" width="500" height="488" pivotX="0" pivotY="50.1"/>
+	<SubTexture name="EddEnterUp0001" x="505" y="1456" width="500" height="488"/>
+	<SubTexture name="EddEnterUp0002" x="1010" y="1456" width="500" height="484" frameX="0" frameY="-4" frameWidth="500" frameHeight="488"/>
+	<SubTexture name="EddEnterUp0003" x="1010" y="1456" width="500" height="484" frameX="0" frameY="-4" frameWidth="500" frameHeight="488"/>
+	<SubTexture name="EddEnterUp0004" x="1515" y="1456" width="500" height="484" frameX="0" frameY="-4" frameWidth="500" frameHeight="488"/>
+</TextureAtlas>

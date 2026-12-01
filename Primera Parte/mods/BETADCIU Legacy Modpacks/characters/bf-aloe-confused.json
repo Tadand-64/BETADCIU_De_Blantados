@@ -1,0 +1,193 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "BF idle dance",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				32,
+				29
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "BF NOTE UP0",
+			"playerOffsets": [
+				-19,
+				29
+			]
+		},
+		{
+			"offsets": [
+				-6,
+				-49
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "BF NOTE DOWN0",
+			"playerOffsets": [
+				24,
+				-49
+			]
+		},
+		{
+			"offsets": [
+				29,
+				31
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "BF NOTE UP MISS",
+			"playerOffsets": [
+				-18,
+				27
+			]
+		},
+		{
+			"offsets": [
+				-4,
+				-29
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "BF NOTE DOWN MISS",
+			"playerOffsets": [
+				24,
+				-32
+			]
+		},
+		{
+			"offsets": [
+				38,
+				-1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "BF NOTE LEFT0",
+			"playerOffsets": [
+				-10,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-27,
+				-11
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "BF NOTE RIGHT0",
+			"playerOffsets": [
+				-25,
+				0
+			]
+		},
+		{
+			"offsets": [
+				34,
+				12
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "BF NOTE LEFT MISS",
+			"playerOffsets": [
+				4,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				-22,
+				-3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "BF NOTE RIGHT MISS",
+			"playerOffsets": [
+				-18,
+				12
+			]
+		},
+		{
+			"offsets": [
+				-8,
+				-1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "hey",
+			"loop": false,
+			"name": "BF HEY",
+			"playerOffsets": [
+				-10,
+				-2
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "scared",
+			"loop": false,
+			"name": "BF idle shaking",
+			"playerOffsets": [
+				-13,
+				1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ALOE_Confused",
+	"noteSkin": "holofunk",
+	"position": [
+		0,
+		330
+	],
+	"playerposition": [
+		30,
+		330
+	],
+	"healthicon": "bf-aloe-confused",
+	"flip_x": true,
+	"healthbar_colors": [
+		239,
+		113,
+		177
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

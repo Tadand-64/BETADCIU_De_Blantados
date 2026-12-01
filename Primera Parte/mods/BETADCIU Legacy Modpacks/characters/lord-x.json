@@ -1,0 +1,107 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				-18,
+				0
+			],
+			"name": "X_Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				34,
+				121
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-36,
+				120
+			],
+			"name": "X_Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				77,
+				-21
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				17,
+				-21
+			],
+			"name": "X_Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				17,
+				20
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				117,
+				40
+			],
+			"name": "X_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-86,
+				40
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				34,
+				20
+			],
+			"name": "X_Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SONIC_X",
+	"position": [
+		-80,
+		10
+	],
+	"playerposition": [
+		-130,
+		10
+	],
+	"healthicon": "lord-x",
+	"flip_x": false,
+	"healthbar_colors": [
+		120,
+		119,
+		176
+	],
+	"camera_position": [
+		-100,
+		0
+	],
+	"playercamera_position": [
+		-50,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1.2
+}

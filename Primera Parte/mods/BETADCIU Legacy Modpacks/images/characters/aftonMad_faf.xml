@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="aftonMad_faf.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="aftonNight down0000" x="0" y="0" width="116" height="132" pivotX="0" pivotY="0"/>
+	<SubTexture name="aftonNight down0001" x="121" y="0" width="116" height="132"/>
+	<SubTexture name="aftonNight idle0000" x="242" y="0" width="116" height="132" pivotX="0" pivotY="0"/>
+	<SubTexture name="aftonNight idle0001" x="363" y="0" width="116" height="132"/>
+	<SubTexture name="aftonNight left0000" x="484" y="0" width="116" height="132" pivotX="0" pivotY="0"/>
+	<SubTexture name="aftonNight left0001" x="0" y="137" width="116" height="132"/>
+	<SubTexture name="aftonNight right0000" x="121" y="137" width="116" height="132" pivotX="0" pivotY="0"/>
+	<SubTexture name="aftonNight right0001" x="242" y="137" width="116" height="132"/>
+	<SubTexture name="aftonNight up0000" x="363" y="137" width="116" height="132" pivotX="0" pivotY="0"/>
+	<SubTexture name="aftonNight up0001" x="484" y="137" width="116" height="132"/>
+</TextureAtlas>

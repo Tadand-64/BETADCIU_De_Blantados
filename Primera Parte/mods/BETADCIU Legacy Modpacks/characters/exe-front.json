@@ -1,0 +1,117 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-18,
+				70
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "NewPhase2Sonic Idle instance 1",
+			"playerOffsets": [
+				-18,
+				70
+			]
+		},
+		{
+			"offsets": [
+				-2,
+				60
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "NewPhase2Sonic Up instance 1",
+			"playerOffsets": [
+				-54,
+				60
+			]
+		},
+		{
+			"offsets": [
+				-15,
+				-60
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "NewPhase2Sonic Down instance 1",
+			"playerOffsets": [
+				-65,
+				-60
+			]
+		},
+		{
+			"offsets": [
+				159,
+				-110
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "NewPhase2Sonic Left instance 1",
+			"playerOffsets": [
+				9,
+				-131
+			]
+		},
+		{
+			"offsets": [
+				42,
+				-127
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "NewPhase2Sonic Right instance 1",
+			"playerOffsets": [
+				93,
+				-107
+			]
+		},
+		{
+			"offsets": [
+				0,
+				10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "NewPhase2Sonic Laugh instance 1",
+			"playerOffsets": [
+				121,
+				7
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/P2Sonic_Assets",
+	"position": [
+		-120,
+		30
+	],
+	"playerposition": [
+		-120,
+		30
+	],
+	"healthicon": "exe-front",
+	"flip_x": false,
+	"healthbar_colors": [
+		1,
+		0,
+		101
+	],
+	"camera_position": [
+		0,
+		50
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

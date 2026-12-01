@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				22,
+				-67
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"playerOffsets": [
+				-105,
+				-3
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				119,
+				-3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"playerOffsets": [
+				132,
+				-67
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				36,
+				-100
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"playerOffsets": [
+				-4,
+				-100
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-23,
+				67
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"playerOffsets": [
+				-73,
+				67
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/blantad",
+	"position": [
+		-30,
+		0
+	],
+	"playerposition": [
+		-30,
+		0
+	],
+	"healthicon": "blantad",
+	"flip_x": false,
+	"healthbar_colors": [
+		100,
+		179,
+		254
+	],
+	"camera_position": [
+		-10,
+		80
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"scale": 1
+}

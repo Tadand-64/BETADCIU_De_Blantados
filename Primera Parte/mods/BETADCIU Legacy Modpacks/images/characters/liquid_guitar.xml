@@ -1,0 +1,191 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="liquid_guitar.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="liquid chris down guitar0000" x="2026" y="951" width="701" height="761" pivotX="593.7" pivotY="327.35" frameX="-10" frameY="-15" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0001" x="2026" y="951" width="701" height="761" frameX="-10" frameY="-15" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0002" x="2732" y="951" width="712" height="776"/>
+	<SubTexture name="liquid chris down guitar0003" x="2732" y="951" width="712" height="776"/>
+	<SubTexture name="liquid chris down guitar0004" x="3449" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0005" x="3449" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0006" x="4163" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0007" x="4163" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0008" x="4163" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0009" x="4163" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0010" x="4163" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris down guitar0011" x="4163" y="951" width="709" height="776" frameX="-2" frameY="0" frameWidth="712" frameHeight="776"/>
+	<SubTexture name="liquid chris guitar left0000" x="0" y="1765" width="706" height="804" pivotX="756.95" pivotY="349.75" frameX="0" frameY="-1" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0001" x="0" y="1765" width="706" height="804" frameX="0" frameY="-1" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0002" x="711" y="1765" width="698" height="805" frameX="-18" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0003" x="711" y="1765" width="698" height="805" frameX="-18" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0004" x="1414" y="1765" width="701" height="805" frameX="-14" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0005" x="1414" y="1765" width="701" height="805" frameX="-14" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0006" x="2120" y="1765" width="697" height="805" frameX="-18" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0007" x="2120" y="1765" width="697" height="805" frameX="-18" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0008" x="2120" y="1765" width="697" height="805" frameX="-18" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris guitar left0009" x="2120" y="1765" width="697" height="805" frameX="-18" frameY="0" frameWidth="716" frameHeight="805"/>
+	<SubTexture name="liquid chris hey guitar0000" x="2822" y="1765" width="687" height="804" pivotX="665.35" pivotY="367.8" frameX="0" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0001" x="2822" y="1765" width="687" height="804" frameX="0" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0002" x="3514" y="1765" width="666" height="804" frameX="-4" frameY="-2" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0003" x="3514" y="1765" width="666" height="804" frameX="-4" frameY="-2" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0004" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0005" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0006" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0007" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0008" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0009" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0010" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0011" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0012" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0013" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0014" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0015" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0016" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0017" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0018" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0019" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0020" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0021" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0022" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0023" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0024" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0025" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0026" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris hey guitar0027" x="4185" y="1765" width="663" height="806" frameX="-11" frameY="0" frameWidth="687" frameHeight="806"/>
+	<SubTexture name="liquid chris idle guitar0000" x="4853" y="1765" width="625" height="778" pivotX="661.05" pivotY="372.95" frameX="-29" frameY="-30" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0001" x="4853" y="1765" width="625" height="778" frameX="-29" frameY="-30" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0002" x="0" y="2576" width="625" height="775" frameX="-26" frameY="-33" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0003" x="0" y="2576" width="625" height="775" frameX="-26" frameY="-33" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0004" x="630" y="2576" width="653" height="792" frameX="-11" frameY="-16" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0005" x="630" y="2576" width="653" height="792" frameX="-11" frameY="-16" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0006" x="1288" y="2576" width="668" height="808" frameX="-5" frameY="0" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0007" x="1288" y="2576" width="668" height="808" frameX="-5" frameY="0" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0008" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0009" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0010" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0011" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0012" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0013" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0014" x="4853" y="1765" width="625" height="778" frameX="-29" frameY="-30" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0015" x="4853" y="1765" width="625" height="778" frameX="-29" frameY="-30" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0016" x="0" y="2576" width="625" height="775" frameX="-26" frameY="-33" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0017" x="0" y="2576" width="625" height="775" frameX="-26" frameY="-33" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0018" x="630" y="2576" width="653" height="792" frameX="-11" frameY="-16" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0019" x="630" y="2576" width="653" height="792" frameX="-11" frameY="-16" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0020" x="1288" y="2576" width="668" height="808" frameX="-5" frameY="0" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0021" x="1288" y="2576" width="668" height="808" frameX="-5" frameY="0" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris idle guitar0022" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0023" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0024" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0025" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0026" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris idle guitar0027" x="1961" y="2576" width="673" height="808"/>
+	<SubTexture name="liquid chris post solo0000" x="2639" y="2576" width="667" height="746" pivotX="666.6" pivotY="377.4" frameX="-40" frameY="-71" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0001" x="2639" y="2576" width="667" height="746" frameX="-40" frameY="-71" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0002" x="3311" y="2576" width="670" height="757" frameX="-40" frameY="-60" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0003" x="3311" y="2576" width="670" height="757" frameX="-40" frameY="-60" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0004" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0005" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0006" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0007" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0008" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0009" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0010" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0011" x="3986" y="2576" width="672" height="762" frameX="-40" frameY="-55" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0012" x="4663" y="2576" width="661" height="799" frameX="-26" frameY="-18" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0013" x="4663" y="2576" width="661" height="799" frameX="-26" frameY="-18" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0014" x="0" y="3389" width="681" height="816" frameX="0" frameY="0" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0015" x="0" y="3389" width="681" height="816" frameX="0" frameY="0" frameWidth="712" frameHeight="817"/>
+	<SubTexture name="liquid chris post solo0016" x="1961" y="2576" width="673" height="808" frameX="-7" frameY="-7" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris post solo0017" x="4853" y="1765" width="625" height="778" frameX="-35" frameY="-38" frameWidth="673" frameHeight="808"/>
+	<SubTexture name="liquid chris right guitar0000" x="686" y="3389" width="561" height="804" pivotX="-155.35" pivotY="378.5" frameX="0" frameY="-5" frameWidth="565" frameHeight="809"/>
+	<SubTexture name="liquid chris right guitar0001" x="686" y="3389" width="561" height="804" frameX="0" frameY="-5" frameWidth="565" frameHeight="809"/>
+	<SubTexture name="liquid chris right guitar0002" x="1252" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0003" x="1252" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0004" x="1822" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0005" x="1822" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0006" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0007" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0008" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0009" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0010" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0011" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0012" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris right guitar0013" x="2392" y="3389" width="565" height="809"/>
+	<SubTexture name="liquid chris shocked0000" x="0" y="0" width="701" height="749" pivotX="686.25" pivotY="505.75" frameX="-55" frameY="-196" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0001" x="0" y="0" width="701" height="749" frameX="-55" frameY="-196" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0002" x="706" y="0" width="704" height="942" frameX="0" frameY="-4" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0003" x="706" y="0" width="704" height="942" frameX="0" frameY="-4" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0004" x="1415" y="0" width="686" height="946" frameX="-9" frameY="0" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0005" x="1415" y="0" width="686" height="946" frameX="-9" frameY="0" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0006" x="2106" y="0" width="675" height="938" frameX="-21" frameY="-8" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0007" x="2786" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0008" x="2786" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0009" x="2786" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0010" x="3466" y="0" width="677" height="806" frameX="-18" frameY="-140" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0011" x="3466" y="0" width="677" height="806" frameX="-18" frameY="-140" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0012" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0013" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0014" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0015" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0016" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0017" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0018" x="0" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0019" x="0" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0020" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0021" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0022" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0023" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0024" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0025" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0026" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0027" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0028" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0029" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0030" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0031" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0032" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0033" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0034" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0035" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0036" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0037" x="0" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0038" x="0" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0039" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0040" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0041" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0042" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0043" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0044" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0045" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0046" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0047" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0048" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0049" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0050" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0051" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0052" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0053" x="680" y="951" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0054" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0055" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0056" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0057" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0058" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0059" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0060" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0061" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0062" x="4148" y="0" width="675" height="809" frameX="-21" frameY="-137" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0063" x="1360" y="951" width="661" height="800" frameX="-32" frameY="-146" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris shocked0064" x="1360" y="951" width="661" height="800" frameX="-32" frameY="-146" frameWidth="756" frameHeight="946"/>
+	<SubTexture name="liquid chris up guitar0000" x="2962" y="3389" width="584" height="829" pivotX="29.05" pivotY="433.25" frameX="0" frameY="0" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0001" x="2962" y="3389" width="584" height="829" frameX="0" frameY="0" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0002" x="3551" y="3389" width="608" height="813" frameX="-11" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0003" x="3551" y="3389" width="608" height="813" frameX="-11" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0004" x="4164" y="3389" width="609" height="813" frameX="-9" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0005" x="4164" y="3389" width="609" height="813" frameX="-9" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0006" x="4778" y="3389" width="612" height="813" frameX="-6" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0007" x="4778" y="3389" width="612" height="813" frameX="-6" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0008" x="4778" y="3389" width="612" height="813" frameX="-6" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0009" x="4778" y="3389" width="612" height="813" frameX="-6" frameY="-16" frameWidth="619" frameHeight="829"/>
+	<SubTexture name="liquid chris up guitar0010" x="4778" y="3389" width="612" height="813" frameX="-6" frameY="-16" frameWidth="619" frameHeight="829"/>
+</TextureAtlas>

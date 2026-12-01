@@ -1,0 +1,22 @@
+{
+				"storyName": "WEEK FILE",
+				"hideFreeplay": false,
+				"weekBackground": "bruh",
+				"difficulties": "Hard",
+				"weekBefore": "tutorial",
+				"startUnlocked": true,
+				"weekCharacters": [
+					"",
+					"bf",
+					""
+				],
+				"songs": [
+					[
+						"Ergh",
+						"planeman",
+						[225,225,225]
+					]
+				],
+				"hideStoryMode": false,
+				"weekName": "Ergh BETADCIU"
+			}

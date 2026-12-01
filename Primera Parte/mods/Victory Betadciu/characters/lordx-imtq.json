@@ -1,0 +1,102 @@
+{
+	"animations": [
+		{
+			"offsets": [-5, -1],
+			"loop": false,
+			"fps": 20,
+			"anim": "idle",
+			"playerOffsets": [-5, -1],
+			"indices": [],
+			"name": "idle"
+		},
+		{
+			"loop": false,
+			"offsets": [-16, 26],
+			"anim": "singUP",
+			"fps": 20,
+			"playerOffsets": [-16, 26],
+			"name": "up",
+			"indices": [0, 1, 2, 3, 4, 5, 6]
+		},
+		{
+			"loop": false,
+			"offsets": [-20, 24],
+			"anim": "singDOWN",
+			"fps": 20,
+			"playerOffsets": [-20, 24],
+			"name": "down",
+			"indices": [0, 1, 2, 3, 4, 5, 6]
+		},
+		{
+			"loop": false,
+			"offsets": [-10, 50],
+			"anim": "singUP-alt",
+			"fps": 20,
+			"playerOffsets": [-10, 50],
+			"name": "upalt",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-80, 50],
+			"anim": "singDOWN-alt",
+			"fps": 20,
+			"playerOffsets": [-80, 50],
+			"name": "downalt",
+			"indices": []
+		},
+		{
+			"offsets": [50, 20],
+			"indices": [0, 1, 2, 3, 4, 5, 6],
+			"fps": 20,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "left",
+			"playerOffsets": [0, 0]
+		},
+		{
+			"offsets": [50, 20],
+			"indices": [],
+			"fps": 20,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "leftalt",
+			"playerOffsets": [0, 0]
+		},
+		{
+			"offsets": [-40, 0],
+			"indices": [0, 1, 2, 3, 4, 5, 6],
+			"fps": 20,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "right",
+			"playerOffsets": [0, 0]
+		},
+		{
+			"offsets": [-120, 70],
+			"indices": [],
+			"fps": 20,
+			"anim": "singLEFT-alt",
+			"loop": false,
+			"name": "rightalt",
+			"playerOffsets": [0, 0]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/lordX-IMTQ",
+	"position": [-460, -70],
+	"player_camera_position": [-619, -200],
+	"playerposition": [
+		-460,
+		-70
+	],
+	"healthicon": "lordx",
+	"flip_x": true,
+	"healthbar_colors": [98, 99, 142],
+	"camera_position": [-619, -200],
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1.8,
+	"_editor_isPlayer": false
+}

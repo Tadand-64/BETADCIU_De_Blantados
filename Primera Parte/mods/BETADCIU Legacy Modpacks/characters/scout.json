@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				34,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Scout_Left",
+			"playerOffsets": [
+				110,
+				-23
+			]
+		},
+		{
+			"offsets": [
+				41,
+				-111
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Scout_Down",
+			"playerOffsets": [
+				189,
+				-111
+			]
+		},
+		{
+			"offsets": [
+				233,
+				27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Scout_Up",
+			"playerOffsets": [
+				4,
+				27
+			]
+		},
+		{
+			"offsets": [
+				160,
+				-23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Scout_Right",
+			"playerOffsets": [
+				59,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Scout_Idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/scout",
+	"position": [
+		50,
+		60
+	],
+	"playerposition": [
+		50,
+		60
+	],
+	"healthicon": "scout",
+	"flip_x": false,
+	"healthbar_colors": [
+		204,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		30
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

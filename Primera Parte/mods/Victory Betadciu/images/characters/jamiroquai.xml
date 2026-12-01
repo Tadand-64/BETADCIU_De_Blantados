@@ -1,0 +1,35 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="jamiroquai.png">
+	<!-- Created with Adobe Animate version 21.0.3.38773 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="jam down0000" x="0" y="0" width="490" height="497" frameX="0" frameY="-6" frameWidth="490" frameHeight="503"/>
+	<SubTexture name="jam down0001" x="0" y="0" width="490" height="497" frameX="0" frameY="-6" frameWidth="490" frameHeight="503"/>
+	<SubTexture name="jam down0002" x="490" y="0" width="487" height="502" frameX="-1" frameY="0" frameWidth="490" frameHeight="503"/>
+	<SubTexture name="jam down0003" x="490" y="0" width="487" height="502" frameX="-1" frameY="0" frameWidth="490" frameHeight="503"/>
+	<SubTexture name="jam idle0000" x="977" y="0" width="324" height="629" frameX="0" frameY="-10" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0001" x="977" y="0" width="324" height="629" frameX="0" frameY="-10" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0002" x="1301" y="0" width="324" height="628" frameX="-2" frameY="-12" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0003" x="1301" y="0" width="324" height="628" frameX="-2" frameY="-12" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0004" x="1625" y="0" width="317" height="634" frameX="-4" frameY="-6" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0005" x="1625" y="0" width="317" height="634" frameX="-4" frameY="-6" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0006" x="0" y="634" width="314" height="639" frameX="-4" frameY="-1" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0007" x="0" y="634" width="314" height="639" frameX="-4" frameY="-1" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0008" x="314" y="634" width="314" height="640" frameX="-4" frameY="0" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0009" x="314" y="634" width="314" height="640" frameX="-4" frameY="0" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0010" x="314" y="634" width="314" height="640" frameX="-4" frameY="0" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0011" x="314" y="634" width="314" height="640" frameX="-4" frameY="0" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0012" x="314" y="634" width="314" height="640" frameX="-4" frameY="0" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam idle0013" x="314" y="634" width="314" height="640" frameX="-4" frameY="0" frameWidth="326" frameHeight="640"/>
+	<SubTexture name="jam left0000" x="628" y="634" width="457" height="623"/>
+	<SubTexture name="jam left0001" x="628" y="634" width="457" height="623"/>
+	<SubTexture name="jam left0002" x="1085" y="634" width="438" height="621" frameX="-9" frameY="-2" frameWidth="457" frameHeight="623"/>
+	<SubTexture name="jam left0003" x="1085" y="634" width="438" height="621" frameX="-9" frameY="-2" frameWidth="457" frameHeight="623"/>
+	<SubTexture name="jam right0000" x="1523" y="634" width="357" height="595" frameX="-8" frameY="-3" frameWidth="365" frameHeight="598"/>
+	<SubTexture name="jam right0001" x="1523" y="634" width="357" height="595" frameX="-8" frameY="-3" frameWidth="365" frameHeight="598"/>
+	<SubTexture name="jam right0002" x="0" y="1274" width="355" height="598" frameX="0" frameY="0" frameWidth="365" frameHeight="598"/>
+	<SubTexture name="jam right0003" x="0" y="1274" width="355" height="598" frameX="0" frameY="0" frameWidth="365" frameHeight="598"/>
+	<SubTexture name="jam up0000" x="355" y="1274" width="422" height="679" frameX="0" frameY="0" frameWidth="426" frameHeight="679"/>
+	<SubTexture name="jam up0001" x="355" y="1274" width="422" height="679" frameX="0" frameY="0" frameWidth="426" frameHeight="679"/>
+	<SubTexture name="jam up0002" x="777" y="1274" width="424" height="672" frameX="-2" frameY="-7" frameWidth="426" frameHeight="679"/>
+	<SubTexture name="jam up0003" x="777" y="1274" width="424" height="672" frameX="-2" frameY="-7" frameWidth="426" frameHeight="679"/>
+</TextureAtlas>

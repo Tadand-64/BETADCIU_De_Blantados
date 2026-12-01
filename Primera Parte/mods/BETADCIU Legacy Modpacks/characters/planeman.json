@@ -1,0 +1,139 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "planeman idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				119,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "planeman left",
+			"playerOffsets": [
+				119,
+				-9
+			]
+		},
+		{
+			"offsets": [
+				16,
+				-104
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "planeman down",
+			"playerOffsets": [
+				16,
+				-103
+			]
+		},
+		{
+			"offsets": [
+				-27,
+				167
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "planeman up",
+			"playerOffsets": [
+				-27,
+				168
+			]
+		},
+		{
+			"offsets": [
+				-44,
+				-13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "planeman right",
+			"playerOffsets": [
+				-44,
+				-12
+			]
+		},
+		{
+			"offsets": [
+				-5,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "ugh",
+			"indices": [],
+			"name": "planeman ugh",
+			"playerOffsets": [
+				-5,
+				2
+			]
+		},
+		{
+			"offsets": [
+				-4,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "ugly",
+			"indices": [],
+			"name": "planeman ugly",
+			"playerOffsets": [
+				-4,
+				10
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/planeman_assets",
+	"position": [
+		-140,
+		170
+	],
+	"player_camera_position": [
+		210,
+		40
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-60,
+		170
+	],
+	"healthicon": "planeman",
+	"flip_x": false,
+	"healthbar_colors": [
+		225,
+		225,
+		225
+	],
+	"camera_position": [
+		100,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

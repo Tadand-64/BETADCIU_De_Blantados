@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				580,
+				-27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				580,
+				-27
+			],
+			"indices": [],
+			"name": "black left"
+		},
+		{
+			"offsets": [
+				365,
+				30
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				365,
+				30
+			],
+			"indices": [],
+			"name": "black idle remast"
+		},
+		{
+			"offsets": [
+				352,
+				-48
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				352,
+				-48
+			],
+			"indices": [],
+			"name": "black right"
+		},
+		{
+			"offsets": [
+				571,
+				270
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				571,
+				270
+			],
+			"indices": [],
+			"name": "black down"
+		},
+		{
+			"offsets": [
+				684,
+				135
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				684,
+				135
+			],
+			"indices": [],
+			"name": "black up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/blackImpostor",
+	"position": [
+		240,
+		80
+	],
+	"player_camera_position": [
+		-880,
+		-80
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		240,
+		60
+	],
+	"healthicon": "impostor-black",
+	"flip_x": false,
+	"healthbar_colors": [
+		58,
+		27,
+		79
+	],
+	"camera_position": [
+		-360,
+		-100
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,45 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EduardoFront.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EduardoDown0000" x="0" y="0" width="366" height="639" pivotX="2.25" pivotY="119.15" frameX="0" frameY="-12" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0001" x="0" y="0" width="366" height="639" frameX="0" frameY="-12" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0002" x="371" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0003" x="371" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0004" x="729" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0005" x="729" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0006" x="371" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0007" x="371" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoDown0008" x="729" y="0" width="353" height="651" frameX="-7" frameY="0" frameWidth="366" frameHeight="651"/>
+	<SubTexture name="EduardoIdle0000" x="1087" y="0" width="342" height="665" pivotX="-11.6" pivotY="140.05" frameX="0" frameY="-8" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0001" x="1087" y="0" width="342" height="665" frameX="0" frameY="-8" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0002" x="1434" y="0" width="335" height="665" frameX="-3" frameY="-7" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0003" x="1434" y="0" width="335" height="665" frameX="-3" frameY="-7" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0004" x="1774" y="0" width="336" height="671" frameX="-3" frameY="-2" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0005" x="1774" y="0" width="336" height="671" frameX="-3" frameY="-2" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0006" x="2115" y="0" width="335" height="671" frameX="-3" frameY="-1" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0007" x="2115" y="0" width="335" height="671" frameX="-3" frameY="-1" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0008" x="0" y="676" width="336" height="673" frameX="-3" frameY="0" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0009" x="0" y="676" width="336" height="673" frameX="-3" frameY="0" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0010" x="341" y="676" width="335" height="672" frameX="-3" frameY="0" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0011" x="341" y="676" width="335" height="672" frameX="-3" frameY="0" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0012" x="0" y="676" width="336" height="673" frameX="-3" frameY="0" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoIdle0013" x="0" y="676" width="336" height="673" frameX="-3" frameY="0" frameWidth="342" frameHeight="673"/>
+	<SubTexture name="EduardoLeft0000" x="681" y="676" width="342" height="663" pivotX="-12.35" pivotY="133.45" frameX="0" frameY="-3" frameWidth="342" frameHeight="666"/>
+	<SubTexture name="EduardoLeft0001" x="681" y="676" width="342" height="663" frameX="0" frameY="-3" frameWidth="342" frameHeight="666"/>
+	<SubTexture name="EduardoLeft0002" x="1028" y="676" width="335" height="665" frameX="-5" frameY="0" frameWidth="342" frameHeight="666"/>
+	<SubTexture name="EduardoLeft0003" x="1028" y="676" width="335" height="665" frameX="-5" frameY="0" frameWidth="342" frameHeight="666"/>
+	<SubTexture name="EduardoLeft0004" x="1368" y="676" width="336" height="666" frameX="-5" frameY="0" frameWidth="342" frameHeight="666"/>
+	<SubTexture name="EduardoRight0000" x="1709" y="676" width="347" height="665" pivotX="-14.65" pivotY="134.05" frameX="0" frameY="-2" frameWidth="347" frameHeight="667"/>
+	<SubTexture name="EduardoRight0001" x="1709" y="676" width="347" height="665" frameX="0" frameY="-2" frameWidth="347" frameHeight="667"/>
+	<SubTexture name="EduardoRight0002" x="2061" y="676" width="335" height="666" frameX="-1" frameY="0" frameWidth="347" frameHeight="667"/>
+	<SubTexture name="EduardoRight0003" x="2061" y="676" width="335" height="666" frameX="-1" frameY="0" frameWidth="347" frameHeight="667"/>
+	<SubTexture name="EduardoRight0004" x="0" y="1354" width="336" height="667" frameX="0" frameY="0" frameWidth="347" frameHeight="667"/>
+	<SubTexture name="EduardoRight0005" x="0" y="1354" width="336" height="667" frameX="0" frameY="0" frameWidth="347" frameHeight="667"/>
+	<SubTexture name="EduardoUp0000" x="341" y="1354" width="291" height="693" pivotX="-29.4" pivotY="157.05" frameX="-8" frameY="0" frameWidth="308" frameHeight="693"/>
+	<SubTexture name="EduardoUp0001" x="341" y="1354" width="291" height="693" frameX="-8" frameY="0" frameWidth="308" frameHeight="693"/>
+	<SubTexture name="EduardoUp0002" x="637" y="1354" width="308" height="686" frameX="0" frameY="-6" frameWidth="308" frameHeight="693"/>
+	<SubTexture name="EduardoUp0003" x="637" y="1354" width="308" height="686" frameX="0" frameY="-6" frameWidth="308" frameHeight="693"/>
+	<SubTexture name="EduardoUp0004" x="950" y="1354" width="308" height="686" frameX="0" frameY="-6" frameWidth="308" frameHeight="693"/>
+	<SubTexture name="EduardoUp0005" x="950" y="1354" width="308" height="686" frameX="0" frameY="-6" frameWidth="308" frameHeight="693"/>
+</TextureAtlas>

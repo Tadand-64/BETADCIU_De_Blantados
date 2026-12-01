@@ -1,0 +1,90 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="tom_c.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TomDown0000" x="0" y="0" width="426" height="608" pivotX="85.35" pivotY="60.65" frameX="0" frameY="-14" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0001" x="0" y="0" width="426" height="608" frameX="0" frameY="-14" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0002" x="431" y="0" width="417" height="623" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0003" x="431" y="0" width="417" height="623" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0004" x="853" y="0" width="417" height="622" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0005" x="853" y="0" width="417" height="622" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0006" x="431" y="0" width="417" height="623" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0007" x="431" y="0" width="417" height="623" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0008" x="853" y="0" width="417" height="622" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0009" x="853" y="0" width="417" height="622" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0010" x="431" y="0" width="417" height="623" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0011" x="431" y="0" width="417" height="623" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0012" x="853" y="0" width="417" height="622" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomDown0013" x="853" y="0" width="417" height="622" frameX="-8" frameY="0" frameWidth="426" frameHeight="623"/>
+	<SubTexture name="TomHEY!!0000" x="1275" y="0" width="344" height="691" pivotX="66.7" pivotY="129.6" frameX="0" frameY="0" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0001" x="1275" y="0" width="344" height="691" frameX="0" frameY="0" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0002" x="1624" y="0" width="345" height="689" frameX="0" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0003" x="1624" y="0" width="345" height="689" frameX="0" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0004" x="1974" y="0" width="344" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0005" x="1974" y="0" width="344" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0006" x="2323" y="0" width="343" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0007" x="2323" y="0" width="343" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0008" x="1974" y="0" width="344" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0009" x="1974" y="0" width="344" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0010" x="2323" y="0" width="343" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0011" x="2323" y="0" width="343" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0012" x="1974" y="0" width="344" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0013" x="1974" y="0" width="344" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomHEY!!0014" x="2323" y="0" width="343" height="689" frameX="-3" frameY="-2" frameWidth="347" frameHeight="691"/>
+	<SubTexture name="TomIdle0000" x="2671" y="0" width="410" height="679" pivotX="60.5" pivotY="132.1" frameX="0" frameY="-14" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0001" x="2671" y="0" width="410" height="679" frameX="0" frameY="-14" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0002" x="3086" y="0" width="410" height="682" frameX="-2" frameY="-11" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0003" x="3086" y="0" width="410" height="682" frameX="-2" frameY="-11" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0004" x="3501" y="0" width="403" height="688" frameX="-4" frameY="-6" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0005" x="3501" y="0" width="403" height="688" frameX="-4" frameY="-6" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0006" x="3909" y="0" width="405" height="693" frameX="-3" frameY="-1" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0007" x="3909" y="0" width="405" height="693" frameX="-3" frameY="-1" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0008" x="0" y="698" width="405" height="694" frameX="-4" frameY="0" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0009" x="0" y="698" width="405" height="694" frameX="-4" frameY="0" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0010" x="410" y="698" width="405" height="694" frameX="-3" frameY="0" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0011" x="410" y="698" width="405" height="694" frameX="-3" frameY="0" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0012" x="0" y="698" width="405" height="694" frameX="-4" frameY="0" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomIdle0013" x="0" y="698" width="405" height="694" frameX="-4" frameY="0" frameWidth="412" frameHeight="694"/>
+	<SubTexture name="TomLeft0000" x="820" y="698" width="352" height="694" pivotX="69.8" pivotY="132.95" frameX="0" frameY="0" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0001" x="820" y="698" width="352" height="694" frameX="0" frameY="0" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0002" x="1177" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0003" x="1177" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0004" x="1537" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0005" x="1537" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0006" x="1177" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0007" x="1177" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0008" x="1537" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0009" x="1537" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0010" x="1177" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0011" x="1177" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0012" x="1537" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomLeft0013" x="1537" y="698" width="355" height="693" frameX="-5" frameY="-1" frameWidth="360" frameHeight="694"/>
+	<SubTexture name="TomRight0000" x="1897" y="698" width="408" height="691" pivotX="59.75" pivotY="129.9"/>
+	<SubTexture name="TomRight0001" x="1897" y="698" width="408" height="691"/>
+	<SubTexture name="TomRight0002" x="2310" y="698" width="403" height="691" frameX="-1" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0003" x="2310" y="698" width="403" height="691" frameX="-1" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0004" x="2718" y="698" width="403" height="691" frameX="0" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0005" x="2718" y="698" width="403" height="691" frameX="0" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0006" x="2310" y="698" width="403" height="691" frameX="-1" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0007" x="2310" y="698" width="403" height="691" frameX="-1" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0008" x="2718" y="698" width="403" height="691" frameX="0" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0009" x="2718" y="698" width="403" height="691" frameX="0" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0010" x="2310" y="698" width="403" height="691" frameX="-1" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0011" x="2310" y="698" width="403" height="691" frameX="-1" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0012" x="2718" y="698" width="403" height="691" frameX="0" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomRight0013" x="2718" y="698" width="403" height="691" frameX="0" frameY="0" frameWidth="408" frameHeight="691"/>
+	<SubTexture name="TomUp0000" x="3126" y="698" width="318" height="714" pivotX="51.5" pivotY="158.35" frameX="-4" frameY="0" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0001" x="3126" y="698" width="318" height="714" frameX="-4" frameY="0" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0002" x="3449" y="698" width="322" height="708" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0003" x="3449" y="698" width="322" height="708" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0004" x="3776" y="698" width="322" height="707" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0005" x="3776" y="698" width="322" height="707" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0006" x="3449" y="698" width="322" height="708" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0007" x="3449" y="698" width="322" height="708" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0008" x="3776" y="698" width="322" height="707" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0009" x="3776" y="698" width="322" height="707" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0010" x="3449" y="698" width="322" height="708" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0011" x="3449" y="698" width="322" height="708" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0012" x="3776" y="698" width="322" height="707" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+	<SubTexture name="TomUp0013" x="3776" y="698" width="322" height="707" frameX="0" frameY="-6" frameWidth="322" frameHeight="714"/>
+</TextureAtlas>

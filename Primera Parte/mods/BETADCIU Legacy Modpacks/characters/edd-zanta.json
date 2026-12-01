@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "edd idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				25,
+				-5
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "edd left",
+			"indices": [],
+			"playerOffsets": [
+				25,
+				-5
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-30
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "edd down",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				-30
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-6,
+				30
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "edd up",
+			"indices": [],
+			"playerOffsets": [
+				-6,
+				30
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				4
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "edd right",
+			"indices": [],
+			"playerOffsets": [
+				-20,
+				4
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Edd Zanta Assets",
+	"position": [
+		40,
+		220
+	],
+	"playerposition": [
+		40,
+		220
+	],
+	"healthicon": "edd-zanta",
+	"flip_x": false,
+	"healthbar_colors": [
+		100,
+		220,
+		120
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 1
+}

@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				17,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				27,
+				0
+			],
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-8
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-27,
+				-8
+			],
+			"name": "Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				25
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				25
+			],
+			"name": "Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				44,
+				1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-20,
+				0
+			],
+			"name": "Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				45,
+				4
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Hey",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/MikuNakano_assets_FEFN_blue",
+	"position": [
+		70,
+		20
+	],
+	"player_camera_position": [
+		20,
+		-80
+	],
+	"playerposition": [
+		60,
+		20
+	],
+	"healthicon": "miku-fefn",
+	"flip_x": false,
+	"healthbar_colors": [
+		175,
+		88,
+		78
+	],
+	"camera_position": [
+		20,
+		-80
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

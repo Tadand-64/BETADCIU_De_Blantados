@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-43,
+				39
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up",
+			"playerOffsets": [
+				100,
+				20
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				-81
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down",
+			"playerOffsets": [
+				80,
+				10
+			]
+		},
+		{
+			"offsets": [
+				-43,
+				27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right",
+			"playerOffsets": [
+				110,
+				10
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-12,
+				11
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/knuckles_m",
+	"position": [
+		-30,
+		190
+	],
+	"player_camera_position": [
+		50,
+		0
+	],
+	"playerposition": [
+		-120,
+		120
+	],
+	"healthicon": "knuckles-m",
+	"flip_x": false,
+	"healthbar_colors": [
+		124,
+		20,
+		20
+	],
+	"camera_position": [
+		50,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 0.9
+}

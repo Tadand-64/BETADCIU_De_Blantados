@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				40,
+				8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left",
+			"playerOffsets": [
+				20,
+				8
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down",
+			"playerOffsets": [
+				0,
+				-19
+			]
+		},
+		{
+			"offsets": [
+				25,
+				20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up",
+			"playerOffsets": [
+				-15,
+				20
+			]
+		},
+		{
+			"offsets": [
+				-9,
+				8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right",
+			"playerOffsets": [
+				-29,
+				8
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BlueRTMiko",
+	"position": [
+		0,
+		-20
+	],
+	"player_camera_position": [
+		160,
+		0
+	],
+	"playerposition": [
+		-70,
+		-20
+	],
+	"healthicon": "miko-brt",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		255,
+		230
+	],
+	"camera_position": [
+		160,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1.2
+}

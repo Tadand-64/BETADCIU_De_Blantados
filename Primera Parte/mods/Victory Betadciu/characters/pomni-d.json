@@ -1,0 +1,66 @@
+{
+	"animations": [
+		{
+			"offsets": [20, 29],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up",
+			"playerOffsets": [20, 29]
+		},
+		{
+			"offsets": [9, -206],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down",
+			"playerOffsets": [-15, -196]
+		},
+		{
+			"offsets": [-10, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle",
+			"playerOffsets": [-10, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [-152, 3],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [-130, 20],
+			"name": "left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [158, 29],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [230, 10],
+			"name": "right",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Pomni",
+	"position": [20, 80],
+	"player_camera_position": [180, 150],
+	"playerposition": [
+		20,
+		80
+	],
+	"healthicon": "pomni",
+	"flip_x": true,
+	"healthbar_colors": [255, 136, 189],
+	"camera_position": [180, 150],
+	"sing_duration": 5,
+	"isPlayerChar": false,
+	"scale": 1,
+	"_editor_isPlayer": true
+}

@@ -1,0 +1,42 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "GF Dancing Beat Hair blowing CAR",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/holoCart",
+	"position": [
+		0,
+		-62
+	],
+	"playerposition": [
+		0,
+		-62
+	],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,14 @@
+0 ourple dad
+0 ourple bf
+9 normal dad
+9 normal bf
+33 doki dad
+33 doki bf
+49 normal dad
+49 normal bf
+57 holofunk dad
+57 holofunk bf
+65 prey-pixel dad
+65 prey-pixel bf
+73 normal dad
+73 normal bf

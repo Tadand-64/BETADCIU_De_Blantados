@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Cheeky Idle Dance"
+		},
+		{
+			"offsets": [
+				234,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Cheeky NOTE LEFT"
+		},
+		{
+			"offsets": [
+				105,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Cheeky NOTE RIGHT"
+		},
+		{
+			"offsets": [
+				12,
+				30
+			],
+			"playerOffsets": [
+				12,
+				30
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Cheeky NOTE DOWN"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Cheeky NOTE UP"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/cheekgun",
+	"position": [
+		0,
+		420
+	],
+	"healthicon": "cheeky-gun",
+	"flip_x": false,
+	"healthbar_colors": [
+		63,
+		191,
+		246
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4.00000000000001,
+	"scale": 2.15
+}

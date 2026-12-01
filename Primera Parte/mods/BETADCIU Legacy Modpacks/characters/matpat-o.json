@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "mat idle dance",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				233,
+				-23
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "mat left note",
+			"indices": [],
+			"playerOffsets": [
+				83,
+				8
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				260,
+				-163
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "mat down note",
+			"indices": [],
+			"playerOffsets": [
+				190,
+				-163
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				21,
+				66
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "mat up note",
+			"indices": [],
+			"playerOffsets": [
+				21,
+				66
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				39,
+				-7
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "mat right note",
+			"indices": [],
+			"playerOffsets": [
+				31,
+				-23
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/matpat_ourple_reanimated",
+	"position": [
+		70,
+		20
+	],
+	"player_camera_position": [
+		340,
+		70
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		70,
+		20
+	],
+	"healthicon": "matpat-o",
+	"flip_x": false,
+	"healthbar_colors": [
+		64,
+		231,
+		129
+	],
+	"camera_position": [
+		-150,
+		40
+	],
+	"noteSkin": "ourple",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

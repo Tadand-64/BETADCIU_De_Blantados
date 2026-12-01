@@ -1,0 +1,26 @@
+{
+	"storyName": "Dead Pixel",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Easy, Normal, Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"songs": [
+		[
+			"Dead Pixel",
+			"face",
+			[
+				161,
+				161,
+				161
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Dead Pixel"
+}

@@ -1,0 +1,42 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "GF IDLE",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/nogfPixel",
+	"position": [
+		0,
+		-3
+	],
+	"playerposition": [
+		0,
+		-3
+	],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 6
+}

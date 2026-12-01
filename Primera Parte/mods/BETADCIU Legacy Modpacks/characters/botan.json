@@ -1,0 +1,163 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-100,
+				-10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Pico Idle Dance",
+			"playerOffsets": [
+				50,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-100,
+				5
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "pico Up note0",
+			"playerOffsets": [
+				46,
+				15
+			]
+		},
+		{
+			"offsets": [
+				126,
+				-57
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Pico Down Note0",
+			"playerOffsets": [
+				27,
+				-46
+			]
+		},
+		{
+			"offsets": [
+				-58,
+				-20
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Pico Note Right0",
+			"playerOffsets": [
+				35,
+				-11
+			]
+		},
+		{
+			"offsets": [
+				-124,
+				-20
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Pico NOTE LEFT0",
+			"playerOffsets": [
+				-6,
+				-11
+			]
+		},
+		{
+			"offsets": [
+				-121,
+				-24
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"loop": false,
+			"name": "Pico NOTE LEFT miss",
+			"playerOffsets": [
+				-6,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-58,
+				-19
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"loop": false,
+			"name": "Pico Note Right Miss",
+			"playerOffsets": [
+				67,
+				-14
+			]
+		},
+		{
+			"offsets": [
+				-99,
+				5
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUPmiss",
+			"loop": false,
+			"name": "pico Up note miss",
+			"playerOffsets": [
+				46,
+				15
+			]
+		},
+		{
+			"offsets": [
+				137,
+				-45
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"loop": false,
+			"name": "Pico Down Note MISS",
+			"playerOffsets": [
+				39,
+				-35
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/botan",
+	"position": [
+		-105,
+		245
+	],
+	"playerposition": [
+		50,
+		255
+	],
+	"healthicon": "botan",
+	"noteSkin": "holofunk",
+	"flip_x": true,
+	"healthbar_colors": [
+		125,
+		168,
+		197
+	],
+	"camera_position": [
+		150,
+		50
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

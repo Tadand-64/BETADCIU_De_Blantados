@@ -1,0 +1,95 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="picoBreakdance.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="PicoBreakDance0000" x="0" y="1779" width="734" height="384" pivotX="471.35" pivotY="387.25" frameX="-94" frameY="-106" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0001" x="0" y="1779" width="734" height="384" frameX="-94" frameY="-106" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0002" x="739" y="1779" width="467" height="410" frameX="-221" frameY="-95" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0003" x="739" y="1779" width="467" height="410" frameX="-221" frameY="-95" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0004" x="1211" y="1779" width="793" height="326" frameX="-4" frameY="-105" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0005" x="1211" y="1779" width="793" height="326" frameX="-4" frameY="-105" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0006" x="2009" y="1779" width="608" height="443" frameX="-143" frameY="-13" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0007" x="2009" y="1779" width="608" height="443" frameX="-143" frameY="-13" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0008" x="2622" y="1779" width="731" height="399" frameX="-42" frameY="-54" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0009" x="2622" y="1779" width="731" height="399" frameX="-42" frameY="-54" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0010" x="3358" y="1779" width="548" height="474" frameX="-170" frameY="-9" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0011" x="3358" y="1779" width="548" height="474" frameX="-170" frameY="-9" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0012" x="0" y="0" width="829" height="378" frameX="0" frameY="-112" frameWidth="892" frameHeight="505"/>
+	<SubTexture name="PicoBreakDance0013" x="0" y="0" width="829" height="378" frameX="0" frameY="-112" frameWidth="892" frameHeight="505"/>
+	<SubTexture name="PicoBreakDance0014" x="834" y="2258" width="627" height="419" frameX="-37" frameY="-56" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0015" x="834" y="2258" width="627" height="419" frameX="-37" frameY="-56" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0016" x="1466" y="2258" width="596" height="457" frameX="-54" frameY="0" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0017" x="1466" y="2258" width="596" height="457" frameX="-54" frameY="0" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0018" x="2067" y="2258" width="785" height="488" frameX="-106" frameY="-10" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0019" x="2067" y="2258" width="785" height="488" frameX="-106" frameY="-10" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0020" x="2857" y="2258" width="583" height="471" frameX="-183" frameY="-31" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDance0021" x="2857" y="2258" width="583" height="471" frameX="-183" frameY="-31" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakDanceShootin0000" x="834" y="0" width="1016" height="386" pivotX="184.7" pivotY="217.25" frameX="-83" frameY="-218" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0001" x="834" y="0" width="1016" height="386" frameX="-83" frameY="-218" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0002" x="1855" y="0" width="468" height="544" frameX="-345" frameY="-113" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0003" x="1855" y="0" width="468" height="544" frameX="-345" frameY="-113" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0004" x="2328" y="0" width="1033" height="459" frameX="-11" frameY="-110" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0005" x="2328" y="0" width="1033" height="459" frameX="-11" frameY="-110" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0006" x="3366" y="0" width="652" height="568" frameX="-258" frameY="0" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0007" x="3366" y="0" width="652" height="568" frameX="-258" frameY="0" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0008" x="0" y="573" width="974" height="492" frameX="-35" frameY="-73" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0009" x="0" y="573" width="974" height="492" frameX="-35" frameY="-73" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0010" x="979" y="573" width="654" height="478" frameX="-294" frameY="-118" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0011" x="979" y="573" width="654" height="478" frameX="-294" frameY="-118" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0012" x="1638" y="573" width="1071" height="488" frameX="0" frameY="-115" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0013" x="1638" y="573" width="1071" height="488" frameX="0" frameY="-115" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0014" x="2714" y="573" width="747" height="587" frameX="-161" frameY="0" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0015" x="3466" y="573" width="626" height="418" frameX="-161" frameY="-169" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0016" x="0" y="1165" width="596" height="547" frameX="-178" frameY="-23" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0017" x="0" y="1165" width="596" height="547" frameX="-178" frameY="-23" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0018" x="601" y="1165" width="1032" height="520" frameX="-111" frameY="-123" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0019" x="1638" y="1165" width="1032" height="520" frameX="-111" frameY="-123" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0020" x="2675" y="1165" width="701" height="609" frameX="-307" frameY="-6" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakDanceShootin0021" x="2675" y="1165" width="701" height="609" frameX="-307" frameY="-6" frameWidth="1143" frameHeight="657"/>
+	<SubTexture name="PicoBreakTransition0000" x="0" y="1779" width="734" height="384" pivotX="471.35" pivotY="387.25" frameX="-95" frameY="-242" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0001" x="0" y="1779" width="734" height="384" frameX="-95" frameY="-242" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0002" x="739" y="1779" width="467" height="410" frameX="-222" frameY="-231" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0003" x="739" y="1779" width="467" height="410" frameX="-222" frameY="-231" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0004" x="1211" y="1779" width="793" height="326" frameX="-3" frameY="-242" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0005" x="1211" y="1779" width="793" height="326" frameX="-3" frameY="-242" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0006" x="2009" y="1779" width="608" height="443" frameX="-144" frameY="-148" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0007" x="2009" y="1779" width="608" height="443" frameX="-144" frameY="-148" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0008" x="2622" y="1779" width="731" height="399" frameX="-42" frameY="-189" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0009" x="2622" y="1779" width="731" height="399" frameX="-42" frameY="-189" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0010" x="3358" y="1779" width="548" height="474" frameX="-170" frameY="-145" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0011" x="3358" y="1779" width="548" height="474" frameX="-170" frameY="-145" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0012" x="0" y="2258" width="829" height="378" frameX="0" frameY="-248" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0013" x="0" y="2258" width="829" height="378" frameX="0" frameY="-248" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0014" x="834" y="2258" width="627" height="419" frameX="-36" frameY="-191" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0015" x="834" y="2258" width="627" height="419" frameX="-36" frameY="-191" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0016" x="1466" y="2258" width="596" height="457" frameX="-53" frameY="-136" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0017" x="1466" y="2258" width="596" height="457" frameX="-53" frameY="-136" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0018" x="2067" y="2258" width="785" height="488" frameX="-107" frameY="-145" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0019" x="2067" y="2258" width="785" height="488" frameX="-107" frameY="-145" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0020" x="2857" y="2258" width="583" height="471" frameX="-184" frameY="-166" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0021" x="2857" y="2258" width="583" height="471" frameX="-184" frameY="-166" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0022" x="3445" y="2258" width="301" height="579" frameX="-263" frameY="0" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0023" x="3445" y="2258" width="301" height="579" frameX="-263" frameY="0" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0024" x="3751" y="2258" width="337" height="507" frameX="-275" frameY="-21" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0025" x="3751" y="2258" width="337" height="507" frameX="-275" frameY="-21" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0026" x="0" y="2842" width="513" height="503" frameX="-181" frameY="-90" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0027" x="0" y="2842" width="513" height="503" frameX="-181" frameY="-90" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0028" x="518" y="2842" width="776" height="371" frameX="-92" frameY="-219" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0029" x="518" y="2842" width="776" height="371" frameX="-92" frameY="-219" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0030" x="1299" y="2842" width="462" height="434" frameX="-206" frameY="-159" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0031" x="1299" y="2842" width="462" height="434" frameX="-206" frameY="-159" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0032" x="1766" y="2842" width="457" height="423" frameX="-210" frameY="-171" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0033" x="1766" y="2842" width="457" height="423" frameX="-210" frameY="-171" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0034" x="2228" y="2842" width="483" height="430" frameX="-203" frameY="-164" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0035" x="2228" y="2842" width="483" height="430" frameX="-203" frameY="-164" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0036" x="2716" y="2842" width="502" height="431" frameX="-193" frameY="-164" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0037" x="3223" y="2842" width="508" height="431" frameX="-193" frameY="-164" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0038" x="0" y="3350" width="508" height="431" frameX="-193" frameY="-164" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0039" x="513" y="3350" width="510" height="431" frameX="-193" frameY="-164" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0040" x="1028" y="3350" width="511" height="433" frameX="-192" frameY="-162" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0041" x="1028" y="3350" width="511" height="433" frameX="-192" frameY="-162" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0042" x="1028" y="3350" width="511" height="433" frameX="-192" frameY="-162" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0043" x="1028" y="3350" width="511" height="433" frameX="-192" frameY="-162" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0044" x="1028" y="3350" width="511" height="433" frameX="-192" frameY="-162" frameWidth="892" frameHeight="641"/>
+	<SubTexture name="PicoBreakTransition0045" x="1028" y="3350" width="511" height="433" frameX="-192" frameY="-162" frameWidth="892" frameHeight="641"/>
+</TextureAtlas>

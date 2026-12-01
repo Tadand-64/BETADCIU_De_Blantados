@@ -1,0 +1,72 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [66, 74],
+			"anim": "ded",
+			"fps": 26,
+			"playerOffsets": [66, 74],
+			"name": "YuriFirstPersonDie",
+			"indices": []
+		},
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 26,
+			"playerOffsets": [0, 0],
+			"name": "YuriIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-4, 0],
+			"anim": "singUP",
+			"fps": 26,
+			"playerOffsets": [-4, 0],
+			"name": "YuriUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [46, 0],
+			"anim": "singDOWN",
+			"fps": 26,
+			"playerOffsets": [46, 0],
+			"name": "YuriDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [86, 0],
+			"anim": "singLEFT",
+			"fps": 26,
+			"playerOffsets": [86, 0],
+			"name": "YuriLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, -1],
+			"anim": "singRIGHT",
+			"fps": 26,
+			"playerOffsets": [0, -1],
+			"name": "YuriRight",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Yuri_BLOODS",
+	"position": [-370, -70],
+	"player_camera_position": [-190, 109],
+	"healthicon": "yuri-ddto-crazy",
+	"flip_x": false,
+	"healthbar_colors": [158, 114, 230],
+	"camera_position": [-190, 109],
+	"player_position": [-370, -70],
+	"sing_duration": 9,
+	"isPlayerChar": false,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

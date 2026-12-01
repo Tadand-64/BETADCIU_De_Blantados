@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TomEND.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TomHarpoonIdle0000" x="0" y="1296" width="542" height="642" pivotX="26.65" pivotY="68.25"/>
+	<SubTexture name="TomHarpoonIdle0001" x="0" y="1296" width="542" height="642"/>
+	<SubTexture name="TomHarpoonIdle0002" x="547" y="1296" width="542" height="642"/>
+	<SubTexture name="TomHarpoonIdle0003" x="547" y="1296" width="542" height="642"/>
+	<SubTexture name="TomHarpoonLine0000" x="1094" y="1296" width="542" height="642" pivotX="26.65" pivotY="69.45" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0001" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0002" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0003" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0004" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0005" x="2188" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0006" x="2188" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine0007" x="0" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0008" x="0" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0009" x="547" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0010" x="1094" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0011" x="1641" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0012" x="2188" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0013" x="2735" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0014" x="3282" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0015" x="3829" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0016" x="1641" y="0" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0017" x="0" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0018" x="547" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0019" x="1094" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0020" x="1094" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine0021" x="547" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLine20000" x="1094" y="1296" width="542" height="642" pivotX="26.65" pivotY="69.45" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20001" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20002" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20003" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20004" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20005" x="2188" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20006" x="2188" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20007" x="3829" y="648" width="539" height="646" frameX="0" frameY="0" frameWidth="544" frameHeight="646"/>
+	<SubTexture name="TomHarpoonLine20008" x="3829" y="648" width="539" height="646" frameX="0" frameY="0" frameWidth="544" frameHeight="646"/>
+	<SubTexture name="TomHarpoonLine20009" x="2735" y="1296" width="544" height="639" frameX="0" frameY="-7" frameWidth="544" frameHeight="646"/>
+	<SubTexture name="TomHarpoonLine20010" x="2735" y="1296" width="544" height="639" frameX="0" frameY="-7" frameWidth="544" frameHeight="646"/>
+	<SubTexture name="TomHarpoonLine20011" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20012" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20013" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20014" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20015" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20016" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20017" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20018" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLine20019" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-4" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0000" x="1094" y="1296" width="542" height="642" pivotX="26.65" pivotY="69.45" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0001" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0002" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0003" x="1641" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0004" x="1094" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0005" x="2188" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0006" x="2188" y="1296" width="542" height="642" frameX="0" frameY="-1" frameWidth="542" frameHeight="643"/>
+	<SubTexture name="TomHarpoonLook0007" x="1641" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0008" x="1641" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0009" x="2188" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0010" x="2188" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0011" x="2735" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0012" x="2735" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0013" x="3282" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0014" x="3282" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0015" x="2735" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0016" x="2735" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0017" x="3282" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0018" x="3282" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0019" x="2735" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0020" x="2735" y="648" width="542" height="643"/>
+	<SubTexture name="TomHarpoonLook0021" x="3282" y="648" width="542" height="643"/>
+	<SubTexture name="TomRunningIn0000" x="3284" y="1296" width="351" height="343" pivotX="-88.3" pivotY="-4.15" frameX="-75" frameY="-90" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0001" x="3284" y="1296" width="351" height="343" frameX="-75" frameY="-90" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0002" x="4077" y="1686" width="354" height="297" frameX="0" frameY="-152" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0003" x="4077" y="1686" width="354" height="297" frameX="0" frameY="-152" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0004" x="3640" y="1299" width="328" height="367" frameX="-17" frameY="-107" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0005" x="3640" y="1299" width="328" height="367" frameX="-17" frameY="-107" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0006" x="3973" y="1299" width="306" height="382" frameX="-37" frameY="-86" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0007" x="3973" y="1299" width="306" height="382" frameX="-37" frameY="-86" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0008" x="3284" y="1644" width="250" height="468" frameX="-95" frameY="0" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0009" x="3284" y="1644" width="250" height="468" frameX="-95" frameY="0" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0010" x="3539" y="1671" width="265" height="428" frameX="-76" frameY="-39" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0011" x="3539" y="1671" width="265" height="428" frameX="-76" frameY="-39" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0012" x="3809" y="1686" width="263" height="429" frameX="-78" frameY="-40" frameWidth="426" frameHeight="474"/>
+	<SubTexture name="TomRunningIn0013" x="3809" y="1686" width="263" height="429" frameX="-78" frameY="-40" frameWidth="426" frameHeight="474"/>
+</TextureAtlas>

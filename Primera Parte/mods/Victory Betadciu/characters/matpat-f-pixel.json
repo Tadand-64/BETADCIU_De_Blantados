@@ -1,0 +1,137 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "mat pat pixel left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "mat pat pixel down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				0
+			],
+			"anim": "singUP",
+			"fps": 12,
+			"playerOffsets": [
+				30,
+				0
+			],
+			"name": "mat pat pixel up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"playerOffsets": [
+				30,
+				0
+			],
+			"name": "mat pat pixel right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 8,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "mat pat pixel idle",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "jump",
+			"loop": true,
+			"name": "mat pat pixel jump",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/mat_pat_pixel",
+	"position": [
+		160,
+		430
+	],
+	"player_camera_position": [
+		460,
+		-200
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		220,
+		430
+	],
+	"healthicon": "matpat-f-pixel",
+	"flip_x": false,
+	"healthbar_colors": [
+		55,
+		148,
+		110
+	],
+	"camera_position": [
+		-230,
+		-200
+	],
+	"noteSkin": "",
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 15
+}

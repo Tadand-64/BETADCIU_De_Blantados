@@ -1,0 +1,83 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-9,
+				-40
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left pose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-66,
+				90
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up pose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				30
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Down pose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-13
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Right pose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "float idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/water_ben_labyrinth",
+	"position": [
+		-190,
+		200
+	],
+	"playerposition": [
+		-190,
+		200
+	],
+	"healthicon": "ben-drowned",
+	"flip_x": false,
+	"healthbar_colors": [
+		48,
+		69,
+		48
+	],
+	"camera_position": [
+		140,
+		-70
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 1
+}

@@ -1,0 +1,43 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="picoLeaves.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="PicoLeaves0000" x="0" y="0" width="462" height="434" pivotX="276.55" pivotY="490.25" frameX="-114" frameY="-159" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0001" x="0" y="0" width="462" height="434" frameX="-114" frameY="-159" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0002" x="467" y="0" width="777" height="371" frameX="0" frameY="-219" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0003" x="467" y="0" width="777" height="371" frameX="0" frameY="-219" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0004" x="1249" y="0" width="337" height="507" frameX="-183" frameY="-21" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0005" x="1249" y="0" width="337" height="507" frameX="-183" frameY="-21" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0006" x="1591" y="0" width="302" height="579" frameX="-171" frameY="0" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0007" x="1591" y="0" width="302" height="579" frameX="-171" frameY="0" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0008" x="1898" y="0" width="336" height="507" frameX="-189" frameY="-21" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0009" x="1898" y="0" width="336" height="507" frameX="-189" frameY="-21" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0010" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0011" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0012" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0013" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0014" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0015" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0016" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0017" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0018" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0019" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0020" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0021" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0022" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0023" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0024" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0025" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0026" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0027" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0028" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0029" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0030" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0031" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0032" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0033" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0034" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0035" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0036" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+	<SubTexture name="PicoLeaves0037" x="2239" y="0" width="512" height="503" frameX="-90" frameY="-90" frameWidth="777" frameHeight="593"/>
+</TextureAtlas>

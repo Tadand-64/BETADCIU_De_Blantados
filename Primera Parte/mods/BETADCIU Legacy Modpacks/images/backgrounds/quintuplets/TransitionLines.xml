@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TransitionLines.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="AnimatedLines0000" x="0" y="0" width="1450" height="27" pivotX="-509.9" pivotY="111.8" frameX="0" frameY="-74" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0001" x="0" y="32" width="1656" height="80" frameX="0" frameY="-21" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0002" x="0" y="117" width="1467" height="78" frameX="0" frameY="-23" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0003" x="0" y="200" width="1654" height="101" frameX="0" frameY="0" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0004" x="0" y="306" width="1421" height="98" frameX="0" frameY="-3" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0005" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0006" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0007" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0008" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0009" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0010" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0011" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0012" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+	<SubTexture name="AnimatedLines0013" x="0" y="409" width="1282" height="97" frameX="0" frameY="-4" frameWidth="1656" frameHeight="101"/>
+</TextureAtlas>

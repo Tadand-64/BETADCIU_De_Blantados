@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TordInBotAngry.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TordButtonPressAngry0000" x="0" y="0" width="1352" height="1036" pivotX="505.3" pivotY="147.5" frameX="0" frameY="-3" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0001" x="0" y="0" width="1352" height="1036" frameX="0" frameY="-3" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0002" x="1357" y="0" width="1352" height="1039"/>
+	<SubTexture name="TordButtonPressAngry0003" x="1357" y="0" width="1352" height="1039"/>
+	<SubTexture name="TordButtonPressAngry0004" x="2714" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0005" x="2714" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0006" x="4071" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0007" x="4071" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0008" x="5428" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0009" x="5428" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0010" x="6785" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordButtonPressAngry0011" x="6785" y="0" width="1352" height="1007" frameX="0" frameY="-32" frameWidth="1352" frameHeight="1039"/>
+	<SubTexture name="TordDown0000" x="0" y="1044" width="1437" height="1007" pivotX="537" pivotY="115.95"/>
+	<SubTexture name="TordDown0001" x="1442" y="1044" width="1437" height="1007"/>
+	<SubTexture name="TordDown0002" x="2884" y="1044" width="1391" height="1007" frameX="-21" frameY="0" frameWidth="1437" frameHeight="1007"/>
+	<SubTexture name="TordDown0003" x="2884" y="1044" width="1391" height="1007" frameX="-21" frameY="0" frameWidth="1437" frameHeight="1007"/>
+	<SubTexture name="TordDown0004" x="4280" y="1044" width="1401" height="1007" frameX="-17" frameY="0" frameWidth="1437" frameHeight="1007"/>
+	<SubTexture name="TordDown0005" x="4280" y="1044" width="1401" height="1007" frameX="-17" frameY="0" frameWidth="1437" frameHeight="1007"/>
+	<SubTexture name="TordDown0006" x="5686" y="1044" width="1401" height="1007" frameX="-17" frameY="0" frameWidth="1437" frameHeight="1007"/>
+	<SubTexture name="TordIdleAngry0000" x="0" y="2056" width="1352" height="1007" pivotX="505.3" pivotY="123.65" frameX="0" frameY="-8" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0001" x="0" y="2056" width="1352" height="1007" frameX="0" frameY="-8" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0002" x="1357" y="2056" width="1352" height="1007" frameX="0" frameY="-8" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0003" x="1357" y="2056" width="1352" height="1007" frameX="0" frameY="-8" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0004" x="2714" y="2056" width="1352" height="1011" frameX="0" frameY="-4" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0005" x="2714" y="2056" width="1352" height="1011" frameX="0" frameY="-4" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0006" x="4071" y="2056" width="1352" height="1012" frameX="0" frameY="-3" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0007" x="4071" y="2056" width="1352" height="1012" frameX="0" frameY="-3" frameWidth="1352" frameHeight="1015"/>
+	<SubTexture name="TordIdleAngry0008" x="5428" y="2056" width="1352" height="1015"/>
+	<SubTexture name="TordIdleAngry0009" x="5428" y="2056" width="1352" height="1015"/>
+	<SubTexture name="TordIdleAngry0010" x="6785" y="2056" width="1352" height="1015"/>
+	<SubTexture name="TordIdleAngry0011" x="6785" y="2056" width="1352" height="1015"/>
+	<SubTexture name="TordIdleAngry0012" x="0" y="3076" width="1352" height="1015"/>
+	<SubTexture name="TordIdleAngry0013" x="0" y="3076" width="1352" height="1015"/>
+	<SubTexture name="TordLeft0000" x="1357" y="3076" width="1410" height="1026" pivotX="563.8" pivotY="134.4"/>
+	<SubTexture name="TordLeft0001" x="2772" y="3076" width="1410" height="1026"/>
+	<SubTexture name="TordLeft0002" x="4187" y="3076" width="1410" height="1019" frameX="0" frameY="-7" frameWidth="1410" frameHeight="1026"/>
+	<SubTexture name="TordLeft0003" x="4187" y="3076" width="1410" height="1019" frameX="0" frameY="-7" frameWidth="1410" frameHeight="1026"/>
+	<SubTexture name="TordLeft0004" x="5602" y="3076" width="1410" height="1021" frameX="0" frameY="-5" frameWidth="1410" frameHeight="1026"/>
+	<SubTexture name="TordLeft0005" x="5602" y="3076" width="1410" height="1021" frameX="0" frameY="-5" frameWidth="1410" frameHeight="1026"/>
+	<SubTexture name="TordRight0000" x="0" y="4107" width="1352" height="1007" pivotX="505.3" pivotY="115.95"/>
+	<SubTexture name="TordRight0001" x="1357" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordRight0002" x="2714" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordRight0003" x="2714" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordRight0004" x="4071" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordRight0005" x="4071" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordRight0006" x="5428" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordRight0007" x="5428" y="4107" width="1352" height="1007"/>
+	<SubTexture name="TordUp0000" x="6785" y="4107" width="1237" height="1089" pivotX="390.05" pivotY="197.2"/>
+	<SubTexture name="TordUp0001" x="0" y="5201" width="1237" height="1089"/>
+	<SubTexture name="TordUp0002" x="1242" y="5201" width="1237" height="1073" frameX="0" frameY="-16" frameWidth="1237" frameHeight="1089"/>
+	<SubTexture name="TordUp0003" x="1242" y="5201" width="1237" height="1073" frameX="0" frameY="-16" frameWidth="1237" frameHeight="1089"/>
+	<SubTexture name="TordUp0004" x="2484" y="5201" width="1237" height="1076" frameX="0" frameY="-13" frameWidth="1237" frameHeight="1089"/>
+	<SubTexture name="TordUp0005" x="2484" y="5201" width="1237" height="1076" frameX="0" frameY="-13" frameWidth="1237" frameHeight="1089"/>
+	<SubTexture name="TordUp0006" x="3726" y="5201" width="1237" height="1076" frameX="0" frameY="-13" frameWidth="1237" frameHeight="1089"/>
+	<SubTexture name="TordUp0007" x="3726" y="5201" width="1237" height="1076" frameX="0" frameY="-13" frameWidth="1237" frameHeight="1089"/>
+</TextureAtlas>

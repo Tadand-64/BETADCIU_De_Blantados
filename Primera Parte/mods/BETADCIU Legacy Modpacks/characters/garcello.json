@@ -1,0 +1,185 @@
+{
+	"playerAnimations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "garcello idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-17,
+				-39
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "garcello down",
+			"playerOffsets": [
+				53,
+				-39
+			]
+		},
+		{
+			"offsets": [
+				-18,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "garcello right purple",
+			"playerOffsets": [
+				23,
+				-8
+			]
+		},
+		{
+			"offsets": [
+				-12,
+				19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "garcello up",
+			"playerOffsets": [
+				67,
+				19
+			]
+		},
+		{
+			"offsets": [
+				29,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "garcello left red",
+			"playerOffsets": [
+				83,
+				3
+			]
+		}
+	],
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "garcello idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-17,
+				-39
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "garcello down",
+			"playerOffsets": [
+				53,
+				-39
+			]
+		},
+		{
+			"offsets": [
+				-18,
+				2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "garcello right0",
+			"playerOffsets": [
+				23,
+				-8
+			]
+		},
+		{
+			"offsets": [
+				-12,
+				19
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "garcello up",
+			"playerOffsets": [
+				67,
+				19
+			]
+		},
+		{
+			"offsets": [
+				29,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "garcello left0",
+			"playerOffsets": [
+				83,
+				3
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/garcello",
+	"position": [
+		30,
+		110
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		90,
+		110
+	],
+	"healthicon": "garcello",
+	"flip_x": false,
+	"healthbar_colors": [
+		142,
+		64,
+		165
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

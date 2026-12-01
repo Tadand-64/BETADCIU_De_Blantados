@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "TAILSDIDLE"
+		},
+		{
+			"offsets": [
+				-70,
+				-80
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				0,
+				-80
+			],
+			"indices": [],
+			"name": "TAILSDOWN"
+		},
+		{
+			"offsets": [
+				29,
+				6
+			],
+			"loop": false,
+			"fps": 23,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				130,
+				0
+			],
+			"indices": [],
+			"name": "TAILSLEFT"
+		},
+		{
+			"offsets": [
+				13,
+				65
+			],
+			"loop": false,
+			"fps": 23,
+			"anim": "singUP",
+			"playerOffsets": [
+				-78,
+				65
+			],
+			"indices": [],
+			"name": "TAILSUP"
+		},
+		{
+			"offsets": [
+				-23,
+				0
+			],
+			"loop": false,
+			"fps": 23,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				18,
+				6
+			],
+			"indices": [],
+			"name": "TAILSRIGHT"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/PIRACY_TAILS",
+	"position": [
+		-60,
+		220
+	],
+	"playerposition": [
+		-60,
+		220
+	],
+	"healthicon": "piracy-tails",
+	"flip_x": false,
+	"healthbar_colors": [
+		115,
+		102,
+		206
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 0.9
+}

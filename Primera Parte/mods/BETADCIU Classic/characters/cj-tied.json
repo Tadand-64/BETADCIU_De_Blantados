@@ -1,0 +1,42 @@
+{
+	"animations": [
+		{
+			"anim": "idle",
+			"name": "CJ",
+			"fps": 24,
+			"loop": false,
+			"indices": [],
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/cj_tied",
+	"position": [
+		0,
+		51
+	],
+	"playerposition": [
+		0,
+		51
+	],
+	"healthicon": "face",
+	"flip_x": false,
+	"healthbar_colors": [
+		161,
+		161,
+		161
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

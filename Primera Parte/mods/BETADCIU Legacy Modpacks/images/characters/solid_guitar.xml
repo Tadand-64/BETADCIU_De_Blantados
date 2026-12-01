@@ -1,0 +1,230 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="solid_guitar.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="live chris reaction0000" x="0" y="0" width="452" height="478" pivotX="-51.05" pivotY="13.1" frameX="-3" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0001" x="0" y="0" width="452" height="478" frameX="-3" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0002" x="457" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0003" x="457" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0004" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0005" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0006" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0007" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0008" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0009" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0010" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0011" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0012" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0013" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0014" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0015" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0016" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0017" x="912" y="0" width="452" height="481" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0018" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0019" x="1369" y="0" width="450" height="484" frameX="-3" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0020" x="1824" y="0" width="459" height="487" frameX="-5" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0021" x="1824" y="0" width="459" height="487" frameX="-5" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0022" x="2288" y="0" width="454" height="503" frameX="-5" frameY="-15" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0023" x="2288" y="0" width="454" height="503" frameX="-5" frameY="-15" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0024" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0025" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0026" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0027" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0028" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0029" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0030" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0031" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0032" x="0" y="508" width="459" height="496" frameX="-4" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0033" x="0" y="508" width="459" height="496" frameX="-4" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0034" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0035" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0036" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0037" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0038" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0039" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0040" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0041" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0042" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0043" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0044" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0045" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0046" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0047" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0048" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0049" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0050" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0051" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0052" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0053" x="0" y="508" width="459" height="496" frameX="-4" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0054" x="0" y="508" width="459" height="496" frameX="-4" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0055" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0056" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0057" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0058" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0059" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0060" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0061" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0062" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0063" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0064" x="3211" y="0" width="461" height="497" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0065" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0066" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0067" x="2747" y="0" width="459" height="499" frameX="-4" frameY="-13" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0068" x="464" y="508" width="451" height="487" frameX="-3" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0069" x="920" y="508" width="452" height="487" frameX="-2" frameY="-16" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0070" x="1377" y="508" width="451" height="484" frameX="-6" frameY="0" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0071" x="1377" y="508" width="451" height="484" frameX="-6" frameY="0" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0072" x="1833" y="508" width="447" height="489" frameX="-3" frameY="-3" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0073" x="1833" y="508" width="447" height="489" frameX="-3" frameY="-3" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0074" x="2285" y="508" width="460" height="473" frameX="0" frameY="-11" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0075" x="2285" y="508" width="460" height="473" frameX="0" frameY="-11" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0076" x="2750" y="508" width="454" height="477" frameX="-3" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0077" x="2750" y="508" width="454" height="477" frameX="-3" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0078" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0079" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0080" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0081" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0082" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0083" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0084" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0085" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0086" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0087" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0088" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0089" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0090" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0091" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0092" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0093" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0094" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0095" x="3209" y="508" width="453" height="476" frameX="-5" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="live chris reaction0096" x="2750" y="508" width="454" height="477" frameX="-4" frameY="-7" frameWidth="465" frameHeight="518"/>
+	<SubTexture name="solid guitar down0000" x="0" y="1009" width="450" height="472" pivotX="-34.6" pivotY="-16.65" frameX="0" frameY="-13" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar down0001" x="0" y="1009" width="450" height="472" frameX="0" frameY="-13" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar down0002" x="455" y="1009" width="450" height="472" frameX="-7" frameY="0" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar down0003" x="455" y="1009" width="450" height="472" frameX="-7" frameY="0" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar down0004" x="910" y="1009" width="454" height="471" frameX="-8" frameY="-2" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar down0005" x="910" y="1009" width="454" height="471" frameX="-8" frameY="-2" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar down0006" x="910" y="1009" width="454" height="471" frameX="-8" frameY="-2" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar hey0000" x="1369" y="1009" width="458" height="479" pivotX="-55.65" pivotY="7.6"/>
+	<SubTexture name="solid guitar hey0001" x="1369" y="1009" width="458" height="479"/>
+	<SubTexture name="solid guitar hey0002" x="1832" y="1009" width="454" height="472" frameX="0" frameY="-7" frameWidth="458" frameHeight="479"/>
+	<SubTexture name="solid guitar hey0003" x="1832" y="1009" width="454" height="472" frameX="0" frameY="-7" frameWidth="458" frameHeight="479"/>
+	<SubTexture name="solid guitar hey0004" x="1369" y="1009" width="458" height="479"/>
+	<SubTexture name="solid guitar hey0005" x="1369" y="1009" width="458" height="479"/>
+	<SubTexture name="solid guitar hey0006" x="1832" y="1009" width="454" height="472" frameX="0" frameY="-7" frameWidth="458" frameHeight="479"/>
+	<SubTexture name="solid guitar hey0007" x="1832" y="1009" width="454" height="472" frameX="0" frameY="-7" frameWidth="458" frameHeight="479"/>
+	<SubTexture name="solid guitar hey0008" x="2291" y="1009" width="454" height="472" frameX="0" frameY="-7" frameWidth="458" frameHeight="479"/>
+	<SubTexture name="solid guitar hey0009" x="2291" y="1009" width="454" height="472" frameX="0" frameY="-7" frameWidth="458" frameHeight="479"/>
+	<SubTexture name="solid guitar idle0000" x="2750" y="1009" width="465" height="454" pivotX="-38.35" pivotY="0.7" frameX="-4" frameY="-20" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0001" x="2750" y="1009" width="465" height="454" frameX="-4" frameY="-20" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0002" x="3220" y="1009" width="460" height="459" frameX="0" frameY="-16" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0003" x="3220" y="1009" width="460" height="459" frameX="0" frameY="-16" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0004" x="0" y="1493" width="459" height="467" frameX="-5" frameY="-8" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0005" x="0" y="1493" width="459" height="467" frameX="-5" frameY="-8" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0006" x="464" y="1493" width="452" height="473" frameX="-17" frameY="0" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0007" x="464" y="1493" width="452" height="473" frameX="-17" frameY="0" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0008" x="921" y="1493" width="454" height="472" frameX="-17" frameY="0" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0009" x="921" y="1493" width="454" height="472" frameX="-17" frameY="0" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0010" x="1380" y="1493" width="454" height="470" frameX="-17" frameY="-2" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0011" x="1380" y="1493" width="454" height="470" frameX="-17" frameY="-2" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0012" x="921" y="1493" width="454" height="472" frameX="-17" frameY="0" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar idle0013" x="921" y="1493" width="454" height="472" frameX="-17" frameY="0" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar left0000" x="1839" y="1493" width="449" height="484" pivotX="-29.8" pivotY="2.35" frameX="0" frameY="0" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar left0001" x="1839" y="1493" width="449" height="484" frameX="0" frameY="0" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar left0002" x="2293" y="1493" width="461" height="472" frameX="-14" frameY="-1" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar left0003" x="2293" y="1493" width="461" height="472" frameX="-14" frameY="-1" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar left0004" x="2759" y="1493" width="456" height="476" frameX="-12" frameY="-1" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar left0005" x="2759" y="1493" width="456" height="476" frameX="-12" frameY="-1" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar miss down0000" x="0" y="1009" width="450" height="472" pivotX="-34.6" pivotY="-16.65" frameX="0" frameY="-27" frameWidth="462" frameHeight="485"/>
+	<SubTexture name="solid guitar miss down0001" x="3220" y="1493" width="448" height="477" frameX="-9" frameY="0" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0002" x="3220" y="1493" width="448" height="477" frameX="-9" frameY="0" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0003" x="0" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0004" x="0" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0005" x="461" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0006" x="461" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0007" x="0" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0008" x="0" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0009" x="461" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0010" x="461" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0011" x="0" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0012" x="0" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0013" x="461" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss down0014" x="461" y="1982" width="456" height="470" frameX="-5" frameY="-7" frameWidth="461" frameHeight="498"/>
+	<SubTexture name="solid guitar miss left0000" x="1839" y="1493" width="449" height="484" pivotX="-29.8" pivotY="2.35" frameX="0" frameY="-8" frameWidth="475" frameHeight="484"/>
+	<SubTexture name="solid guitar miss left0001" x="922" y="1982" width="460" height="484" frameX="-17" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0002" x="922" y="1982" width="460" height="484" frameX="-17" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0003" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0004" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0005" x="1851" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0006" x="1851" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0007" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0008" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0009" x="1851" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0010" x="1851" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0011" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0012" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0013" x="1851" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0014" x="1851" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss left0015" x="1387" y="1982" width="459" height="484" frameX="-16" frameY="0" frameWidth="477" frameHeight="492"/>
+	<SubTexture name="solid guitar miss right0000" x="2315" y="1982" width="455" height="482" pivotX="-97" pivotY="87.25" frameX="-15" frameY="-34" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0001" x="2775" y="1982" width="464" height="515" frameX="0" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0002" x="2775" y="1982" width="464" height="515" frameX="0" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0003" x="3244" y="1982" width="466" height="515" frameX="-1" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0004" x="0" y="2502" width="466" height="515" frameX="-1" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0005" x="0" y="2502" width="466" height="515" frameX="-1" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0006" x="3244" y="1982" width="466" height="515" frameX="-1" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss right0007" x="0" y="2502" width="466" height="515" frameX="-1" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar miss up0000" x="471" y="2502" width="442" height="517" pivotX="-79.6" pivotY="100" frameX="-7" frameY="-6" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0001" x="918" y="2502" width="469" height="524" frameX="0" frameY="-3" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0002" x="918" y="2502" width="469" height="524" frameX="0" frameY="-3" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0003" x="1392" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0004" x="1392" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0005" x="1860" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0006" x="1860" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0007" x="1392" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0008" x="1392" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0009" x="1860" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0010" x="1860" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0011" x="1392" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0012" x="1392" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0013" x="1860" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar miss up0014" x="1860" y="2502" width="463" height="527" frameX="-3" frameY="0" frameWidth="469" frameHeight="527"/>
+	<SubTexture name="solid guitar right0000" x="2315" y="1982" width="455" height="482" pivotX="-97" pivotY="87.25" frameX="-10" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar right0001" x="2315" y="1982" width="455" height="482" frameX="-10" frameY="0" frameWidth="470" frameHeight="516"/>
+	<SubTexture name="solid guitar right0002" x="2328" y="2502" width="458" height="480" frameX="0" frameY="-2" frameWidth="465" frameHeight="482"/>
+	<SubTexture name="solid guitar right0003" x="2328" y="2502" width="458" height="480" frameX="0" frameY="-2" frameWidth="465" frameHeight="482"/>
+	<SubTexture name="solid guitar right0004" x="2791" y="2502" width="460" height="480" frameX="0" frameY="-2" frameWidth="465" frameHeight="482"/>
+	<SubTexture name="solid guitar right0005" x="2791" y="2502" width="460" height="480" frameX="0" frameY="-2" frameWidth="465" frameHeight="482"/>
+	<SubTexture name="solid guitar transition0000" x="933" y="3034" width="437" height="488" pivotX="-44.5" pivotY="49.95" frameX="0" frameY="-18" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0001" x="933" y="3034" width="437" height="488" frameX="0" frameY="-18" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0002" x="1375" y="3034" width="337" height="463" frameX="-94" frameY="-22" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0003" x="1375" y="3034" width="337" height="463" frameX="-94" frameY="-22" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0004" x="1717" y="3034" width="395" height="429" frameX="-42" frameY="-26" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0005" x="2117" y="3034" width="416" height="426" frameX="-29" frameY="-32" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0006" x="2538" y="3034" width="401" height="433" frameX="-60" frameY="-31" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0007" x="1717" y="3034" width="395" height="429" frameX="-42" frameY="-26" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0008" x="2117" y="3034" width="416" height="426" frameX="-29" frameY="-32" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0009" x="2538" y="3034" width="401" height="433" frameX="-60" frameY="-31" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0010" x="2944" y="3034" width="395" height="429" frameX="-42" frameY="-26" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0011" x="3344" y="3034" width="450" height="453" frameX="-10" frameY="-30" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0012" x="3344" y="3034" width="450" height="453" frameX="-10" frameY="-30" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0013" x="0" y="3548" width="469" height="458" frameX="-12" frameY="-25" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0014" x="0" y="3548" width="469" height="458" frameX="-12" frameY="-25" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0015" x="0" y="1493" width="459" height="467" frameX="-21" frameY="-16" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar transition0016" x="0" y="1493" width="459" height="467" frameX="-21" frameY="-16" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar transition0017" x="464" y="1493" width="452" height="473" frameX="-33" frameY="-8" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar transition0018" x="464" y="1493" width="452" height="473" frameX="-33" frameY="-8" frameWidth="471" frameHeight="475"/>
+	<SubTexture name="solid guitar transition0019" x="474" y="3548" width="458" height="479" frameX="-33" frameY="0" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0020" x="474" y="3548" width="458" height="479" frameX="-33" frameY="0" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0021" x="937" y="3548" width="453" height="472" frameX="-33" frameY="-7" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0022" x="937" y="3548" width="453" height="472" frameX="-33" frameY="-7" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0023" x="1395" y="3548" width="453" height="473" frameX="-33" frameY="-6" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar transition0024" x="1395" y="3548" width="453" height="473" frameX="-33" frameY="-6" frameWidth="491" frameHeight="506"/>
+	<SubTexture name="solid guitar up0000" x="3256" y="2502" width="442" height="518" pivotX="-58.45" pivotY="52.3" frameX="-6" frameY="0" frameWidth="463" frameHeight="518"/>
+	<SubTexture name="solid guitar up0001" x="3256" y="2502" width="442" height="518" frameX="-6" frameY="0" frameWidth="463" frameHeight="518"/>
+	<SubTexture name="solid guitar up0002" x="0" y="3034" width="463" height="509" frameX="0" frameY="-9" frameWidth="463" frameHeight="518"/>
+	<SubTexture name="solid guitar up0003" x="0" y="3034" width="463" height="509" frameX="0" frameY="-9" frameWidth="463" frameHeight="518"/>
+	<SubTexture name="solid guitar up0004" x="468" y="3034" width="460" height="509" frameX="0" frameY="-9" frameWidth="463" frameHeight="518"/>
+	<SubTexture name="solid guitar up0005" x="468" y="3034" width="460" height="509" frameX="0" frameY="-9" frameWidth="463" frameHeight="518"/>
+</TextureAtlas>

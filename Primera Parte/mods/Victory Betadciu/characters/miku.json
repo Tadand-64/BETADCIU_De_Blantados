@@ -1,0 +1,81 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [-20, 0],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [-20, 0],
+			"name": "idle_miku",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [130, 29],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [53, 24],
+			"name": "left_miku",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-48, -85],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [152, -85],
+			"name": "down_miku",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [0, 76],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [0, 86],
+			"name": "up_miku",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [10, 16],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [-51, 30],
+			"name": "right_miku",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [31, 22],
+			"anim": "scream",
+			"fps": 24,
+			"playerOffsets": [8, 21],
+			"name": "scream",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-20, 2],
+			"anim": "cmon_bby",
+			"fps": 24,
+			"playerOffsets": [36, 2],
+			"name": "come_on_baby_pose_miku",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/M1KU",
+	"position": [30, 70],
+	"player_camera_position": [230, 0],
+	"healthicon": "M1KU",
+	"flip_x": false,
+	"healthbar_colors": [0, 255, 247],
+	"camera_position": [100, 0],
+	"player_position": [20, 70],
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

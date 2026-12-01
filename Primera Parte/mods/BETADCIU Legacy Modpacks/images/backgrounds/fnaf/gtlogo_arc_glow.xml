@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gtlogo_arc_glow.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="arc0000" x="0" y="0" width="298" height="305" pivotX="55" pivotY="287.45"/>
+	<SubTexture name="arc0001" x="303" y="0" width="298" height="305"/>
+	<SubTexture name="arc0002" x="303" y="0" width="298" height="305"/>
+	<SubTexture name="arc0003" x="303" y="0" width="298" height="305"/>
+	<SubTexture name="arc0004" x="606" y="0" width="254" height="261" frameX="-20" frameY="-20" frameWidth="298" frameHeight="305"/>
+</TextureAtlas>

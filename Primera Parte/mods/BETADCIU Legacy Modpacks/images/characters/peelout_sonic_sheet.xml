@@ -1,0 +1,248 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="peelout_sonic_sheet.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="dialogue peelout0000" x="0" y="0" width="38" height="35" pivotX="23" pivotY="-2"/>
+	<SubTexture name="dialogue peelout0001" x="43" y="0" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0002" x="84" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0003" x="127" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0004" x="167" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0005" x="210" y="0" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0006" x="251" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0007" x="294" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0008" x="334" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0009" x="377" y="0" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0010" x="251" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0011" x="294" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0012" x="334" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0013" x="377" y="0" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0014" x="251" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0015" x="294" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0016" x="334" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0017" x="377" y="0" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0018" x="418" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0019" x="461" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0020" x="501" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0021" x="0" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0022" x="41" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0023" x="84" y="40" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0024" x="124" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0025" x="167" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0026" x="208" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0027" x="251" y="40" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0028" x="291" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0029" x="334" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0030" x="375" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0031" x="418" y="40" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0032" x="458" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0033" x="501" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0034" x="208" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0035" x="251" y="40" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0036" x="458" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0037" x="167" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0038" x="0" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0039" x="84" y="40" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0040" x="43" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0041" x="334" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0042" x="375" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0043" x="86" y="80" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0044" x="126" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0045" x="169" y="80" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0046" x="210" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0047" x="253" y="80" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0048" x="293" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0049" x="336" y="80" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0050" x="377" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0051" x="420" y="80" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0052" x="460" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0053" x="503" y="80" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0054" x="0" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0055" x="43" y="120" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0056" x="83" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0057" x="126" y="120" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0058" x="167" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0059" x="210" y="120" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0060" x="250" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0061" x="293" y="120" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0062" x="334" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0063" x="377" y="120" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0064" x="458" y="40" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0065" x="501" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0066" x="417" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0067" x="127" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0068" x="460" y="120" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0069" x="503" y="120" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0070" x="418" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0071" x="461" y="0" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0072" x="460" y="80" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0073" x="503" y="80" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0074" x="418" y="0" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0075" x="43" y="120" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0076" x="0" y="160" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0077" x="0" y="40" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0078" x="43" y="160" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0079" x="86" y="160" width="35" height="35" frameX="-1" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0080" x="126" y="160" width="38" height="35"/>
+	<SubTexture name="dialogue peelout0081" x="169" y="160" width="36" height="35" frameX="0" frameY="0" frameWidth="38" frameHeight="35"/>
+	<SubTexture name="dialogue peelout0082" x="210" y="160" width="38" height="35"/>
+	<SubTexture name="sonic alt idle0000" x="253" y="160" width="39" height="31" pivotX="12" pivotY="-7" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic alt idle0001" x="0" y="237" width="39" height="32"/>
+	<SubTexture name="sonic alt idle0002" x="44" y="237" width="39" height="31" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic alt idle0003" x="88" y="237" width="38" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic alt transition0000" x="297" y="160" width="39" height="31" pivotX="12" pivotY="-7" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic alt transition0001" x="341" y="160" width="39" height="32"/>
+	<SubTexture name="sonic alt transition0002" x="385" y="160" width="39" height="31" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic alt transition0003" x="429" y="160" width="38" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic down miss0000" x="472" y="160" width="39" height="30" pivotX="20" pivotY="-5" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic down miss0001" x="0" y="200" width="39" height="31"/>
+	<SubTexture name="sonic down miss0002" x="44" y="200" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic down miss0003" x="88" y="200" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic idle0000" x="131" y="200" width="39" height="31" pivotX="12" pivotY="-7" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic idle0001" x="175" y="200" width="39" height="32"/>
+	<SubTexture name="sonic idle0002" x="219" y="200" width="39" height="31" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic idle0003" x="263" y="200" width="38" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic left miss0000" x="306" y="200" width="38" height="31" pivotX="22" pivotY="-9" frameX="0" frameY="-1" frameWidth="38" frameHeight="32"/>
+	<SubTexture name="sonic left miss0001" x="349" y="200" width="37" height="32" frameX="0" frameY="0" frameWidth="38" frameHeight="32"/>
+	<SubTexture name="sonic left miss0002" x="391" y="200" width="38" height="31" frameX="0" frameY="-1" frameWidth="38" frameHeight="32"/>
+	<SubTexture name="sonic left miss0003" x="434" y="200" width="37" height="32" frameX="0" frameY="0" frameWidth="38" frameHeight="32"/>
+	<SubTexture name="sonic oh no0000" x="476" y="200" width="39" height="30" pivotX="12" pivotY="-7" frameX="0" frameY="-2" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic oh no0001" x="0" y="237" width="39" height="32"/>
+	<SubTexture name="sonic oh no0002" x="44" y="237" width="39" height="31" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic oh no0003" x="88" y="237" width="38" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic right miss0000" x="131" y="237" width="40" height="31" pivotX="8" pivotY="-9" frameX="0" frameY="-1" frameWidth="40" frameHeight="32"/>
+	<SubTexture name="sonic right miss0001" x="176" y="237" width="40" height="32"/>
+	<SubTexture name="sonic right miss0002" x="221" y="237" width="40" height="31" frameX="0" frameY="-1" frameWidth="40" frameHeight="32"/>
+	<SubTexture name="sonic right miss0003" x="266" y="237" width="39" height="32" frameX="-1" frameY="0" frameWidth="40" frameHeight="32"/>
+	<SubTexture name="sonic sing down0000" x="310" y="237" width="39" height="29" pivotX="19" pivotY="-3" frameX="0" frameY="-2" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0001" x="354" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0002" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0003" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0004" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0005" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0006" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0007" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0008" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0009" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0010" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0011" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0012" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0013" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0014" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0015" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0016" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0017" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0018" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0019" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0020" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0021" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0022" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0023" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0024" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0025" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0026" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0027" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0028" x="485" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0029" x="0" y="274" width="39" height="31"/>
+	<SubTexture name="sonic sing down0030" x="398" y="237" width="39" height="30" frameX="0" frameY="-1" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing down0031" x="442" y="237" width="38" height="31" frameX="-1" frameY="0" frameWidth="39" frameHeight="31"/>
+	<SubTexture name="sonic sing left0000" x="44" y="274" width="39" height="31" pivotX="24" pivotY="-1" frameX="0" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0001" x="88" y="274" width="37" height="32" frameX="0" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0002" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0003" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0004" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0005" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0006" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0007" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0008" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0009" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0010" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0011" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0012" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0013" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0014" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0015" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0016" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0017" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0018" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0019" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0020" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0021" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0022" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0023" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0024" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0025" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0026" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0027" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0028" x="215" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0029" x="258" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0030" x="130" y="274" width="38" height="31" frameX="-1" frameY="-1" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing left0031" x="173" y="274" width="37" height="32" frameX="-1" frameY="0" frameWidth="39" frameHeight="32"/>
+	<SubTexture name="sonic sing right0000" x="300" y="274" width="41" height="31" pivotX="12" pivotY="-81" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0001" x="346" y="274" width="41" height="32"/>
+	<SubTexture name="sonic sing right0002" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0003" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0004" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0005" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0006" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0007" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0008" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0009" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0010" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0011" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0012" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0013" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0014" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0015" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0016" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0017" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0018" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0019" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0020" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0021" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0022" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0023" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0024" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0025" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0026" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0027" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0028" x="481" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0029" x="0" y="311" width="40" height="32" frameX="0" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0030" x="392" y="274" width="40" height="31" frameX="0" frameY="-1" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing right0031" x="437" y="274" width="39" height="32" frameX="-1" frameY="0" frameWidth="41" frameHeight="32"/>
+	<SubTexture name="sonic sing up0000" x="45" y="311" width="39" height="33" pivotX="11" pivotY="-2" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0001" x="89" y="311" width="39" height="34"/>
+	<SubTexture name="sonic sing up0002" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0003" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0004" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0005" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0006" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0007" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0008" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0009" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0010" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0011" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0012" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0013" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0014" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0015" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0016" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0017" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0018" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0019" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0020" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0021" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0022" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0023" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0024" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0025" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0026" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0027" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0028" x="220" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0029" x="264" y="311" width="39" height="33" frameX="0" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0030" x="133" y="311" width="39" height="32" frameX="0" frameY="-2" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic sing up0031" x="177" y="311" width="38" height="33" frameX="-1" frameY="-1" frameWidth="39" frameHeight="34"/>
+	<SubTexture name="sonic up miss0000" x="308" y="311" width="39" height="32" pivotX="6" pivotY="-9" frameX="0" frameY="-1" frameWidth="39" frameHeight="33"/>
+	<SubTexture name="sonic up miss0001" x="352" y="311" width="39" height="33"/>
+	<SubTexture name="sonic up miss0002" x="396" y="311" width="39" height="32" frameX="0" frameY="-1" frameWidth="39" frameHeight="33"/>
+	<SubTexture name="sonic up miss0003" x="440" y="311" width="38" height="33" frameX="-1" frameY="0" frameWidth="39" frameHeight="33"/>
+</TextureAtlas>

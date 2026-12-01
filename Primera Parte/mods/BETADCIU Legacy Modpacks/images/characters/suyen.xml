@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="suyen.png">
+	<!-- Created with Adobe Animate version 22.0.6.202 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="suyen down0000" x="0" y="0" width="495" height="650" frameX="0" frameY="-22" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0001" x="0" y="0" width="495" height="650" frameX="0" frameY="-22" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0002" x="523" y="0" width="468" height="672" frameX="-20" frameY="0" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0003" x="523" y="0" width="468" height="672" frameX="-20" frameY="0" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0004" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0005" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0006" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0007" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0008" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0009" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0010" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0011" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0012" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen down0013" x="1019" y="0" width="466" height="671" frameX="-21" frameY="-1" frameWidth="495" frameHeight="672"/>
+	<SubTexture name="suyen idle0000" x="1513" y="0" width="496" height="789" frameX="0" frameY="-20" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0001" x="2037" y="0" width="472" height="789" frameX="0" frameY="-20" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0002" x="2537" y="0" width="493" height="786" frameX="0" frameY="-23" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0003" x="3058" y="0" width="502" height="786" frameX="0" frameY="-23" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0004" x="3588" y="0" width="482" height="809" frameX="0" frameY="0" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0005" x="0" y="837" width="496" height="809" frameX="0" frameY="0" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0006" x="524" y="837" width="501" height="808" frameX="0" frameY="-1" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0007" x="1053" y="837" width="478" height="808" frameX="0" frameY="-1" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0008" x="1559" y="837" width="488" height="807" frameX="0" frameY="-2" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0009" x="2075" y="837" width="498" height="807" frameX="0" frameY="-2" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0010" x="2601" y="837" width="474" height="807" frameX="0" frameY="-2" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0011" x="1559" y="837" width="488" height="807" frameX="0" frameY="-2" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0012" x="2075" y="837" width="498" height="807" frameX="0" frameY="-2" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen idle0013" x="2601" y="837" width="474" height="807" frameX="0" frameY="-2" frameWidth="505" frameHeight="809"/>
+	<SubTexture name="suyen left0000" x="3103" y="837" width="436" height="805"/>
+	<SubTexture name="suyen left0001" x="3103" y="837" width="436" height="805"/>
+	<SubTexture name="suyen left0002" x="3567" y="837" width="425" height="799" frameX="-2" frameY="-6" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0003" x="3567" y="837" width="425" height="799" frameX="-2" frameY="-6" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0004" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0005" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0006" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0007" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0008" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0009" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0010" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0011" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0012" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen left0013" x="0" y="1674" width="420" height="801" frameX="-5" frameY="-4" frameWidth="436" frameHeight="805"/>
+	<SubTexture name="suyen right0000" x="448" y="1674" width="453" height="773" frameX="-1" frameY="-5" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0001" x="448" y="1674" width="453" height="773" frameX="-1" frameY="-5" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0002" x="929" y="1674" width="442" height="778" frameX="0" frameY="0" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0003" x="929" y="1674" width="442" height="778" frameX="0" frameY="0" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0004" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0005" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0006" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0007" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0008" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0009" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0010" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0011" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0012" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen right0013" x="1399" y="1674" width="441" height="776" frameX="0" frameY="-2" frameWidth="454" frameHeight="778"/>
+	<SubTexture name="suyen up0000" x="1868" y="1674" width="400" height="868" frameX="-13" frameY="0" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0001" x="1868" y="1674" width="400" height="868" frameX="-13" frameY="0" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0002" x="2296" y="1674" width="426" height="860" frameX="-1" frameY="-7" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0003" x="2296" y="1674" width="426" height="860" frameX="-1" frameY="-7" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0004" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0005" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0006" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0007" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0008" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0009" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0010" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0011" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0012" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+	<SubTexture name="suyen up0013" x="2750" y="1674" width="428" height="860" frameX="0" frameY="-8" frameWidth="428" frameHeight="868"/>
+</TextureAtlas>

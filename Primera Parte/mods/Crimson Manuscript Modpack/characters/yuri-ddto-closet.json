@@ -1,0 +1,81 @@
+{
+	"animations": [
+		{
+			"offsets": [0, -1],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [0, -1],
+			"indices": [],
+			"name": "ClosetYuriIdle"
+		},
+		{
+			"offsets": [0, -1],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [0, -1],
+			"indices": [],
+			"name": "ClosetYuriRight"
+		},
+		{
+			"offsets": [0, 44],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [0, 44],
+			"indices": [],
+			"name": "ClosetYuriUp"
+		},
+		{
+			"offsets": [-1, -21],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [-1, -21],
+			"indices": [],
+			"name": "ClosetYuriDown"
+		},
+		{
+			"offsets": [7, -1],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [7, -1],
+			"indices": [],
+			"name": "ClosetYuriLeft"
+		},
+		{
+			"offsets": [5, 16],
+			"loop": false,
+			"fps": 24,
+			"anim": "appear",
+			"playerOffsets": [5, 16],
+			"indices": [],
+			"name": "ClosetYuriIntro"
+		},
+		{
+			"loop": false,
+			"offsets": [5, 2],
+			"anim": "leaves",
+			"fps": 24,
+			"playerOffsets": [5, 2],
+			"name": "ClosetYuriOutro",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Yuri_Closet",
+	"position": [-70, 60],
+	"player_camera_position": [-120, 9],
+	"healthicon": "yuri-ddto-closet",
+	"flip_x": false,
+	"healthbar_colors": [255, 0, 30],
+	"camera_position": [-120, 9],
+	"player_position": [-70, 60],
+	"sing_duration": 6,
+	"isPlayerChar": false,
+	"scale": 1.1,
+	"_editor_isPlayer": false
+}

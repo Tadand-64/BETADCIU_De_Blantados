@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				83,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left",
+			"playerOffsets": [
+				270,
+				-45
+			]
+		},
+		{
+			"offsets": [
+				10,
+				-104
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down",
+			"playerOffsets": [
+				26,
+				-100
+			]
+		},
+		{
+			"offsets": [
+				-4,
+				27
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up",
+			"playerOffsets": [
+				70,
+				90
+			]
+		},
+		{
+			"offsets": [
+				-62,
+				-30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right",
+			"playerOffsets": [
+				350,
+				-35
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/luz_f",
+	"position": [
+		70,
+		170
+	],
+	"player_camera_position": [
+		300,
+		0
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		60,
+		170
+	],
+	"healthicon": "luz-f",
+	"flip_x": false,
+	"healthbar_colors": [
+		102,
+		95,
+		191
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1.15
+}

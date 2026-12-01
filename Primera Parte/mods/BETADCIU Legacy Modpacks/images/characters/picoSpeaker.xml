@@ -1,0 +1,88 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="picoSpeaker.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Pico Down Note0000" x="0" y="0" width="441" height="415" pivotX="11.5" pivotY="-32.05" frameX="0" frameY="-9" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0001" x="0" y="0" width="441" height="415" frameX="0" frameY="-9" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0002" x="446" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0003" x="446" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0004" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0005" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0006" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0007" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0008" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0009" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Down Note0010" x="896" y="0" width="445" height="425" frameX="-6" frameY="0" frameWidth="451" frameHeight="425"/>
+	<SubTexture name="Pico Idle Dance0000" x="1346" y="0" width="458" height="423" pivotX="-16" pivotY="-24.2" frameX="-18" frameY="-9" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0001" x="1346" y="0" width="458" height="423" frameX="-18" frameY="-9" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0002" x="1809" y="0" width="484" height="431" frameX="-11" frameY="-2" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0003" x="1809" y="0" width="484" height="431" frameX="-11" frameY="-2" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0004" x="2298" y="0" width="503" height="431" frameX="-1" frameY="-2" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0005" x="2806" y="0" width="509" height="431" frameX="-1" frameY="-2" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0006" x="3320" y="0" width="509" height="432" frameX="-1" frameY="-1" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0007" x="3834" y="0" width="511" height="432" frameX="-1" frameY="-1" frameWidth="512" frameHeight="433"/>
+	<SubTexture name="Pico Idle Dance0008" x="4350" y="0" width="512" height="433"/>
+	<SubTexture name="Pico Idle Dance0009" x="4350" y="0" width="512" height="433"/>
+	<SubTexture name="Pico Idle Dance0010" x="4350" y="0" width="512" height="433"/>
+	<SubTexture name="Pico Idle Dance0011" x="4350" y="0" width="512" height="433"/>
+	<SubTexture name="Pico Idle Dance0012" x="4350" y="0" width="512" height="433"/>
+	<SubTexture name="Pico Idle Dance0013" x="4350" y="0" width="512" height="433"/>
+	<SubTexture name="Pico Left Note0000" x="0" y="438" width="465" height="435" pivotX="61.7" pivotY="-34.45" frameX="0" frameY="0" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0001" x="0" y="438" width="465" height="435" frameX="0" frameY="0" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0002" x="470" y="438" width="454" height="432" frameX="-15" frameY="-3" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0003" x="470" y="438" width="454" height="432" frameX="-15" frameY="-3" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0004" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0005" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0006" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0007" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0008" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0009" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Left Note0010" x="929" y="438" width="454" height="433" frameX="-15" frameY="-2" frameWidth="469" frameHeight="435"/>
+	<SubTexture name="Pico Right Note0000" x="1388" y="438" width="572" height="461" pivotX="-37.55" pivotY="-13.5" frameX="-4" frameY="0" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0001" x="1965" y="438" width="572" height="476" frameX="-4" frameY="0" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0002" x="2542" y="438" width="545" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0003" x="3092" y="438" width="551" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0004" x="3648" y="438" width="556" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0005" x="4209" y="438" width="548" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0006" x="0" y="919" width="555" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0007" x="3648" y="438" width="556" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0008" x="4209" y="438" width="548" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0009" x="0" y="919" width="555" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Right Note0010" x="3648" y="438" width="556" height="457" frameX="0" frameY="-2" frameWidth="576" frameHeight="476"/>
+	<SubTexture name="Pico Surprised0000" x="560" y="919" width="441" height="413" pivotX="11.5" pivotY="-29.05" frameX="0" frameY="-14" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0001" x="560" y="919" width="441" height="413" frameX="0" frameY="-14" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0002" x="1006" y="919" width="449" height="428" frameX="-10" frameY="0" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0003" x="1006" y="919" width="449" height="428" frameX="-10" frameY="0" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0004" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0005" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0006" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0007" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0008" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0009" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Surprised0010" x="1460" y="919" width="446" height="422" frameX="-4" frameY="-6" frameWidth="459" frameHeight="428"/>
+	<SubTexture name="Pico Up Note0000" x="1911" y="919" width="539" height="487" pivotX="-39.25" pivotY="-21.4" frameX="-19" frameY="0" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0001" x="1911" y="919" width="539" height="487" frameX="-19" frameY="0" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0002" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0003" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0004" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0005" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0006" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0007" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0008" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0009" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0010" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0011" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0012" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="Pico Up Note0013" x="2455" y="919" width="563" height="482" frameX="0" frameY="-5" frameWidth="563" frameHeight="487"/>
+	<SubTexture name="PicoLanding0000" x="3023" y="919" width="497" height="390" pivotX="35.9" pivotY="284.4" frameX="0" frameY="-85" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0001" x="3023" y="919" width="497" height="390" frameX="0" frameY="-85" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0002" x="3525" y="919" width="455" height="475" frameX="-27" frameY="0" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0003" x="3525" y="919" width="455" height="475" frameX="-27" frameY="0" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0004" x="2298" y="0" width="503" height="431" frameX="-4" frameY="-45" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0005" x="2806" y="0" width="509" height="431" frameX="-4" frameY="-45" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0006" x="3320" y="0" width="509" height="432" frameX="-3" frameY="-44" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0007" x="3834" y="0" width="511" height="432" frameX="-3" frameY="-44" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0008" x="3985" y="919" width="512" height="433" frameX="-2" frameY="-43" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0009" x="3985" y="919" width="512" height="433" frameX="-2" frameY="-43" frameWidth="514" frameHeight="476"/>
+	<SubTexture name="PicoLanding0010" x="3985" y="919" width="512" height="433" frameX="-2" frameY="-43" frameWidth="514" frameHeight="476"/>
+</TextureAtlas>

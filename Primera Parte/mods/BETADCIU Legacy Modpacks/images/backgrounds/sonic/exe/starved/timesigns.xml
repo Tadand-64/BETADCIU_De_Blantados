@@ -1,0 +1,10 @@
+<?xml version='1.0' encoding='utf-8'?>
+<TextureAtlas imagePath="timesigns.png">
+<SubTexture name="future0000" x="0" y="0" width="32" height="64"/>
+<SubTexture name="spin0000" x="32" y="0" width="32" height="64"/>
+<SubTexture name="spin0001" x="64" y="0" width="32" height="64"/>
+<SubTexture name="spin0002" x="96" y="0" width="32" height="64"/>
+<SubTexture name="flipped0000" x="0" y="64" width="32" height="64"/>
+<SubTexture name="past0000" x="32" y="64" width="32" height="64"/>
+<SubTexture name="flippedpast0000" x="64" y="64" width="32" height="64"/>
+</TextureAtlas>

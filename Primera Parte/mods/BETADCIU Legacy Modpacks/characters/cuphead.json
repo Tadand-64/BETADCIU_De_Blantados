@@ -1,0 +1,137 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "Cuphead_standing",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				79,
+				6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "intro",
+			"indices": [],
+			"name": "Cuphead Intro",
+			"playerOffsets": [
+				142,
+				7
+			]
+		},
+		{
+			"offsets": [
+				-37,
+				85
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Up",
+			"playerOffsets": [
+				107,
+				84
+			]
+		},
+		{
+			"offsets": [
+				43,
+				-20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Left",
+			"playerOffsets": [
+				118,
+				-22
+			]
+		},
+		{
+			"offsets": [
+				-62,
+				-26
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Down",
+			"playerOffsets": [
+				105,
+				-30
+			]
+		},
+		{
+			"offsets": [
+				-55,
+				-15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Right",
+			"playerOffsets": [
+				87,
+				-23
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				-13
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"playerOffsets": [
+				164,
+				-13
+			],
+			"name": "Dodge",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Cuphead_Remastered",
+	"position": [
+		100,
+		390
+	],
+	"playerposition": [
+		180,
+		390
+	],
+	"healthicon": "cuphead",
+	"flip_x": false,
+	"healthbar_colors": [
+		171,
+		22,
+		74
+	],
+	"camera_position": [
+		-150,
+		0
+	],
+	"playercamera_position": [
+		300,
+		0
+	],
+	"noteSkin": "cuphead",
+	"sing_duration": 4,
+	"scale": 1.65
+}

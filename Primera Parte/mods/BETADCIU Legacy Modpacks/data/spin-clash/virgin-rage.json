@@ -1,0 +1,206 @@
+{
+	"song": {
+		"events": [
+			[
+				10200,
+				[
+					[
+						"Play Animation",
+						"shrug",
+						"Dad"
+					]
+				]
+			],
+			[
+				10971.4285714286,
+				[
+					[
+						"Set Property",
+						"defaultCamZoom",
+						"0.85"
+					],
+					[
+						"Set Object Color",
+						"healthbarOpponent",
+						"233999"
+					],
+					[
+						"Set Object Color",
+						"dad",
+						"FFFFFF"
+					],
+					[
+						"Set Object Color",
+						"iconP2",
+						"FFFFFF"
+					]
+				]
+			],
+			[
+				65828.5714285715,
+				[
+					[
+						"Play Animation",
+						"oh no",
+						"bf"
+					]
+				]
+			],
+			[
+				66857.1428571429,
+				[
+					[
+						"Change Character",
+						"dad",
+						"sonic-rotw-angry"
+					],
+					[
+						"Play Animation",
+						"shocked",
+						"dad"
+					]
+				]
+			],
+			[
+				76800,
+				[
+					[
+						"Play Animation",
+						"spindash",
+						"bf"
+					]
+				]
+			],
+			[
+				78171.4285714285,
+				[
+					[
+						"Flash Camera",
+						"camHUD",
+						"FFFFFF"
+					],
+					[
+						"Change Stage",
+						"stardust-speedway-starved-hd",
+						""
+					],
+					[
+						"Set Property",
+						"stardustHdSpeedObj.x",
+						"6000"
+					]
+				]
+			],
+			[
+				91885.7142857143,
+				[
+					[
+						"Play Animation",
+						"reaction",
+						"BF"
+					]
+				]
+			],
+			[
+				93257.1428571429,
+				[
+					[
+						"Play Animation",
+						"reaction-loop",
+						"BF"
+					]
+				]
+			],
+			[
+				96000.0000000002,
+				[
+					[
+						"Play Animation",
+						"reaction",
+						"BF"
+					]
+				]
+			],
+			[
+				97371.4285714283,
+				[
+					[
+						"Play Animation",
+						"love",
+						"GF"
+					]
+				]
+			],
+			[
+				99600.0000000003,
+				[
+					[
+						"Play Animation",
+						"stop-loop",
+						"BF"
+					]
+				]
+			],
+			[
+				120342.857142857,
+				[
+					[
+						"Add Camera Zoom",
+						"0.0075",
+						"0.015"
+					]
+				]
+			],
+			[
+				120514.285714286,
+				[
+					[
+						"Add Camera Zoom",
+						"0.0075",
+						"0.015"
+					]
+				]
+			],
+			[
+				120685.714285714,
+				[
+					[
+						"Add Camera Zoom",
+						"0.0075",
+						"0.015"
+					]
+				]
+			],
+			[
+				122657.142857143,
+				[
+					[
+						"Hey!",
+						"GF",
+						""
+					]
+				]
+			],
+			[
+				145285.714285714,
+				[
+					[
+						"Screen Shake",
+						"0.3, 0.01",
+						"0.2, 0.02"
+					]
+				]
+			],
+			[
+				170057.142857143,
+				[
+					[
+						"Screen Shake",
+						"0.3, 0.01",
+						"0.2, 0.01"
+					]
+				]
+			]
+		]
+	}
+}

@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "DaveAngry idle dance"
+		},
+		{
+			"offsets": [
+				-10,
+				10
+			],
+			"playerOffsets": [
+				20,
+				10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "DaveAngry Sing Note DOWN"
+		},
+		{
+			"offsets": [
+				-20,
+				-75
+			],
+			"playerOffsets": [
+				30,
+				-75
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "DaveAngry Sing Note UP"
+		},
+		{
+			"offsets": [
+				-35,
+				-35
+			],
+			"playerOffsets": [
+				10,
+				-40
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "DaveAngry Sing Note RIGHT"
+		},
+		{
+			"offsets": [
+				-20,
+				-40
+			],
+			"playerOffsets": [
+				25,
+				-35
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "DaveAngry Sing Note LEFT"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ron_3d",
+	"position": [
+		-180,
+		-250
+	],
+	"healthicon": "ron-3d",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		216,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,178 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				14,
+				17
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "NoteUp",
+			"playerOffsets": [
+				15,
+				16
+			]
+		},
+		{
+			"offsets": [
+				-2,
+				-52
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "NoteDown",
+			"playerOffsets": [
+				18,
+				-51
+			]
+		},
+		{
+			"offsets": [
+				7,
+				-18
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "NoteLeft",
+			"playerOffsets": [
+				31,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				20,
+				-10
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "NoteRight",
+			"playerOffsets": [
+				-4,
+				-18
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			],
+			"fps": 24,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27
+			],
+			"fps": 24,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-8,
+				-4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "sweat",
+			"loop": false,
+			"name": "oh no",
+			"playerOffsets": [
+				-23,
+				-4
+			]
+		},
+		{
+			"offsets": [
+				-8,
+				-3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "bruh",
+			"loop": false,
+			"name": "Bruh",
+			"playerOffsets": [
+				-23,
+				-5
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Nonsense",
+	"position": [
+		50,
+		100
+	],
+	"playerposition": [
+		50,
+		100
+	],
+	"healthicon": "nonsense",
+	"flip_x": false,
+	"healthbar_colors": [
+		119,
+		61,
+		48
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

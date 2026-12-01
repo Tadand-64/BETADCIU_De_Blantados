@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "TordIdlePlayable",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				-80
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "TordIdleDown",
+			"playerOffsets": [
+				-25,
+				-80
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				25
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "TordIdleUp",
+			"playerOffsets": [
+				-40,
+				25
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				37,
+				-4
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "TordIdleLeft",
+			"playerOffsets": [
+				39,
+				4
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				4
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "TordIdleRight",
+			"playerOffsets": [
+				-85,
+				-4
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				31,
+				3
+			],
+			"anim": "laugh",
+			"fps": 24,
+			"name": "TordIdleHEY",
+			"playerOffsets": [
+				-38,
+				3
+			],
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tord_c",
+	"position": [
+		50,
+		40
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-70,
+		40
+	],
+	"healthicon": "tord-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		217,
+		18,
+		76
+	],
+	"camera_position": [
+		0,
+		40
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

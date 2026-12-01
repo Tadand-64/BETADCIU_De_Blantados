@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				99,
+				-8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				87,
+				-2
+			],
+			"indices": [],
+			"name": "left"
+		},
+		{
+			"offsets": [
+				-71,
+				-2
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-15,
+				-8
+			],
+			"indices": [],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				-21,
+				-131
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				26,
+				-132
+			],
+			"indices": [],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				66,
+				20
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				8,
+				20
+			],
+			"indices": [],
+			"name": "up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/megumin_sprite",
+	"position": [
+		-20,
+		-20
+	],
+	"player_camera_position": [
+		140,
+		0
+	],
+	"playerposition": [
+		40,
+		-20
+	],
+	"healthicon": "megumin-ss",
+	"flip_x": false,
+	"healthbar_colors": [
+		196,
+		49,
+		45
+	],
+	"camera_position": [
+		90,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

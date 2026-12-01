@@ -1,0 +1,5320 @@
+{
+	"player1": "kaguya-b-doki-angry",
+	"events": [
+		[
+			-6000,
+			[
+				["Character Visibility", "bf", "0", "0"],
+				["Character Visibility", "gf", "0", "0"],
+				["Character Visibility", "dad", "0", "0"],
+				["Toggle Vignette DDTO", "0.6", "0"],
+				["Strumline Visibility", "dad", "0", ""],
+				["Strumline Visibility", "bf", "0", ""],
+				["UI Visibility", "false", "", ""]
+			]
+		],
+		[
+			0,
+			[
+				["Blank Event", "remove darkScreen", "0,6.5", ""],
+				["Set Property", "camGame.zoom", "1.1", ""],
+				["Set Cam Zoom", "1.1", "", ""]
+			]
+		],
+		[
+			5753.42465753425,
+			[
+				["Play Animation", "appear", "dad", ""]
+			]
+		],
+		[
+			5856.16438356164,
+			[
+				["Character Visibility", "dad", "1", "1"]
+			]
+		],
+		[
+			6575.34246575342,
+			[
+					["Blank Event", "cancel tweens of", "darkScreen", ""],
+					["Set Property", "darkScreen.alpha", "0", ""]
+			]
+		],
+		[
+			13150.6849315069,
+			[
+				["Strumline Visibility", "dad", "0.5", "3"]
+			]
+		],
+		[
+			13869.8630136986,
+			[
+				["Set Property", "dad.specialAnim", "false", ""]
+			]
+		],
+		[
+			19726.0273972603,
+			[
+				["Strumline Visibility", "bf", "1", "2"]
+			]
+		],
+		[
+			26301.3698630137,
+			[
+				["Set Cam Zoom", "1", "0.8", ""]
+			]
+		],
+		[
+			40171.2328767123,
+			[
+				["Play Animation", "leaves", "dad", ""]
+			]
+		],
+		[
+			41712.3287671233,
+			[
+				["Strumline Visibility", "dad", "0", "3"],
+				["Strumline Visibility", "bf", "0", "3"],
+				["Screen in Darkness", "9", "5", ""],
+				["Set Cam Zoom", "1.15", "4", ""]
+			]
+		],
+		[
+			42020.5479452055,
+			[
+				["Character Visibility", "dad", "0", "0.5"]
+			]
+		],
+		[
+			44486.301369863,
+			[
+				["Change Stage", "doki-clubroom-ddto-evil-closet", ""],
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""]
+			]
+		],
+		[
+			44589.0410958904,
+			[
+				["Change Scroll Speed", "1.35", "0.5"],
+				["Glitch Effect DDTO", "0.4", ""],
+				["Character Visibility", "dad", "1", "0"],
+				["Screen in Darkness", "0", "0", ""],
+				["Screen Shake", "0.3, 0.024", "0.3, 0.01", ""]
+			]
+		],
+		[
+			45924.6575342466,
+			[
+				["Set Cam Zoom", "1.2", "0.09", null]
+			]
+		],
+		[
+			46027.397260274,
+			[
+				["Character Visibility", "gf", "1", "0"],
+				["Character Visibility", "bf", "1", "0"],
+				["Change Stage", "doki-clubroom-ddto-evil-be", ""],
+				["Change Character", "gf", "blant-speaker"],
+				["Change Character", "dad", "yuri-ddto-crazy"],
+				["Change Character", "bf", "kaguya-b-doki-angry"],
+				["Glitch Effect DDTO", "0.2", ""],
+				["Toggle Vignette DDTO", "0.2", "0"],
+				["Play Animation", "necksnap", "gf", ""],
+				["Strumline Visibility", "dad", "1", "0"],
+				["Strumline Visibility", "bf", "1", "0"],
+				["UI Visibility", "true", "", ""],
+				["Set Cam Zoom", "0.9", "0", ""],
+				["Toggle Note Camera Movement", "true", "7", ""]
+			]
+		],
+		[
+			55627.397260274,
+			[
+				["Set Cam Zoom", "1", "1", ""]
+			]
+		],
+		[
+			65227.397260274,
+			[
+				["Eye Popup DDTO", "100", "520", null],
+				["Set Cam Zoom", "1.5", "1", ""],
+				["Cinematics", "1", "0.6", ""]
+			]
+		],
+		[
+			70027.397260274,
+			[
+				["Eye Popup DDTO", "710", "415", null]
+			]
+		],
+		[
+			74827.397260274,
+			[
+				["Set Cam Zoom", "1.3", "1", ""],
+				["Cinematics", "2", "0.6", "cubein"]
+			]
+		],
+		[
+			77227.397260274,
+			[
+				["Eye Popup DDTO", "550", "480", null]
+			]
+		],
+		[
+			78427.397260274,
+			[
+				["Eye Popup DDTO", "750", "530", null]
+			]
+		],
+		[
+			79627.397260274,
+			[
+				["Set Cam Zoom", "1.7", "1.2", "cubeout"]
+			]
+		],
+		[
+			84427.397260274,
+			[
+				["Screen in Darkness", "1", "1.2", "other"],
+				["Set Cam Zoom", "0.9", "1.2", "cubein"]
+			]
+		],
+		[
+			85777.4,
+			[
+				["Change Stage", "emptystage", ""],
+				["Change Character", "dad", "yuri-ddto-closet-old"],
+				["Change Character", "gf", "emptygf"],
+				["Play Animation", "appear", "dad", ""],
+				["Set Property", "dad.specialAnim", "true", ""],
+				["Set Property", "dad.animation.curAnim.curFrame", "24", ""],
+				["Screen in Darkness", "0", "0", ""],
+				["Toggle Vignette DDTO", "0.5", "0"],
+				["Character Visibility", "dad", "1", "0"],
+				["Character Visibility", "bf", "0", "0"],
+				["Character Visibility", "gf", "0", "0"],
+				["Strumline Visibility", "dad", "0", "0"],
+				["Strumline Visibility", "bf", "0", "0"],
+				["UI Visibility", "false", "", ""],
+				["Set Cam Zoom", "1", "", ""],
+				["Set Property", "camGame.zoom", "3", ""],
+				["Set Property", "camHUD.zoom", "3", ""],
+				["Set Cam Zoom", "3", "", ""],
+				["Blank Event", "setup inside", "", ""]
+			]
+		],
+		[
+			86752.397260274,
+			[
+				["Set Property", "dad.specialAnim", "false", ""]
+			]
+		],
+		[
+			86827.397260274,
+			[
+				["Set Cam Zoom", "1.2", "", ""],
+				["Change Moving Camera Pos", "600 470", "600 470", ""],
+				["Strumline Visibility", "dad", "1", "1.2"],
+				["Strumline Visibility", "bf", "1", "1.2"],
+				["Blank Event", "tween replace color", "", ""]
+			]
+		],
+		[
+			91627.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			96427.397260274,
+			[
+				["Set Cam Zoom", "1.2", "", ""],
+				["Blank Event", "eyes at the back", "", ""]
+			]
+		],
+		[
+			97627.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			98827.397260274,
+			[
+				["Set Cam Zoom", "1.2", "", ""]
+			]
+		],
+		[
+			100027.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			101227.397260274,
+			[
+				["Set Cam Zoom", "1.2", "", ""]
+			]
+		],
+		[
+			102427.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			103627.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Blank Event", "flash screen", "A80404", "0.2"],
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			103927.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Blank Event", "flash screen", "A80404", "0.2"],
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			104227.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Blank Event", "flash screen", "A80404", "0.2"],
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			104827.397260274,
+			[
+				["Set Cam Zoom", "1.2", "", ""],
+				["Add Camera Zoom", "0", "0.2", ""]
+			]
+		],
+		[
+			105127.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			105427.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Blank Event", "closet transition", "out", ""]
+			]
+		],
+		[
+			106027.397260274,
+			[
+				["Set Cam Zoom", "1.1", "0.3"],
+				["Change Stage", "doki-clubroom-ddto-evil-closet", "", ""],
+				["Change Character", "gf", "emptygf"],
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""],
+				["Play Animation", "singDOWN-alt", "dad", ""],
+				["UI Visibility", "true", "", ""],
+				["Set Property", "camHUD.height", "720", "", ""],
+				["Set Property", "dad.specialAnim", "true", ""],
+				["Strumline Visibility", "dad", "1", "0"],
+				["Strumline Visibility", "bf", "1", "0"],
+				["Glitch Effect DDTO", "0.4", "", ""],
+				["Blank Event", "closet transition finish", "out", ""],
+				["Cam Boom Speed", "1", "2", ""]
+			]
+		],
+		[
+			106627.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			106777.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			107227.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0", ""]
+			]
+		],
+		[
+			107527.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			107827.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			108127.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			108277.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			108727.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			108877.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0", ""]
+			]
+		],
+		[
+			109027.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			109327.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0", ""]
+			]
+		],
+		[
+			109777.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			110077.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			110227.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			110527.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			110827.397260274,
+			[
+				["Set Cam Zoom", "1", "", "circout"]
+			]
+		],
+		[
+			112027.397260274,
+			[
+				["Eye Popup DDTO", "620", "200", ""]
+			]
+		],
+		[
+			116527.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			116677.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			117727.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			117877.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			118927.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			119077.397260274,
+			[
+				["Set Cam Zoom", "1", "0.3", "circin"]
+			]
+		],
+		[
+			119827.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", ""]
+			]
+		],
+		[
+			120127.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", ""]
+			]
+		],
+		[
+			120427.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			121027.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", ""]
+			]
+		],
+		[
+			121327.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", ""]
+			]
+		],
+		[
+			121627.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			122227.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", ""]
+			]
+		],
+		[
+			122527.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", ""]
+			]
+		],
+		[
+			122827.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			123427.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", ""]
+			]
+		],
+		[
+			123727.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", ""]
+			]
+		],
+		[
+			124027.397260274,
+			[
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			124627.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			124927.397260274,
+			[
+				["Set Cam Zoom", "1", "0.3", "circin"],
+				["Screen in Darkness", "1", "0.3", ""]
+			]
+		],
+		[
+			125227.397260274,
+			[
+				["Screen in Darkness", "1", "0"],
+				["Change Stage", "doki-clubroom-ddto-evil-be", ""],
+				["Change Character", "gf", "blant-speaker"],
+				["Change Character", "dad", "yuri-ddto-crazy"],
+				["Change Character", "bf", "kaguya-b-doki-angry"],
+				["Character Visibility", "gf", "0", "0"],
+				["Character Visibility", "bf", "1", "0"],
+				["Set Cam Zoom", "1.3", "0.3", ""],
+				["Set Property", "gfSpeed", "2"],
+				["Set Object Color", "dad", "808080", ""],
+				["Set Object Color", "boyfriend", "808080", ""],
+				["Cinematics", "1", "0", ""],
+				["Cam Boom Speed", "0", "0", ""]
+			]
+		],
+		[
+			125752.397260274,
+			[
+				["Screen in Darkness", "0.8", "0.8", ""]
+			]
+		],
+		[
+			127627.397260274,
+			[
+				["Screen in Darkness", "1", "0.3", ""]
+			]
+		],
+		[
+			128227.397260274,
+			[
+				["Screen in Darkness", "0.8", "0.3", ""]
+			]
+		],
+		[
+			129427.397260274,
+			[
+				["Screen in Darkness", "1", "0.3", ""]
+			]
+		],
+		[
+			130027.397260274,
+			[
+				["Screen in Darkness", "0.8", "0.3", ""],
+				["Change Moving Camera Pos", "middle", "middle", ""],
+				["Set Cam Zoom", "1.1", "", ""]
+			]
+		],
+		[
+			132427.397260274,
+			[
+				["Change Moving Camera Pos", "", "", ""],
+				["Set Cam Zoom", "1.3", "", ""]
+			]
+		],
+		[
+			134827.397260274,
+			[
+				["Set Cam Zoom", "1.1", "0.3", ""],
+				["Character Visibility", "gf", "1", "0"],
+				["Add Camera Zoom", "0.015", "0.03", ""],
+				["Glitch Effect DDTO", "0.3", "", ""],
+				["Spawn Red Eyes", "", "", ""],
+				["Blank Event", "inner shadow", "", ""]
+			]
+		],
+		[
+			136027.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""]
+			]
+		],
+		[
+			137227.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""]
+			]
+		],
+		[
+			138427.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""]
+			]
+		],
+		[
+			139627.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""],
+				["Set Cam Zoom", "1.3", "0.3", "circout"]
+			]
+		],
+		[
+			140827.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""],
+				["Set Cam Zoom", "1.5", "0.3", "circout"]
+			]
+		],
+		[
+			142027.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""],
+				["Set Cam Zoom", "1.7", "0.3", "circout"]
+			]
+		],
+		[
+			143227.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""],
+				["Set Cam Zoom", "0.9", "", ""]
+			]
+		],
+		[
+			144127.397260274,
+			[
+				["Set Cam Zoom", "2.7", "0.3", "circin"]
+			]
+		],
+		[
+			144427.397260274,
+			[
+				["Set Cam Zoom", "1.3", "0.4", ""],
+				["Screen in Darkness", "0", "0.6", ""],
+				["Toggle Vignette DDTO", "0.6", "1", ""],
+				["Spawn Red Eyes", "fadeout", "1", ""],
+				["Set Property", "gfSpeed", "1"],
+				["Cinematics", "2", "1.2", ""],
+				["Change Moving Camera Pos", "", "", ""],
+				["Blank Event", "flash screen", "A80404", "0.3"]
+			]
+		],
+		[
+			146827.397260274,
+			[
+				["Set Cam Zoom", "1.5", "0.3", ""]
+			]
+		],
+		[
+			149227.397260274,
+			[
+				["Set Cam Zoom", "1.3", "0.3", ""]
+			]
+		],
+		[
+			151327.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "2"],
+				["Set Cam Zoom", "0.9", "", ""]
+			]
+		],
+		[
+			151627.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1.6"]
+			]
+		],
+		[
+			151927.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.8"]
+			]
+		],
+		[
+			152077.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1.4"]
+			]
+		],
+		[
+			152377.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.6"]
+			]
+		],
+		[
+			152527.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1.2"]
+			]
+		],
+		[
+			152827.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.4"]
+			]
+		],
+		[
+			152977.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special-6", "0.6"]
+			]
+		],
+		[
+			153427.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", ""]
+			]
+		],
+		[
+			153727.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", ""]
+			]
+		],
+		[
+			154027.397260274,
+			[
+				["Set Cam Zoom", "1.1", "", ""],
+				["Change Moving Camera Pos", "middle", "middle", "cubeinout"],
+				["Flash Camera", "game", "A80404", ""],
+				["Glitch Effect DDTO", "0.4", "", ""],
+				["Blank Event", "reset mirror zoom", "", ""]
+			]
+		],
+		[
+			158827.397,
+			[
+				["Change Moving Camera Pos", "", "", ""],
+				["Set Cam Zoom", "1.4", "", ""]
+			]
+		],
+		[
+			163552.397260274,
+			[
+				["Blank Event", "Toggle Instant Camera Switch", "true", ""]
+			]
+		],
+		[
+			163627.397260274,
+			[
+				["Eye Popup DDTO", "840", "430", ""],
+				["Set Property", "camGame.zoom", "1", ""],
+				["Flash Camera", "game", "A80404", ""],
+				["Glitch Effect DDTO", "0.4", "", ""]
+			]
+		],
+		[
+			164827.397260274,
+			[
+				["Set Property", "camGame.zoom", "1", ""]
+			]
+		],
+		[
+			166027.397260274,
+			[
+				["Eye Popup DDTO", "100", "220", ""],
+				["Set Cam Zoom", "1.55", "0.6", ""],
+				["Set Property", "camGame.zoom", "1", ""]
+			]
+		],
+		[
+			167227.397260274,
+			[
+				["Set Property", "camGame.zoom", "1", ""]
+			]
+		],
+		[
+			168352.397260274,
+			[
+				["Blank Event", "Toggle Instant Camera Switch", "false", ""]
+			]
+		],
+		[
+			168427.397260274,
+			[
+				["Eye Popup DDTO", "400", "240", ""],
+				["Change Moving Camera Pos", "middle", "middle", ""],
+				["Set Cam Zoom", "1.3", "", ""]
+			]
+		],
+		[
+			170527.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "2"],
+				["Set Cam Zoom", "0.9", "", ""]
+			]
+		],
+		[
+			170827.397260274,
+			[
+				["Eye Popup DDTO", "760", "560", ""],
+				["Eye Popup DDTO", "120", "120", ""],
+				["Blank Event", "mirror zoom", "in-special", "1.6"]
+			]
+		],
+		[
+			171127.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.8"]
+			]
+		],
+		[
+			171277.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1.4"]
+			]
+		],
+		[
+			171577.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.6"]
+			]
+		],
+		[
+			171727.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1.2"]
+			]
+		],
+		[
+			172027.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.4"]
+			]
+		],
+		[
+			172177.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special-6", "0.6"]
+			]
+		],
+		[
+			172627.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", ""]
+			]
+		],
+		[
+			172927.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", ""]
+			]
+		],
+		[
+			173227.397260274,
+			[
+				["Set Cam Zoom", "1.5", "", ""],
+				["Change Moving Camera Pos", "", "", ""],
+				["Flash Camera", "game", "A80404", ""],
+				["Glitch Effect DDTO", "0.4", "", ""],
+				["Blank Event", "reset mirror zoom", "", ""]
+			]
+		],
+		[
+			175627.397260274,
+			[
+				["Set Cam Zoom", "1.7", "", ""]
+			]
+		],
+		[
+			178027.397260274,
+			[
+				["Set Cam Zoom", "1.5", "", ""]
+			]
+		],
+		[
+			180127.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "2"],
+				["Set Cam Zoom", "0.9", "", ""]
+			]
+		],
+		[
+			180427.397260274,
+			[
+				["Eye Popup DDTO", "760", "560", ""],
+				["Eye Popup DDTO", "120", "120", ""],
+				["Blank Event", "mirror zoom", "in-special", "1.6"]
+			]
+		],
+		[
+			180727.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.8"]
+			]
+		],
+		[
+			180877.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1.4"]
+			]
+		],
+		[
+			181177.397260274,
+			[
+				["Blank Event", "mirror zoom", "out-special", "1.6"]
+			]
+		],
+		[
+			181327.397260274,
+			[
+				["Blank Event", "mirror zoom", "in-special", "1"]
+			]
+		],
+		[
+			181627.397260274,
+			[
+				["Set Cam Zoom", "1.6", "", ""]
+			]
+		],
+		[
+			182452.397260274,
+			[
+				["Set Cam Zoom", "1", "0", ""],
+				["Glitch Effect DDTO", "0.2", "", ""],
+				["Change Stage", "doki-clubroom-ddto-evil-closet", ""],
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""],
+				["Toggle Vignette DDTO", "0.7", "0", ""],
+				["Character Visibility", "bf", "0", ""],
+				["Character Visibility", "gf", "0", ""],
+				["Blank Event", "inner shadow", "2", ""],
+				["Blank Event", "reset mirror zoom", "", ""]
+			]
+		],
+		[
+			182827.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Blank Event", "tween home static", "256", ""],
+				["Flash Camera", "game", "A80404", ""],
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			183277.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			183727.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			184177.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			184627.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			185077.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			185527.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			185977.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			186427.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""],
+				["Set Cam Zoom", "1.4", "1.2", "linear"],
+				["Screen Shake", "1.2, 0.01", "1.2, 0.01", ""]
+			]
+		],
+		[
+			186727.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			187027.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			187327.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			187627.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			188077.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			188527.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			188977.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			189427.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			189877.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			190327.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			190777.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			191227.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""],
+				["Set Cam Zoom", "1.4", "1.2", "linear"],
+				["Screen Shake", "1.2, 0.01", "1.2, 0.01", ""]
+			]
+		],
+		[
+			191527.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			191827.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			192127.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			192427.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			192877.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			193327.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			193777.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			194227.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			194677.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			195127.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			195577.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			196027.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""],
+				["Set Cam Zoom", "1.4", "1.2", "linear"],
+				["Screen Shake", "1.2, 0.01", "1.2, 0.01", ""]
+			]
+		],
+		[
+			196327.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			196627.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			196927.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			197227.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""],
+				["Set Cam Zoom", "1", "", ""]
+			]
+		],
+		[
+			197677.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			198127.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			198577.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			199027.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			199477.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			199927.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			200377.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.2", ""]
+			]
+		],
+		[
+			200827.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""],
+				["Set Cam Zoom", "1.4", "1.2", "linear"],
+				["Screen Shake", "1.2, 0.01", "1.2, 0.01", ""]
+			]
+		],
+		[
+			201127.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			201427.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			201727.397260274,
+			[
+				["Add Camera Zoom", "0", "0.03", ""]
+			]
+		],
+		[
+			202027.397260274,
+			[
+				["Blank Event", "remove home static", "", ""],
+				["Blank Event", "flash screen", "A80404", "0.4"],
+				["Set Cam Zoom", "1", "", ""],
+				["Glitch Effect DDTO", "0.4", "", ""],
+				["Cam Boom Speed", "1", "2", ""],
+				["Add Camera Zoom", "0.018", "0.03", ""],
+				["Set Property", "camGame.zoom", "3", ""],
+				["Set Property", "opponentCamShake", "true", ""],
+				["Set Property", "swayCamGame", "true", ""]
+			]
+		],
+		[
+			202627.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			202777.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			203227.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0", ""]
+			]
+		],
+		[
+			203527.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			203827.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			204127.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			204277.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			204727.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			204877.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0", ""]
+			]
+		],
+		[
+			205027.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			205327.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0", ""]
+			]
+		],
+		[
+			205627.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.1", "circout"]
+			]
+		],
+		[
+			205927.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.1", "circout"]
+			]
+		],
+		[
+			206077.397260274,
+			[
+				["Set Cam Zoom", "1", "0.1", "circin"]
+			]
+		],
+		[
+			206227.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			206527.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			206827.397260274,
+			[
+				["Set Cam Zoom", "1", "", "circout"]
+			]
+		],
+		[
+			208027.397260274,
+			[
+				["Eye Popup DDTO", "800", "200", ""]
+			]
+		],
+		[
+			211627.397260274,
+			[
+				["Glitch Effect DDTO", "0.3", "", ""],
+				["Blank Event", "flash screen", "A80404", "0.4"],
+				["Set Property", "opponentCamShake", "true", ""],
+				["Set Property", "gameBoom", "false", ""],
+				["Blank Event", "add chromatic abberation", "", ""]
+			]
+		],
+		[
+			212227.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			212527.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			212827.397260274,
+			[
+				["Set Cam Zoom", "1", "0.3", "circout"]
+			]
+		],
+		[
+			213427.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			213727.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			214027.397260274,
+			[
+				["Set Cam Zoom", "1", "0.3", "circout"]
+			]
+		],
+		[
+			214627.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			214927.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			215227.397260274,
+			[
+				["Set Cam Zoom", "1", "0.3", "circout"]
+			]
+		],
+		[
+			215827.397260274,
+			[
+				["Set Cam Zoom", "1.2", "0.3", "circout"]
+			]
+		],
+		[
+			216127.397260274,
+			[
+				["Set Cam Zoom", "1.4", "0.3", "circout"]
+			]
+		],
+		[
+			216352.397260274,
+			[
+				["Glitch Effect DDTO", "0.2", "", ""],
+				["Blank Event", "Markov Note Spawns Blood", "true", ""]
+			]
+		],
+		[
+			216427.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Stab Border DDTO", "", "", ""],
+				["Set Cam Zoom", "1.05", "", ""],
+				["Add Camera Zoom", "0.2", "0.03", ""]
+			]
+		],
+		[
+			216727.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""]
+			]
+		],
+		[
+			217552.397260274,
+			[
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			217627.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Stab Border DDTO", "", "", ""],
+				["Add Camera Zoom", "0.2", "0.03", ""],
+				["Set Cam Zoom", "1.1", "", ""]
+			]
+		],
+		[
+			217927.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""]
+			]
+		],
+		[
+			218752.397260274,
+			[
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			218827.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Stab Border DDTO", "", "", ""],
+				["Add Camera Zoom", "0.2", "0.03", ""],
+				["Set Cam Zoom", "1.15", "", ""]
+			]
+		],
+		[
+			219127.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""]
+			]
+		],
+		[
+			219952.397260274,
+			[
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			220027.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Add Camera Zoom", "0.2", "0.03", ""],
+				["Set Cam Zoom", "1.2", "", ""],
+				["Stab Border DDTO", "", "", ""]
+			]
+		],
+		[
+			220327.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""]
+			]
+		],
+		[
+			221227.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.03", ""],
+				["Set Cam Zoom", "1.25", "", ""]
+			]
+		],
+		[
+			221752.397260274,
+			[
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			221827.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Add Camera Zoom", "0.015", "0.03", ""]
+			]
+		],
+		[
+			222127.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-crazy", ""]
+			]
+		],
+		[
+			222427.397260274,
+			[
+				["Add Camera Zoom", "0.2", "0.03", ""],
+				["Set Cam Zoom", "1.3", "", ""]
+			]
+		],
+		[
+			223027.397260274,
+			[
+				["Add Camera Zoom", "0.015", "0.03", ""],
+				["Blank Event", "cool zoom", "out-special", "1"]
+			]
+		],
+		[
+			223252.397260274,
+			[
+				["Glitch Effect DDTO", "0.2", "", ""]
+			]
+		],
+		[
+			223327.397260274,
+			[
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Blank Event", "cool zoom", "in-special", "3.2"]
+			]
+		],
+		[
+			223627.397260274,
+			[
+				["Screen in Darkness", "1", "0", ""],
+				["Strumline Visibility", "dad", "0", ""],
+				["UI Visibility", "false", "", ""],
+				["Blank Event", "Markov Note Spawns Blood", "false", ""],
+				["Blank Event", "remove blood", "", ""],
+				["Blank Event", "reset mirror zoom", "", ""],
+				["Set Property", "swayCamGame", "false", ""],
+				["Cam Boom Speed", "0", "0", ""],
+				["Strumline Visibility", "bf", "0", ""]
+			]
+		],
+		[
+			223852.397260274,
+			[
+				["Set Cam Zoom", "1.2", "", ""],
+				["Toggle Vignette DDTO", "0", "0", ""]
+			]
+		],
+		[
+			224302.397260274,
+			[
+				["Strumline Visibility", "bf", "1", "0.5"]
+			]
+		],
+		[
+			224752.397260274,
+			[
+				["Add Camera Zoom", "0.018", "0.03", ""]
+			]
+		],
+		[
+			224827.397260274,
+			[
+				["Blank Event", "final stage", "", ""],
+				["Change Character", "dad", "yuri-ddto-closeup-gore", ""],
+				["Screen in Darkness", "0", "0", ""]
+			]
+		],
+		[
+			227227.397260274,
+			[
+				["Play Animation", "ded", "dad", ""]
+			]
+		],
+		[
+			228427.397260274,
+			[
+				["Screen in Darkness", "1", "0", ""],
+				["Strumline Visibility", "bf", "0", "0"],
+				["Play Sound", "ddlc/ddto/bad_ending/fall", "0.3", ""],
+				["Stab Border DDTO", "0.001", "", ""]
+			]
+		]
+	],
+	"player2": "yuri-ddto-closet",
+	"notes": [
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[13972.602739726, 6, 719.178082191781, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[14794.5205479452, 7, 719.178082191781, ""],
+				[15616.4383561644, 5, 719.178082191781, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[16438.3561643836, 4, 513.698630136986, ""],
+				[17671.2328767123, 4, 0, ""],
+				[17876.7123287671, 6, 0, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[18082.1917808219, 5, 205.479452054795, ""],
+				[18493.1506849315, 6, 205.479452054795, ""],
+				[18904.1095890411, 4, 205.479452054795, ""],
+				[19315.0684931507, 5, 205.479452054795, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[19726.0273972603, 7, 719.178082191781, ""],
+				[19931.5068493151, 6, 513.698630136986, ""],
+				[20547.9452054795, 2, 719.178082191781, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[21369.8630136986, 3, 719.178082191781, ""],
+				[22191.7808219178, 1, 719.178082191781, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[23013.698630137, 0, 513.698630136986, ""],
+				[24246.5753424658, 1, 0, ""],
+				[24452.0547945205, 0, 0, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[24657.5342465753, 2, 205.479452054795, ""],
+				[25068.4931506849, 1, 205.479452054795, ""],
+				[25479.4520547945, 3, 205.479452054795, ""],
+				[25890.4109589041, 1, 205.479452054795, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[26301.3698630137, 2, 308.219178082192, ""],
+				[26712.3287671233, 3, 308.219178082192, ""],
+				[27123.2876712329, 1, 0, ""],
+				[27123.2876712329, 6, 719.178082191781, ""],
+				[27328.7671232877, 2, 0, ""],
+				[27534.2465753425, 0, 0, ""],
+				[27739.7260273973, 1, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[27945.205479452, 3, 308.219178082192, ""],
+				[27945.205479452, 5, 719.178082191781, ""],
+				[28356.1643835616, 1, 308.219178082192, ""],
+				[28767.1232876712, 2, 0, ""],
+				[28767.1232876712, 4, 719.178082191781, ""],
+				[28972.602739726, 1, 0, ""],
+				[29178.0821917808, 3, 0, ""],
+				[29383.5616438356, 2, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[29589.0410958904, 0, 308.219178082192, ""],
+				[29589.0410958904, 6, 719.178082191781, ""],
+				[30000, 1, 308.219178082192, ""],
+				[30410.9589041096, 2, 0, ""],
+				[30410.9589041096, 7, 719.178082191781, ""],
+				[30616.4383561644, 3, 0, ""],
+				[30821.9178082192, 1, 0, ""],
+				[31027.397260274, 2, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[31232.8767123288, 3, 308.219178082192, ""],
+				[31232.8767123288, 4, 719.178082191781, ""],
+				[31643.8356164383, 1, 308.219178082192, ""],
+				[32054.7945205479, 0, 0, ""],
+				[32054.7945205479, 5, 719.178082191781, ""],
+				[32260.2739726027, 2, 0, ""],
+				[32465.7534246575, 3, 0, ""],
+				[32671.2328767123, 2, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[32876.7123287671, 6, 308.219178082192, ""],
+				[32876.7123287671, 0, 719.178082191781, ""],
+				[33287.6712328767, 7, 308.219178082192, ""],
+				[33698.6301369863, 5, 0, ""],
+				[33698.6301369863, 2, 719.178082191781, ""],
+				[33904.1095890411, 6, 0, ""],
+				[34109.5890410959, 4, 0, ""],
+				[34315.0684931507, 5, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[34520.5479452055, 7, 308.219178082192, ""],
+				[34520.5479452055, 1, 719.178082191781, ""],
+				[34931.5068493151, 5, 308.219178082192, ""],
+				[35342.4657534247, 6, 0, ""],
+				[35342.4657534247, 0, 719.178082191781, ""],
+				[35547.9452054794, 5, 0, ""],
+				[35753.4246575342, 7, 0, ""],
+				[35958.904109589, 6, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[36164.3835616438, 4, 308.219178082192, ""],
+				[36164.3835616438, 2, 1541.09589041096, ""],
+				[36575.3424657534, 5, 308.219178082192, ""],
+				[36986.301369863, 6, 0, ""],
+				[37191.7808219178, 7, 0, ""],
+				[37397.2602739726, 5, 0, ""],
+				[37602.7397260274, 6, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[37808.2191780822, 7, 308.219178082192, ""],
+				[37808.2191780822, 3, 719.178082191781, ""],
+				[38219.1780821918, 5, 308.219178082192, ""],
+				[38630.1369863013, 4, 0, ""],
+				[38630.1369863014, 1, 719.178082191781, ""],
+				[38835.6164383562, 6, 0, ""],
+				[39041.095890411, 7, 0, ""],
+				[39246.5753424657, 6, 0, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[39452.0547945205, 2, 2465.75342465753, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[44589.0410958904, 5, 0, "Alt Animation"],
+				[44794.5205479452, 6, 0, ""],
+				[45000, 6, 0, ""],
+				[45154.1095890411, 6, 0, ""],
+				[45308.2191780822, 6, 0, ""],
+				[45513.698630137, 6, 0, ""],
+				[45719.1780821918, 6, 205.479452054795, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[46327.397260274, 5, 0, ""],
+				[46477.397260274, 4, 0, ""],
+				[46627.397260274, 6, 0, ""],
+				[46777.397260274, 7, 0, ""],
+				[47077.397260274, 6, 225, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": true,
+			"bpm": 200
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[47377.397260274, 5, 0, ""],
+				[47527.397260274, 4, 0, ""],
+				[47677.397260274, 6, 0, ""],
+				[47752.397260274, 5, 0, ""],
+				[47827.397260274, 7, 0, ""],
+				[47977.397260274, 6, 0, ""],
+				[48052.397260274, 7, 0, ""],
+				[48127.397260274, 5, 0, ""],
+				[48277.397260274, 7, 0, ""]
+			],
+			"altAnim": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[48577.397260274, 5, 0, ""],
+				[48727.397260274, 4, 0, ""],
+				[48877.397260274, 6, 0, ""],
+				[49027.397260274, 5, 0, ""],
+				[49177.397260274, 7, 0, ""],
+				[49327.397260274, 5, 0, ""],
+				[49477.397260274, 6, 0, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[49627.397260274, 7, 225, ""],
+				[49927.397260274, 5, 225, ""],
+				[50227.397260274, 4, 225, ""],
+				[50527.397260274, 5, 225, ""]
+			],
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[50827.397260274, 6, 825, ""],
+				[51127.397260274, 1, 0, ""],
+				[51277.397260274, 0, 0, ""],
+				[51427.397260274, 2, 0, ""],
+				[51577.397260274, 3, 0, ""],
+				[51877.397260274, 2, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[52177.397260274, 1, 0, ""],
+				[52327.397260274, 0, 0, ""],
+				[52477.397260274, 2, 0, ""],
+				[52552.397260274, 1, 0, ""],
+				[52627.397260274, 3, 0, ""],
+				[52777.397260274, 2, 0, ""],
+				[52852.397260274, 3, 0, ""],
+				[52927.397260274, 1, 0, ""],
+				[53077.397260274, 3, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[53377.397260274, 1, 0, ""],
+				[53527.397260274, 0, 0, ""],
+				[53677.397260274, 2, 0, ""],
+				[53827.397260274, 1, 0, ""],
+				[53977.397260274, 3, 0, ""],
+				[54127.397260274, 1, 0, ""],
+				[54277.397260274, 2, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[54427.397260274, 3, 225, ""],
+				[54727.397260274, 1, 225, ""],
+				[55027.397260274, 0, 225, ""],
+				[55327.397260274, 1, 225, ""]
+			],
+			"altAnim": false,
+			"bpm": 133,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[55627.397260274, 2, 375, ""],
+				[55927.397260274, 6, 0, ""],
+				[56077.397260274, 1, 0, ""],
+				[56077.397260274, 7, 0, ""],
+				[56227.397260274, 6, 0, ""],
+				[56377.397260274, 1, 0, ""],
+				[56377.397260274, 4, 225, ""],
+				[56677.397260274, 3, 0, ""],
+				[56677.397260274, 5, 225, ""]
+			],
+			"altAnim": false,
+			"bpm": 133,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[56827.397260274, 1, 375, ""],
+				[56977.397260274, 7, 0, ""],
+				[57052.397260274, 6, 0, ""],
+				[57127.397260274, 4, 0, ""],
+				[57277.397260274, 0, 0, ""],
+				[57277.397260274, 6, 0, ""],
+				[57427.397260274, 5, 0, ""],
+				[57577.397260274, 0, 0, ""],
+				[57577.397260274, 6, 0, ""],
+				[57727.397260274, 7, 0, ""],
+				[57877.397260274, 2, 0, ""],
+				[57877.397260274, 5, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 133,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[58027.397260274, 1, 375, ""],
+				[58327.397260274, 4, 0, ""],
+				[58477.397260274, 3, 0, ""],
+				[58477.397260274, 5, 0, ""],
+				[58627.397260274, 6, 0, ""],
+				[58777.397260274, 5, 0, ""],
+				[58777.397260274, 3, 0, ""],
+				[59077.397260274, 2, 0, ""],
+				[59077.397260274, 7, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[59227.397260274, 3, 375, ""],
+				[59377.397260274, 6, 0, ""],
+				[59452.397260274, 5, 0, ""],
+				[59527.397260274, 7, 0, ""],
+				[59677.397260274, 0, 0, ""],
+				[59677.397260274, 5, 0, ""],
+				[59827.397260274, 6, 0, ""],
+				[59977.397260274, 4, 0, ""],
+				[59977.397260274, 0, 0, ""],
+				[60127.397260274, 5, 0, ""],
+				[60277.397260274, 1, 0, ""],
+				[60277.397260274, 4, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[60427.397260274, 6, 375, ""],
+				[60727.397260274, 2, 0, ""],
+				[60877.397260274, 5, 0, ""],
+				[60877.397260274, 3, 0, ""],
+				[61027.397260274, 2, 0, ""],
+				[61177.397260274, 5, 0, ""],
+				[61177.397260274, 0, 225, ""],
+				[61477.397260274, 7, 0, ""],
+				[61477.397260274, 1, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[61627.397260274, 5, 375, ""],
+				[61777.397260274, 3, 0, ""],
+				[61852.397260274, 2, 0, ""],
+				[61927.397260274, 0, 0, ""],
+				[62077.397260274, 4, 0, ""],
+				[62077.397260274, 2, 0, ""],
+				[62227.397260274, 1, 0, ""],
+				[62377.397260274, 4, 0, ""],
+				[62377.397260274, 2, 0, ""],
+				[62527.397260274, 3, 0, ""],
+				[62677.397260274, 6, 0, ""],
+				[62677.397260274, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[62827.397260274, 5, 375, ""],
+				[63127.397260274, 0, 0, ""],
+				[63277.397260274, 7, 0, ""],
+				[63277.397260274, 1, 0, ""],
+				[63427.397260274, 2, 0, ""],
+				[63577.397260274, 1, 0, ""],
+				[63577.397260274, 7, 0, ""],
+				[63877.397260274, 6, 0, ""],
+				[63877.397260274, 3, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[64027.397260274, 7, 375, ""],
+				[64177.397260274, 2, 0, ""],
+				[64252.397260274, 1, 0, ""],
+				[64327.397260274, 3, 0, ""],
+				[64477.397260274, 4, 0, ""],
+				[64477.397260274, 1, 0, ""],
+				[64627.397260274, 2, 0, ""],
+				[64777.397260274, 0, 0, ""],
+				[64777.397260274, 4, 0, ""],
+				[64927.397260274, 1, 0, ""],
+				[65077.397260274, 5, 0, ""],
+				[65077.397260274, 0, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[65527.397260274, 6, 225, ""],
+				[65827.397260274, 7, 225, ""],
+				[66127.397260274, 5, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[66427.397260274, 4, 0, ""],
+				[66577.397260274, 5, 0, ""],
+				[66727.397260274, 4, 0, ""],
+				[66727.397260274, 2, 225, ""],
+				[66877.397260274, 6, 0, ""],
+				[67027.397260274, 7, 225, ""],
+				[67027.397260274, 3, 225, ""],
+				[67327.397260274, 6, 0, ""],
+				[67327.397260274, 1, 225, ""],
+				[67477.397260274, 5, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 133,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[67627.397260274, 7, 375, ""],
+				[67627.397260274, 0, 0, ""],
+				[67777.397260274, 1, 0, ""],
+				[67927.397260274, 0, 0, ""],
+				[68077.397260274, 5, 0, ""],
+				[68077.397260274, 2, 0, ""],
+				[68152.397260274, 4, 0, ""],
+				[68152.397260274, 1, 0, ""],
+				[68227.397260274, 3, 225, ""],
+				[68227.397260274, 6, 0, ""],
+				[68377.397260274, 5, 0, ""],
+				[68527.397260274, 6, 0, ""],
+				[68527.397260274, 2, 0, ""],
+				[68677.397260274, 7, 0, ""],
+				[68677.397260274, 1, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 133,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[68827.397260274, 3, 375, ""],
+				[68827.397260274, 5, 0, ""],
+				[68977.397260274, 4, 0, ""],
+				[69127.397260274, 6, 0, ""],
+				[69277.397260274, 1, 0, ""],
+				[69277.397260274, 5, 0, ""],
+				[69352.397260274, 0, 0, ""],
+				[69427.397260274, 6, 0, ""],
+				[69427.397260274, 2, 0, ""],
+				[69577.397260274, 1, 0, ""],
+				[69577.397260274, 4, 0, ""],
+				[69727.397260274, 2, 0, ""],
+				[69727.397260274, 6, 0, ""],
+				[69802.397260274, 7, 0, ""],
+				[69877.397260274, 6, 0, ""],
+				[69877.397260274, 3, 0, ""],
+				[69952.397260274, 7, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[70027.397260274, 1, 0, ""],
+				[70027.397260274, 4, 0, ""],
+				[70177.397260274, 0, 0, ""],
+				[70177.397260274, 4, 0, ""],
+				[70327.397260274, 2, 0, ""],
+				[70477.397260274, 1, 0, ""],
+				[70477.397260274, 6, 0, ""],
+				[70627.397260274, 2, 0, ""],
+				[70627.397260274, 7, 0, ""],
+				[70777.397260274, 0, 0, ""],
+				[70777.397260274, 7, 0, ""],
+				[70927.397260274, 2, 0, ""],
+				[70927.397260274, 5, 0, ""],
+				[71002.397260274, 3, 0, ""],
+				[71077.397260274, 4, 0, ""],
+				[71077.397260274, 2, 0, ""],
+				[71152.397260274, 3, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 133,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[71227.397260274, 0, 0, ""],
+				[71227.397260274, 6, 0, ""],
+				[71377.397260274, 0, 0, ""],
+				[71377.397260274, 7, 0, ""],
+				[71527.397260274, 1, 0, ""],
+				[71527.397260274, 5, 0, ""],
+				[71602.397260274, 4, 0, ""],
+				[71677.397260274, 3, 0, ""],
+				[71677.397260274, 7, 0, ""],
+				[71827.397260274, 6, 0, ""],
+				[71827.397260274, 3, 0, ""],
+				[71977.397260274, 4, 0, ""],
+				[71977.397260274, 2, 0, ""],
+				[72052.397260274, 5, 0, ""],
+				[72127.397260274, 1, 0, ""],
+				[72127.397260274, 7, 0, ""],
+				[72277.397260274, 3, 0, ""],
+				[72277.397260274, 7, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 133
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[72427.397260274, 2, 0, ""],
+				[72427.397260274, 4, 0, ""],
+				[72577.397260274, 3, 0, ""],
+				[72577.397260274, 4, 0, ""],
+				[72727.397260274, 1, 0, ""],
+				[72802.397260274, 0, 0, ""],
+				[72877.397260274, 3, 0, ""],
+				[72877.397260274, 5, 0, ""],
+				[72952.397260274, 4, 0, ""],
+				[73027.397260274, 2, 0, ""],
+				[73027.397260274, 7, 0, ""],
+				[73177.397260274, 0, 0, ""],
+				[73177.397260274, 6, 0, ""],
+				[73252.397260274, 1, 0, ""],
+				[73327.397260274, 3, 0, ""],
+				[73327.397260274, 4, 0, ""],
+				[73477.397260274, 2, 0, ""],
+				[73477.397260274, 6, 0, ""],
+				[73552.397260274, 3, 0, ""],
+				[73552.397260274, 7, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[73627.397260274, 1, 0, ""],
+				[73627.397260274, 4, 0, ""],
+				[73777.397260274, 6, 0, ""],
+				[73777.397260274, 2, 0, ""],
+				[73927.397260274, 7, 0, ""],
+				[73927.397260274, 0, 0, ""],
+				[74077.397260274, 5, 0, ""],
+				[74077.397260274, 2, 0, ""],
+				[74152.397260274, 3, 0, ""],
+				[74227.397260274, 6, 225, ""],
+				[74227.397260274, 0, 0, ""],
+				[74377.397260274, 2, 0, ""],
+				[74527.397260274, 5, 0, ""],
+				[74527.397260274, 1, 0, ""],
+				[74602.397260274, 4, 0, ""],
+				[74677.397260274, 5, 0, ""],
+				[74677.397260274, 3, 0, ""],
+				[74752.397260274, 7, 0, ""],
+				[74752.397260274, 2, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[74827.397260274, 0, 0, ""],
+				[74977.397260274, 2, 0, ""],
+				[75127.397260274, 3, 0, ""],
+				[75277.397260274, 1, 0, ""],
+				[75427.397260274, 2, 225, ""],
+				[75727.397260274, 0, 0, ""],
+				[75802.397260274, 1, 0, ""],
+				[75877.397260274, 2, 0, ""],
+				[75952.397260274, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[76027.397260274, 3, 0, ""],
+				[76177.397260274, 2, 0, ""],
+				[76327.397260274, 3, 0, ""],
+				[76477.397260274, 1, 0, ""],
+				[76552.397260274, 0, 0, ""],
+				[76627.397260274, 3, 0, ""],
+				[76777.397260274, 2, 0, ""],
+				[76927.397260274, 3, 0, ""],
+				[77002.397260274, 1, 0, ""],
+				[77077.397260274, 0, 0, ""],
+				[77152.397260274, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[77227.397260274, 4, 0, ""],
+				[77377.397260274, 5, 0, ""],
+				[77527.397260274, 4, 0, ""],
+				[77677.397260274, 6, 0, ""],
+				[77752.397260274, 7, 0, ""],
+				[77827.397260274, 4, 0, ""],
+				[77977.397260274, 5, 0, ""],
+				[78127.397260274, 7, 0, ""],
+				[78202.397260274, 6, 0, ""],
+				[78277.397260274, 5, 0, ""],
+				[78352.397260274, 6, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[78427.397260274, 4, 0, ""],
+				[78427.397260274, 0, 0, ""],
+				[78502.397260274, 5, 0, ""],
+				[78502.397260274, 1, 0, ""],
+				[78577.397260274, 6, 0, ""],
+				[78577.397260274, 2, 0, ""],
+				[78652.397260274, 5, 0, ""],
+				[78652.397260274, 1, 0, ""],
+				[78727.397260274, 7, 0, ""],
+				[78727.397260274, 3, 0, ""],
+				[78877.397260274, 7, 0, ""],
+				[78877.397260274, 3, 0, ""],
+				[79027.397260274, 5, 0, ""],
+				[79027.397260274, 1, 0, ""],
+				[79177.397260274, 4, 0, ""],
+				[79177.397260274, 0, 0, ""],
+				[79327.397260274, 6, 0, ""],
+				[79327.397260274, 2, 0, ""],
+				[79477.397260274, 4, 0, ""],
+				[79477.397260274, 0, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[79627.397260274, 6, 0, ""],
+				[79777.397260274, 5, 0, ""],
+				[79852.397260274, 4, 0, ""],
+				[79927.397260274, 6, 0, ""],
+				[80077.397260274, 5, 0, ""],
+				[80227.397260274, 7, 0, ""],
+				[80302.397260274, 6, 0, ""],
+				[80377.397260274, 5, 0, ""],
+				[80527.397260274, 6, 0, ""],
+				[80602.397260274, 7, 0, ""],
+				[80677.397260274, 4, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[80977.397260274, 5, 0, ""],
+				[81052.397260274, 6, 0, ""],
+				[81127.397260274, 7, 0, ""],
+				[81202.397260274, 6, 0, ""],
+				[81277.397260274, 4, 0, ""],
+				[81352.397260274, 5, 0, ""],
+				[81427.397260274, 7, 0, ""],
+				[81577.397260274, 5, 0, ""],
+				[81652.397260274, 6, 0, ""],
+				[81727.397260274, 4, 0, ""],
+				[81802.397260274, 5, 0, ""],
+				[81877.397260274, 6, 0, ""],
+				[81952.397260274, 5, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[82027.397260274, 7, 825, ""],
+				[82027.397260274, 2, 0, ""],
+				[82177.397260274, 1, 0, ""],
+				[82252.397260274, 0, 0, ""],
+				[82327.397260274, 2, 0, ""],
+				[82477.397260274, 1, 0, ""],
+				[82627.397260274, 3, 0, ""],
+				[82702.397260274, 2, 0, ""],
+				[82777.397260274, 1, 0, ""],
+				[82927.397260274, 2, 0, ""],
+				[83002.397260274, 3, 0, ""],
+				[83077.397260274, 0, 225, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[83227.397260274, 6, 900],
+				[83377.397260274, 1, 0, ""],
+				[83452.397260274, 2, 0, ""],
+				[83527.397260274, 3, 0, ""],
+				[83602.397260274, 2, 0, ""],
+				[83677.397260274, 0, 0, ""],
+				[83752.397260274, 1, 0, ""],
+				[83827.397260274, 3, 0, ""],
+				[83977.397260274, 1, 0, ""],
+				[84052.397260274, 2, 0, ""],
+				[84127.397260274, 0, 0, ""],
+				[84202.397260274, 1, 0, ""],
+				[84277.397260274, 2, 0, ""],
+				[84352.397260274, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": true,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[84427.397260274, 3, 825, ""]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": true
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[86827.397260274, 6, 0, ""],
+				[87052.397260274, 6, 0, ""],
+				[87277.397260274, 6, 0, ""],
+				[87577.397260274, 7, 225, ""],
+				[87877.397260274, 5, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[88027.397260274, 4, 0, ""],
+				[88252.397260274, 5, 0, ""],
+				[88477.397260274, 6, 0, ""],
+				[88777.397260274, 5, 187.5, ""],
+				[89077.397260274, 4, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[89227.397260274, 7, 0, ""],
+				[89452.397260274, 6, 0, ""],
+				[89677.397260274, 7, 0, ""],
+				[89827.397260274, 4, 0, ""],
+				[89902.397260274, 5, 0, ""],
+				[89977.397260274, 6, 0, ""],
+				[90052.397260274, 5, 0, ""],
+				[90127.397260274, 7, 0, ""],
+				[90202.397260274, 6, 0, ""],
+				[90277.397260274, 4, 0, ""],
+				[90352.397260274, 5, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[90427.397260274, 7, 0, ""],
+				[90652.397260274, 5, 0, ""],
+				[90877.397260274, 6, 0, ""],
+				[91102.397260274, 4, 0, ""],
+				[91327.397260274, 5, 187.5, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[91627.397260274, 6, 525, ""],
+				[91627.397260274, 2, 0, ""],
+				[91852.397260274, 2, 0, ""],
+				[92077.397260274, 2, 0, ""],
+				[92377.397260274, 3, 225, ""],
+				[92677.397260274, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[92827.397260274, 0, 0, ""],
+				[93052.397260274, 1, 0, ""],
+				[93277.397260274, 2, 0, ""],
+				[93577.397260274, 0, 225, ""],
+				[93877.397260274, 1, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[94027.397260274, 3, 0, ""],
+				[94252.397260274, 2, 0, ""],
+				[94477.397260274, 3, 0, ""],
+				[94627.397260274, 0, 0, ""],
+				[94702.397260274, 1, 0, ""],
+				[94777.397260274, 2, 0, ""],
+				[94852.397260274, 1, 0, ""],
+				[94927.397260274, 3, 0, ""],
+				[95002.397260274, 2, 0, ""],
+				[95077.397260274, 0, 0, ""],
+				[95152.397260274, 1, 0, ""]
+			],
+			"altAnim": false,
+			"bpm": 172,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[95227.397260274, 3, 0, ""],
+				[95452.397260274, 1, 0, ""],
+				[95677.397260274, 2, 0, ""],
+				[95902.397260274, 1, 0, ""],
+				[96127.397260274, 0, 225, ""]
+			],
+			"altAnim": false,
+			"bpm": 100,
+			"changeBPM": false,
+			"mustHitSection": false
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[96427.397260274, 3, 600, ""],
+				[96427.397260274, 6, 0, ""],
+				[96577.397260274, 7, 0, ""],
+				[96652.397260274, 5, 0, ""],
+				[96727.397260274, 4, 0, ""],
+				[96877.397260274, 5, 0, ""],
+				[97027.397260274, 6, 0, ""],
+				[97177.397260274, 5, 0, ""],
+				[97327.397260274, 6, 0, ""],
+				[97477.397260274, 6, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[97627.397260274, 2, 0, ""],
+				[97777.397260274, 1, 0, ""],
+				[97852.397260274, 0, 0, ""],
+				[97927.397260274, 3, 0, ""],
+				[98077.397260274, 1, 0, ""],
+				[98227.397260274, 2, 0, ""],
+				[98377.397260274, 1, 0, ""],
+				[98527.397260274, 0, 0, ""],
+				[98677.397260274, 1, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"sectionNotes": [
+				[98827.397260274, 7, 0, ""],
+				[98902.397260274, 6, 0, ""],
+				[98977.397260274, 4, 0, ""],
+				[99052.397260274, 7, 0, ""],
+				[99127.397260274, 4, 0, ""],
+				[99277.397260274, 5, 0, ""],
+				[99427.397260274, 7, 0, ""],
+				[99577.397260274, 5, 0, ""],
+				[99727.397260274, 4, 0, ""],
+				[99877.397260274, 7, 0, ""]
+			],
+			"typeOfSection": 0,
+			"altAnim": false,
+			"gfSection": false,
+			"mustHitSection": false,
+			"changeBPM": false,
+			"bpm": 100
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[100027.397260274, 2, 0, ""],
+				[100102.397260274, 3, 0, ""],
+				[100177.397260274, 0, 0, ""],
+				[100252.397260274, 2, 0, ""],
+				[100327.397260274, 3, 0, ""],
+				[100477.397260274, 1, 0, ""],
+				[100627.397260274, 2, 0, ""],
+				[100777.397260274, 3, 0, ""],
+				[100927.397260274, 0, 0, ""],
+				[101077.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 100,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[101227.397260274, 5, 0, ""],
+				[101302.397260274, 4, 0, ""],
+				[101377.397260274, 6, 0, ""],
+				[101527.397260274, 5, 0, ""],
+				[101677.397260274, 7, 0, ""],
+				[101752.397260274, 4, 0, ""],
+				[101827.397260274, 5, 0, ""],
+				[101977.397260274, 4, 0, ""],
+				[102127.397260274, 6, 0, ""],
+				[102277.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[102427.397260274, 1, 75, ""],
+				[102502.397260274, 0, 75, ""],
+				[102577.397260274, 2, 75, ""],
+				[102727.397260274, 3, 75, ""],
+				[102877.397260274, 1, 75, ""],
+				[102952.397260274, 0, 75, ""],
+				[103027.397260274, 2, 75, ""],
+				[103177.397260274, 3, 75, ""],
+				[103327.397260274, 1, 75, ""],
+				[103477.397260274, 3, 75, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[103627.397260274, 2, 225, ""],
+				[103627.397260274, 6, 225, ""],
+				[103927.397260274, 0, 225, ""],
+				[103927.397260274, 7, 187.5, ""],
+				[104227.397260274, 1, 225, ""],
+				[104227.397260274, 4, 525, ""],
+				[104527.397260274, 2, 0, ""],
+				[104602.397260274, 3, 0, ""],
+				[104677.397260274, 1, 0, ""],
+				[104752.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[104827.397260274, 6, 0, ""],
+				[104902.397260274, 4, 0, ""],
+				[104977.397260274, 5, 0, ""],
+				[105052.397260274, 7, 0, ""],
+				[105127.397260274, 1, 0, ""],
+				[105202.397260274, 0, 0, ""],
+				[105277.397260274, 2, 0, ""],
+				[105352.397260274, 3, 0, ""],
+				[105427.397260274, 5, 0, ""],
+				[105502.397260274, 4, 0, ""],
+				[105577.397260274, 6, 0, ""],
+				[105652.397260274, 7, 0, ""],
+				[105727.397260274, 5, 0, ""],
+				[105727.397260274, 1, 0, ""],
+				[105802.397260274, 2, 0, ""],
+				[105802.397260274, 6, 0, ""],
+				[105877.397260274, 5, 0, ""],
+				[105877.397260274, 1, 0, ""],
+				[105952.397260274, 4, 0, ""],
+				[105952.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[106027.397260274, 6, 300, "No Animation"],
+				[106252.397260274, 7, 150, ""],
+				[106477.397260274, 5, 0, ""],
+				[106552.397260274, 4, 0, ""],
+				[106627.397260274, 6, 0, ""],
+				[106777.397260274, 4, 0, ""],
+				[107077.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[107227.397260274, 6, 0, ""],
+				[107377.397260274, 5, 0, ""],
+				[107527.397260274, 7, 0, ""],
+				[107677.397260274, 5, 0, ""],
+				[107752.397260274, 4, 0, ""],
+				[107827.397260274, 7, 0, ""],
+				[107977.397260274, 6, 0, ""],
+				[108052.397260274, 7, 0, ""],
+				[108127.397260274, 4, 0, ""],
+				[108277.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[108577.397260274, 7, 0, ""],
+				[108727.397260274, 4, 0, ""],
+				[108877.397260274, 6, 0, ""],
+				[109027.397260274, 5, 0, ""],
+				[109177.397260274, 7, 0, ""],
+				[109327.397260274, 5, 0, ""],
+				[109477.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[109627.397260274, 6, 0, ""],
+				[109777.397260274, 7, 0, ""],
+				[110077.397260274, 6, 0, ""],
+				[110227.397260274, 7, 187.5, ""],
+				[110527.397260274, 4, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[110827.397260274, 6, 825, ""],
+				[111127.397260274, 2, 0, ""],
+				[111277.397260274, 1, 0, ""],
+				[111352.397260274, 0, 0],
+				[111427.397260274, 2, 0, ""],
+				[111577.397260274, 3, 0, ""],
+				[111877.397260274, 3, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[112027.397260274, 2, 0, ""],
+				[112177.397260274, 1, 0, ""],
+				[112327.397260274, 3, 0, ""],
+				[112477.397260274, 1, 0, ""],
+				[112552.397260274, 0, 0, ""],
+				[112627.397260274, 3, 0, ""],
+				[112777.397260274, 2, 0, ""],
+				[112852.397260274, 3, 0, ""],
+				[112927.397260274, 0, 0, ""],
+				[113077.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[113377.397260274, 2, 0, ""],
+				[113527.397260274, 3, 0, ""],
+				[113677.397260274, 0, 0, ""],
+				[113827.397260274, 1, 0, ""],
+				[113977.397260274, 2, 0, ""],
+				[114127.397260274, 1, 0, ""],
+				[114277.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[114427.397260274, 2, 0, ""],
+				[114577.397260274, 3, 0, ""],
+				[114877.397260274, 2, 0, ""],
+				[115027.397260274, 1, 225, ""],
+				[115327.397260274, 0, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[115627.397260274, 2, 0, ""],
+				[115777.397260274, 5, 0, ""],
+				[115777.397260274, 3, 0, ""],
+				[115852.397260274, 6, 0, ""],
+				[115927.397260274, 4, 0, ""],
+				[115927.397260274, 2, 0, ""],
+				[116002.397260274, 5, 0, ""],
+				[116077.397260274, 6, 0, ""],
+				[116152.397260274, 5, 0, ""],
+				[116227.397260274, 0, 225, ""],
+				[116227.397260274, 7, 0, ""],
+				[116377.397260274, 6, 0, ""],
+				[116527.397260274, 5, 0, ""],
+				[116527.397260274, 1, 225, ""],
+				[116677.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[116827.397260274, 3, 0, ""],
+				[116977.397260274, 2, 0, ""],
+				[116977.397260274, 5, 0, ""],
+				[117052.397260274, 4, 0, ""],
+				[117127.397260274, 3, 0, ""],
+				[117127.397260274, 7, 0, ""],
+				[117277.397260274, 5, 0, ""],
+				[117427.397260274, 1, 225, ""],
+				[117427.397260274, 4, 0, ""],
+				[117502.397260274, 5, 0, ""],
+				[117577.397260274, 6, 0, ""],
+				[117727.397260274, 0, 225, ""],
+				[117727.397260274, 7, 0, ""],
+				[117877.397260274, 6, 0, ""],
+				[117952.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[118027.397260274, 2, 0, ""],
+				[118177.397260274, 1, 0, ""],
+				[118177.397260274, 6, 0, ""],
+				[118252.397260274, 7, 0, ""],
+				[118327.397260274, 4, 0, ""],
+				[118327.397260274, 3, 0, ""],
+				[118477.397260274, 4, 0, ""],
+				[118627.397260274, 2, 225, ""],
+				[118627.397260274, 7, 0, ""],
+				[118777.397260274, 6, 0, ""],
+				[118927.397260274, 3, 225, ""],
+				[118927.397260274, 5, 0, ""],
+				[119077.397260274, 5, 187.5, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[119227.397260274, 0, 0, ""],
+				[119377.397260274, 2, 0, ""],
+				[119377.397260274, 6, 0, ""],
+				[119527.397260274, 3, 0, ""],
+				[119527.397260274, 4, 0, ""],
+				[119677.397260274, 6, 0, ""],
+				[119827.397260274, 5, 225, ""],
+				[119827.397260274, 1, 225, ""],
+				[120127.397260274, 6, 225, ""],
+				[120127.397260274, 2, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[120427.397260274, 4, 0, ""],
+				[120577.397260274, 1, 0, ""],
+				[120577.397260274, 7, 0, ""],
+				[120652.397260274, 2, 0, ""],
+				[120727.397260274, 0, 0, ""],
+				[120727.397260274, 4, 0, ""],
+				[120802.397260274, 1, 0, ""],
+				[120877.397260274, 2, 0, ""],
+				[120952.397260274, 1, 0, ""],
+				[121027.397260274, 3, 0, ""],
+				[121027.397260274, 5, 187.5, ""],
+				[121177.397260274, 2, 0, ""],
+				[121327.397260274, 1, 0, ""],
+				[121327.397260274, 6, 187.5, ""],
+				[121477.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[121627.397260274, 4, 0, ""],
+				[121777.397260274, 6, 0, ""],
+				[121777.397260274, 1, 0, ""],
+				[121852.397260274, 0, 0, ""],
+				[121927.397260274, 3, 0, ""],
+				[121927.397260274, 4, 0, ""],
+				[122077.397260274, 1, 0, ""],
+				[122227.397260274, 0, 0, ""],
+				[122227.397260274, 7, 187.5, ""],
+				[122302.397260274, 0, 0, ""],
+				[122377.397260274, 2, 0, ""],
+				[122527.397260274, 4, 225, ""],
+				[122527.397260274, 3, 0, ""],
+				[122677.397260274, 1, 0, ""],
+				[122752.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[122827.397260274, 6, 0, ""],
+				[122977.397260274, 5, 0, ""],
+				[122977.397260274, 2, 0, ""],
+				[123052.397260274, 3, 0, ""],
+				[123127.397260274, 0, 0, ""],
+				[123127.397260274, 4, 0, ""],
+				[123277.397260274, 0, 0, ""],
+				[123427.397260274, 6, 225, ""],
+				[123427.397260274, 3, 0, ""],
+				[123577.397260274, 2, 0, ""],
+				[123727.397260274, 1, 0, ""],
+				[123727.397260274, 5, 187.5, ""],
+				[123877.397260274, 3, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[124027.397260274, 4, 0, ""],
+				[124177.397260274, 2, 0, ""],
+				[124177.397260274, 5, 0, ""],
+				[124327.397260274, 0, 0, ""],
+				[124327.397260274, 6, 0, ""],
+				[124477.397260274, 2, 0, ""],
+				[124627.397260274, 5, 225, ""],
+				[124627.397260274, 3, 225, ""],
+				[124927.397260274, 1, 225, ""],
+				[124927.397260274, 4, 187.5, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[125227.397260274, 0, 0, ""],
+				[125302.397260274, 2, 0, ""],
+				[125377.397260274, 1, 975, ""],
+				[125827.397260274, 6, 0, ""],
+				[126127.397260274, 6, 525, ""],
+				[126277.397260274, 7, 375, "No Animation"]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[126727.397260274, 5, 225, ""],
+				[127027.397260274, 4, 225, ""],
+				[127327.397260274, 5, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[127627.397260274, 7, 0, ""],
+				[127702.397260274, 6, 0, ""],
+				[127777.397260274, 7, 825, ""],
+				[128227.397260274, 2, 0, ""],
+				[128527.397260274, 2, 525, ""],
+				[128677.397260274, 3, 375, "No Animation"]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[129127.397260274, 1, 225, ""],
+				[129427.397260274, 0, 225, ""],
+				[129727.397260274, 1, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[130027.397260274, 2, 0, ""],
+				[130027.397260274, 4, 225, ""],
+				[130177.397260274, 3, 0, ""],
+				[130327.397260274, 2, 0, ""],
+				[130327.397260274, 6, 225, ""],
+				[130477.397260274, 0, 0, ""],
+				[130627.397260274, 1, 150, ""],
+				[130627.397260274, 5, 225, ""],
+				[130852.397260274, 3, 150, ""],
+				[130927.397260274, 7, 225, ""],
+				[131077.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[131227.397260274, 1, 0, ""],
+				[131227.397260274, 6, 225, ""],
+				[131377.397260274, 0, 0, ""],
+				[131527.397260274, 1, 0, ""],
+				[131527.397260274, 7, 225, ""],
+				[131677.397260274, 2, 0, ""],
+				[131752.397260274, 1, 0],
+				[131827.397260274, 4, 225, ""],
+				[131827.397260274, 0, 0, ""],
+				[131977.397260274, 1, 0, ""],
+				[132127.397260274, 5, 225, ""],
+				[132127.397260274, 3, 0, ""],
+				[132277.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[132427.397260274, 6, 0, ""],
+				[132427.397260274, 0, 225, ""],
+				[132577.397260274, 7, 0, ""],
+				[132727.397260274, 6, 0, ""],
+				[132727.397260274, 2, 225, ""],
+				[132877.397260274, 4, 0, ""],
+				[133027.397260274, 5, 150, ""],
+				[133027.397260274, 1, 225, ""],
+				[133252.397260274, 7, 150, ""],
+				[133327.397260274, 3, 225, ""],
+				[133477.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[133627.397260274, 5, 0, ""],
+				[133627.397260274, 2, 225, ""],
+				[133777.397260274, 4, 0, ""],
+				[133927.397260274, 5, 0, ""],
+				[133927.397260274, 3, 225, ""],
+				[134077.397260274, 6, 0, ""],
+				[134152.397260274, 7, 0, ""],
+				[134227.397260274, 0, 225, ""],
+				[134227.397260274, 4, 0, ""],
+				[134377.397260274, 5, 0, ""],
+				[134527.397260274, 1, 225, ""],
+				[134527.397260274, 7, 0, ""],
+				[134677.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[134827.397260274, 7, 1125],
+				[134827.397260274, 3, 1125, ""],
+				[134827.397260274, 2, 0, ""],
+				[134827.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[136027.397260274, 6, 525],
+				[136027.397260274, 2, 525, ""],
+				[136027.397260274, 0, 0, ""],
+				[136027.397260274, 4, 0, ""],
+				[136627.397260274, 5, 525, ""],
+				[136627.397260274, 1, 525, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[137227.397260274, 7, 1125],
+				[137227.397260274, 3, 1125, ""],
+				[137227.397260274, 4, 0, ""],
+				[137227.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[138427.397260274, 0, 525, ""],
+				[138427.397260274, 4, 525, ""],
+				[138427.397260274, 5, 0, ""],
+				[138427.397260274, 1, 0, ""],
+				[139027.397260274, 5, 525, ""],
+				[139027.397260274, 1, 525, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[139627.397260274, 7, 1125],
+				[139627.397260274, 6, 0, ""],
+				[139627.397260274, 2, 0, ""],
+				[139627.397260274, 3, 1125, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[140827.397260274, 5, 1125],
+				[140827.397260274, 1, 1125, ""],
+				[140827.397260274, 7, 0, ""],
+				[140827.397260274, 3, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[142027.397260274, 4, 1125],
+				[142027.397260274, 0, 1125, ""],
+				[142027.397260274, 5, 0, ""],
+				[142027.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[143227.397260274, 7, 1125],
+				[143227.397260274, 1, 0, ""],
+				[143227.397260274, 5, 0, ""],
+				[143227.397260274, 3, 2025, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[144427.397260274, 2, 825, "No Animation"],
+				[144427.397260274, 5, 0, ""],
+				[144577.397260274, 6, 0, ""],
+				[144652.397260274, 7, 0, ""],
+				[144727.397260274, 5, 0, ""],
+				[144877.397260274, 6, 0, ""],
+				[145027.397260274, 5, 0, ""],
+				[145177.397260274, 4, 0, ""],
+				[145327.397260274, 6, 0, ""],
+				[145477.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[145627.397260274, 5, 0, ""],
+				[145777.397260274, 7, 0, ""],
+				[145927.397260274, 6, 0, ""],
+				[146002.397260274, 5, 0, ""],
+				[146077.397260274, 7, 0, ""],
+				[146227.397260274, 5, 0, ""],
+				[146377.397260274, 4, 0, ""],
+				[146527.397260274, 5, 0, ""],
+				[146602.397260274, 4, 0, ""],
+				[146677.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[146827.397260274, 7, 0, ""],
+				[146977.397260274, 4, 0, ""],
+				[147052.397260274, 5, 0, ""],
+				[147127.397260274, 7, 0, ""],
+				[147277.397260274, 6, 0, ""],
+				[147352.397260274, 7, 0, ""],
+				[147427.397260274, 4, 0, ""],
+				[147577.397260274, 5, 0, ""],
+				[147727.397260274, 4, 0, ""],
+				[147877.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[148027.397260274, 7, 0, ""],
+				[148177.397260274, 6, 0, ""],
+				[148252.397260274, 5, 0, ""],
+				[148327.397260274, 4, 0, ""],
+				[148402.397260274, 5, 0, ""],
+				[148477.397260274, 7, 0, ""],
+				[148627.397260274, 6, 0, ""],
+				[148777.397260274, 5, 0, ""],
+				[148927.397260274, 6, 0, ""],
+				[149077.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[149227.397260274, 1, 0, ""],
+				[149377.397260274, 2, 0, ""],
+				[149452.397260274, 3, 0, ""],
+				[149527.397260274, 1, 0, ""],
+				[149677.397260274, 2, 0, ""],
+				[149827.397260274, 1, 0, ""],
+				[149977.397260274, 0, 0, ""],
+				[150127.397260274, 2, 0, ""],
+				[150277.397260274, 3, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[150427.397260274, 1, 0, ""],
+				[150577.397260274, 3, 0, ""],
+				[150727.397260274, 2, 0, ""],
+				[150802.397260274, 1, 0, ""],
+				[150877.397260274, 3, 0, ""],
+				[151027.397260274, 1, 0, ""],
+				[151177.397260274, 0, 0, ""],
+				[151327.397260274, 1, 0, ""],
+				[151402.397260274, 0, 0, ""],
+				[151477.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[151627.397260274, 3, 0, ""],
+				[151777.397260274, 1, 0, ""],
+				[151852.397260274, 0, 0, ""],
+				[151927.397260274, 3, 0, ""],
+				[152077.397260274, 1, 0, ""],
+				[152152.397260274, 2, 0, ""],
+				[152227.397260274, 0, 0, ""],
+				[152377.397260274, 2, 0, ""],
+				[152527.397260274, 3, 0, ""],
+				[152677.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[152827.397260274, 3, 0, ""],
+				[152977.397260274, 2, 0, ""],
+				[153052.397260274, 1, 0, ""],
+				[153127.397260274, 0, 0, ""],
+				[153202.397260274, 1, 0, ""],
+				[153277.397260274, 3, 0, ""],
+				[153427.397260274, 2, 0, ""],
+				[153577.397260274, 1, 0, ""],
+				[153727.397260274, 2, 0, ""],
+				[153877.397260274, 3, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[154327.397260274, 3, 0, ""],
+				[154327.397260274, 6, 0, ""],
+				[154477.397260274, 1, 0, ""],
+				[154477.397260274, 7, 0, ""],
+				[154627.397260274, 2, 0, ""],
+				[154627.397260274, 6, 0, ""],
+				[154927.397260274, 2, 0, ""],
+				[154927.397260274, 6, 0, ""],
+				[155077.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[155227.397260274, 3, 0, ""],
+				[155227.397260274, 4, 525, ""],
+				[155527.397260274, 1, 0, ""],
+				[155677.397260274, 0, 0, ""],
+				[155827.397260274, 2, 0, ""],
+				[156127.397260274, 5, 0, ""],
+				[156127.397260274, 2, 0, ""],
+				[156277.397260274, 0, 0, ""],
+				[156277.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[156427.397260274, 1, 0, ""],
+				[156427.397260274, 6, 0, ""],
+				[156727.397260274, 3, 0, ""],
+				[156727.397260274, 6, 0, ""],
+				[156877.397260274, 1, 0, ""],
+				[156877.397260274, 7, 0, ""],
+				[157027.397260274, 4, 0, ""],
+				[157027.397260274, 0, 0, ""],
+				[157327.397260274, 5, 0, ""],
+				[157327.397260274, 0, 0, ""],
+				[157477.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[157627.397260274, 3, 0, ""],
+				[157627.397260274, 7, 525, ""],
+				[157927.397260274, 1, 0, ""],
+				[158077.397260274, 3, 0, ""],
+				[158227.397260274, 2, 0, ""],
+				[158227.397260274, 6, 0, ""],
+				[158527.397260274, 1, 0, ""],
+				[158527.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[158827.397260274, 2, 225, ""],
+				[159127.397260274, 0, 225, ""],
+				[159127.397260274, 7, 0, ""],
+				[159277.397260274, 5, 0, ""],
+				[159427.397260274, 6, 0, ""],
+				[159427.397260274, 1, 225, ""],
+				[159727.397260274, 3, 0, ""],
+				[159727.397260274, 6, 0, ""],
+				[159877.397260274, 2, 0, ""],
+				[159877.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[160027.397260274, 0, 225, ""],
+				[160027.397260274, 7, 0, ""],
+				[160327.397260274, 1, 0, ""],
+				[160327.397260274, 5, 0, ""],
+				[160477.397260274, 3, 0, ""],
+				[160477.397260274, 4, 0, ""],
+				[160627.397260274, 2, 0, ""],
+				[160627.397260274, 6, 0, ""],
+				[160927.397260274, 1, 750, ""],
+				[160927.397260274, 6, 0, ""],
+				[161077.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[161227.397260274, 5, 0, ""],
+				[161527.397260274, 7, 0, ""],
+				[161677.397260274, 5, 0, ""],
+				[161827.397260274, 4, 0, ""],
+				[161827.397260274, 2, 225, ""],
+				[162127.397260274, 3, 0, ""],
+				[162127.397260274, 4, 0, ""],
+				[162277.397260274, 0, 225, ""],
+				[162277.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[162427.397260274, 7, 0, ""],
+				[162577.397260274, 1, 0, ""],
+				[162727.397260274, 5, 0, ""],
+				[162727.397260274, 3, 225, ""],
+				[162877.397260274, 7, 0, ""],
+				[163027.397260274, 6, 0, ""],
+				[163027.397260274, 2, 225, ""],
+				[163327.397260274, 5, 0, ""],
+				[163327.397260274, 0, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[163627.397260274, 2, 0, ""],
+				[163777.397260274, 3, 0, ""],
+				[164077.397260274, 1, 0, ""],
+				[164152.397260274, 0, 0, ""],
+				[164227.397260274, 3, 0, ""],
+				[164377.397260274, 2, 0, ""],
+				[164527.397260274, 0, 0, ""],
+				[164677.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[164827.397260274, 6, 0, ""],
+				[164977.397260274, 7, 0, ""],
+				[165277.397260274, 5, 0, ""],
+				[165352.397260274, 4, 0, ""],
+				[165427.397260274, 7, 0, ""],
+				[165577.397260274, 6, 0, ""],
+				[165727.397260274, 4, 0, ""],
+				[165877.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[166027.397260274, 3, 0, ""],
+				[166177.397260274, 1, 0, ""],
+				[166252.397260274, 2, 0, ""],
+				[166327.397260274, 1, 0, ""],
+				[166477.397260274, 0, 0, ""],
+				[166627.397260274, 0, 0, ""],
+				[166777.397260274, 2, 0, ""],
+				[166852.397260274, 1, 0, ""],
+				[166927.397260274, 3, 0, ""],
+				[167077.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[167227.397260274, 7, 0, ""],
+				[167377.397260274, 5, 0, ""],
+				[167452.397260274, 6, 0, ""],
+				[167527.397260274, 5, 0, ""],
+				[167677.397260274, 4, 0, ""],
+				[167827.397260274, 4, 0, ""],
+				[167977.397260274, 6, 0, ""],
+				[168052.397260274, 5, 0, ""],
+				[168127.397260274, 7, 0, ""],
+				[168277.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[168427.397260274, 4, 375, ""],
+				[168427.397260274, 0, 375, ""],
+				[168877.397260274, 5, 375, ""],
+				[168877.397260274, 1, 375, ""],
+				[169327.397260274, 7, 225, ""],
+				[169327.397260274, 3, 225, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[169627.397260274, 5, 0, ""],
+				[169627.397260274, 1, 0, ""],
+				[169777.397260274, 5, 0, ""],
+				[169777.397260274, 1, 0, ""],
+				[169927.397260274, 2, 225, ""],
+				[169927.397260274, 6, 225, ""],
+				[170227.397260274, 5, 0, ""],
+				[170227.397260274, 1, 0, ""],
+				[170302.397260274, 0, 0, ""],
+				[170302.397260274, 4, 0, ""],
+				[170377.397260274, 1, 0, ""],
+				[170377.397260274, 5, 0, ""],
+				[170452.397260274, 3, 0, ""],
+				[170452.397260274, 7, 0, ""],
+				[170527.397260274, 2, 0, ""],
+				[170527.397260274, 6, 0, ""],
+				[170602.397260274, 5, 0, ""],
+				[170602.397260274, 1, 0, ""],
+				[170677.397260274, 6, 0, ""],
+				[170677.397260274, 2, 0, ""],
+				[170752.397260274, 4, 0, ""],
+				[170752.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[170827.397260274, 1, 0, ""],
+				[170827.397260274, 5, 0, ""],
+				[170902.397260274, 2, 0, ""],
+				[170902.397260274, 6, 0, ""],
+				[170977.397260274, 0, 0, ""],
+				[170977.397260274, 4, 0, ""],
+				[171127.397260274, 3, 0, ""],
+				[171127.397260274, 7, 0, ""],
+				[171277.397260274, 6, 0, ""],
+				[171277.397260274, 2, 0, ""],
+				[171352.397260274, 1, 0, ""],
+				[171352.397260274, 5, 0, ""],
+				[171427.397260274, 3, 0, ""],
+				[171427.397260274, 7, 0, ""],
+				[171577.397260274, 2, 0, ""],
+				[171577.397260274, 6, 0, ""],
+				[171727.397260274, 5, 0, ""],
+				[171727.397260274, 1, 0, ""],
+				[171802.397260274, 4, 0, ""],
+				[171802.397260274, 0, 0, ""],
+				[171877.397260274, 2, 0, ""],
+				[171877.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[172027.397260274, 3, 0, ""],
+				[172027.397260274, 7, 0, ""],
+				[172177.397260274, 5, 0, ""],
+				[172177.397260274, 1, 0, ""],
+				[172252.397260274, 4, 0, ""],
+				[172252.397260274, 0, 0, ""],
+				[172327.397260274, 3, 0, ""],
+				[172327.397260274, 7, 0, ""],
+				[172477.397260274, 2, 0, ""],
+				[172477.397260274, 6, 0, ""],
+				[172627.397260274, 1, 0, ""],
+				[172627.397260274, 5, 0, ""],
+				[172777.397260274, 2, 0, ""],
+				[172777.397260274, 6, 0, ""],
+				[172927.397260274, 7, 0, ""],
+				[172927.397260274, 3, 0, ""],
+				[173077.397260274, 5, 0, ""],
+				[173077.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[173227.397260274, 5, 0, ""],
+				[173377.397260274, 6, 0, ""],
+				[173452.397260274, 7, 0, ""],
+				[173527.397260274, 5, 0, ""],
+				[173677.397260274, 6, 0, ""],
+				[173827.397260274, 5, 0, ""],
+				[173977.397260274, 4, 0, ""],
+				[174127.397260274, 6, 0, ""],
+				[174277.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[174427.397260274, 5, 0, ""],
+				[174577.397260274, 7, 0, ""],
+				[174727.397260274, 6, 0, ""],
+				[174802.397260274, 5, 0, ""],
+				[174877.397260274, 7, 0, ""],
+				[175027.397260274, 5, 0, ""],
+				[175177.397260274, 4, 0, ""],
+				[175327.397260274, 5, 0, ""],
+				[175402.397260274, 4, 0, ""],
+				[175477.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[175627.397260274, 7, 0, ""],
+				[175777.397260274, 4, 0, ""],
+				[175852.397260274, 5, 0, ""],
+				[175927.397260274, 7, 0, ""],
+				[176077.397260274, 6, 0, ""],
+				[176152.397260274, 7, 0, ""],
+				[176227.397260274, 4, 0, ""],
+				[176377.397260274, 5, 0, ""],
+				[176527.397260274, 4, 0, ""],
+				[176677.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[176827.397260274, 7, 0, ""],
+				[176977.397260274, 6, 0, ""],
+				[177052.397260274, 5, 0, ""],
+				[177127.397260274, 4, 0, ""],
+				[177202.397260274, 5, 0, ""],
+				[177277.397260274, 7, 0, ""],
+				[177427.397260274, 6, 0, ""],
+				[177577.397260274, 5, 0, ""],
+				[177727.397260274, 6, 0, ""],
+				[177877.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[178027.397260274, 1, 0, ""],
+				[178177.397260274, 2, 0, ""],
+				[178252.397260274, 3, 0, ""],
+				[178327.397260274, 1, 0, ""],
+				[178477.397260274, 2, 0, ""],
+				[178627.397260274, 1, 0, ""],
+				[178777.397260274, 0, 0, ""],
+				[178927.397260274, 2, 0, ""],
+				[179077.397260274, 3, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[179227.397260274, 1, 0, ""],
+				[179377.397260274, 3, 0, ""],
+				[179527.397260274, 2, 0, ""],
+				[179602.397260274, 1, 0, ""],
+				[179677.397260274, 3, 0, ""],
+				[179827.397260274, 1, 0, ""],
+				[179977.397260274, 0, 0, ""],
+				[180127.397260274, 1, 0, ""],
+				[180202.397260274, 0, 0, ""],
+				[180277.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": true,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[180427.397260274, 3, 0, ""],
+				[180577.397260274, 1, 0, ""],
+				[180652.397260274, 0, 0, ""],
+				[180727.397260274, 3, 0, ""],
+				[180877.397260274, 1, 0, ""],
+				[180952.397260274, 2, 0, ""],
+				[181027.397260274, 0, 0, ""],
+				[181177.397260274, 2, 0, ""],
+				[181327.397260274, 3, 0, ""],
+				[181477.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[181627.397260274, 3, 0, ""],
+				[181777.397260274, 2, 0, ""],
+				[181852.397260274, 1, 0, ""],
+				[181927.397260274, 0, 0, ""],
+				[182002.397260274, 1, 0, ""],
+				[182077.397260274, 3, 0, ""],
+				[182227.397260274, 2, 0, ""],
+				[182377.397260274, 1, 0, ""],
+				[182527.397260274, 6, 0, ""],
+				[182677.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[182827.397260274, 5, 0],
+				[182827.397260274, 3, 1275, ""],
+				[182902.397260274, 6, 0],
+				[182977.397260274, 5, 0],
+				[183052.397260274, 7, 0, ""],
+				[183127.397260274, 4, 0, ""],
+				[183277.397260274, 5, 0, ""],
+				[183352.397260274, 6, 0, ""],
+				[183427.397260274, 4, 0, ""],
+				[183502.397260274, 5, 0, ""],
+				[183577.397260274, 7, 0, ""],
+				[183727.397260274, 6, 0, ""],
+				[183877.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[184027.397260274, 6, 0, ""],
+				[184177.397260274, 7, 0, ""],
+				[184327.397260274, 5, 0, ""],
+				[184477.397260274, 4, 0, ""],
+				[184627.397260274, 6, 0, ""],
+				[184702.397260274, 5, 0, ""],
+				[184777.397260274, 7, 0, ""],
+				[184852.397260274, 6, 0, ""],
+				[184927.397260274, 5, 0, ""],
+				[185002.397260274, 6, 0, ""],
+				[185077.397260274, 4, 225, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[185377.397260274, 6, 0, ""],
+				[185452.397260274, 7, 0, ""],
+				[185527.397260274, 6, 0, ""],
+				[185677.397260274, 4, 0, ""],
+				[185827.397260274, 5, 0, ""],
+				[185902.397260274, 7, 0, ""],
+				[185977.397260274, 6, 0, ""],
+				[186127.397260274, 4, 0, ""],
+				[186277.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[186427.397260274, 6, 0, ""],
+				[186502.397260274, 7, 0, ""],
+				[186577.397260274, 6, 0, ""],
+				[186652.397260274, 4, 0, ""],
+				[186727.397260274, 5, 0, ""],
+				[186802.397260274, 7, 0, ""],
+				[186877.397260274, 6, 0, ""],
+				[186952.397260274, 7, 0, ""],
+				[187027.397260274, 5, 0, ""],
+				[187102.397260274, 4, 0, ""],
+				[187177.397260274, 6, 0, ""],
+				[187252.397260274, 5, 0, ""],
+				[187327.397260274, 6, 0, ""],
+				[187402.397260274, 7, 0, ""],
+				[187477.397260274, 5, 0, ""],
+				[187552.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[187627.397260274, 6, 0, ""],
+				[187627.397260274, 1, 375, ""],
+				[187702.397260274, 5, 0, ""],
+				[187777.397260274, 7, 0, ""],
+				[187852.397260274, 6, 0, ""],
+				[187927.397260274, 5, 0, ""],
+				[188077.397260274, 2, 375, ""],
+				[188077.397260274, 4, 0, ""],
+				[188152.397260274, 5, 0, ""],
+				[188227.397260274, 6, 0, ""],
+				[188302.397260274, 5, 0, ""],
+				[188377.397260274, 7, 0, ""],
+				[188527.397260274, 0, 375, ""],
+				[188527.397260274, 6, 0, ""],
+				[188677.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[188827.397260274, 6, 0, ""],
+				[188977.397260274, 7, 0, ""],
+				[188977.397260274, 1, 375, ""],
+				[189127.397260274, 4, 0, ""],
+				[189277.397260274, 5, 0, ""],
+				[189427.397260274, 2, 375, ""],
+				[189427.397260274, 6, 0, ""],
+				[189502.397260274, 5, 0, ""],
+				[189577.397260274, 4, 0, ""],
+				[189652.397260274, 5, 0, ""],
+				[189727.397260274, 7, 0, ""],
+				[189802.397260274, 6, 0, ""],
+				[189877.397260274, 3, 375, ""],
+				[189877.397260274, 7, 0, ""],
+				[189952.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[190027.397260274, 4, 0, ""],
+				[190177.397260274, 6, 0, ""],
+				[190252.397260274, 5, 0, ""],
+				[190327.397260274, 7, 0, ""],
+				[190327.397260274, 2, 375, ""],
+				[190477.397260274, 5, 0, ""],
+				[190627.397260274, 4, 0, ""],
+				[190702.397260274, 5, 0, ""],
+				[190777.397260274, 7, 0, ""],
+				[190777.397260274, 0, 375, ""],
+				[190927.397260274, 6, 0, ""],
+				[191077.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[191227.397260274, 3, 225, ""],
+				[191227.397260274, 5, 0, ""],
+				[191302.397260274, 6, 0, ""],
+				[191377.397260274, 4, 0, ""],
+				[191527.397260274, 1, 225, ""],
+				[191527.397260274, 5, 0, ""],
+				[191677.397260274, 6, 0, ""],
+				[191752.397260274, 7, 0, ""],
+				[191827.397260274, 0, 225, ""],
+				[191827.397260274, 6, 0, ""],
+				[191902.397260274, 5, 0, ""],
+				[191977.397260274, 4, 0, ""],
+				[192052.397260274, 6, 0, ""],
+				[192127.397260274, 1, 225, ""],
+				[192127.397260274, 5, 0, ""],
+				[192202.397260274, 6, 0, ""],
+				[192277.397260274, 7, 0, ""],
+				[192352.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[192427.397260274, 2, 0, ""],
+				[192427.397260274, 5, 375, ""],
+				[192502.397260274, 1, 0, ""],
+				[192577.397260274, 2, 0, ""],
+				[192652.397260274, 3, 0, ""],
+				[192727.397260274, 0, 0, ""],
+				[192877.397260274, 1, 0, ""],
+				[192877.397260274, 6, 0, ""],
+				[192952.397260274, 2, 0, ""],
+				[193027.397260274, 0, 0, ""],
+				[193027.397260274, 6, 0, ""],
+				[193102.397260274, 1, 0, ""],
+				[193177.397260274, 3, 0, ""],
+				[193177.397260274, 6, 0, ""],
+				[193327.397260274, 5, 675, ""],
+				[193327.397260274, 2, 0, ""],
+				[193477.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[193627.397260274, 2, 0, ""],
+				[193777.397260274, 3, 0, ""],
+				[193927.397260274, 1, 0, ""],
+				[194077.397260274, 0, 0, ""],
+				[194227.397260274, 2, 0, ""],
+				[194302.397260274, 1, 0, ""],
+				[194377.397260274, 3, 0, ""],
+				[194452.397260274, 2, 0, ""],
+				[194527.397260274, 1, 0, ""],
+				[194602.397260274, 2, 0, ""],
+				[194677.397260274, 0, 225, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[194977.397260274, 2, 0, ""],
+				[195052.397260274, 3, 0, ""],
+				[195127.397260274, 2, 0, ""],
+				[195277.397260274, 0, 0, ""],
+				[195427.397260274, 1, 0, ""],
+				[195502.397260274, 3, 0, ""],
+				[195577.397260274, 2, 0, ""],
+				[195727.397260274, 0, 0, ""],
+				[195877.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[196027.397260274, 2, 0, ""],
+				[196102.397260274, 3, 0, ""],
+				[196177.397260274, 2, 0, ""],
+				[196252.397260274, 0, 0, ""],
+				[196327.397260274, 1, 0, ""],
+				[196402.397260274, 3, 0, ""],
+				[196477.397260274, 2, 0, ""],
+				[196552.397260274, 3, 0, ""],
+				[196627.397260274, 1, 0, ""],
+				[196702.397260274, 0, 0, ""],
+				[196777.397260274, 2, 0, ""],
+				[196852.397260274, 1, 0, ""],
+				[196927.397260274, 2, 0, ""],
+				[197002.397260274, 3, 0, ""],
+				[197077.397260274, 1, 0, ""],
+				[197152.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[197227.397260274, 2, 0, ""],
+				[197227.397260274, 5, 375, ""],
+				[197302.397260274, 1, 0, ""],
+				[197377.397260274, 3, 0, ""],
+				[197452.397260274, 2, 0, ""],
+				[197527.397260274, 1, 0, ""],
+				[197677.397260274, 6, 375, ""],
+				[197677.397260274, 0, 0, ""],
+				[197752.397260274, 1, 0, ""],
+				[197827.397260274, 2, 0, ""],
+				[197902.397260274, 1, 0, ""],
+				[197977.397260274, 3, 0, ""],
+				[198127.397260274, 4, 375, ""],
+				[198127.397260274, 2, 0, ""],
+				[198277.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[198427.397260274, 2, 0, ""],
+				[198577.397260274, 3, 0, ""],
+				[198577.397260274, 5, 375, ""],
+				[198727.397260274, 0, 0, ""],
+				[198877.397260274, 1, 0, ""],
+				[199027.397260274, 2, 0, ""],
+				[199027.397260274, 4, 375, ""],
+				[199102.397260274, 1, 0, ""],
+				[199177.397260274, 0, 0, ""],
+				[199252.397260274, 1, 0, ""],
+				[199327.397260274, 3, 0, ""],
+				[199402.397260274, 2, 0, ""],
+				[199477.397260274, 3, 0, ""],
+				[199477.397260274, 6, 375, ""],
+				[199552.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[199627.397260274, 0, 0, ""],
+				[199777.397260274, 2, 0, ""],
+				[199852.397260274, 1, 0, ""],
+				[199927.397260274, 3, 0, ""],
+				[199927.397260274, 7, 375, ""],
+				[200077.397260274, 1, 0, ""],
+				[200227.397260274, 0, 0, ""],
+				[200302.397260274, 1, 0, ""],
+				[200377.397260274, 3, 0, ""],
+				[200377.397260274, 5, 375, ""],
+				[200527.397260274, 2, 0, ""],
+				[200677.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[200827.397260274, 1, 0, ""],
+				[200827.397260274, 6, 187.5, ""],
+				[200902.397260274, 2, 0, ""],
+				[200977.397260274, 0, 0, ""],
+				[201127.397260274, 5, 225, ""],
+				[201127.397260274, 1, 0, ""],
+				[201277.397260274, 2, 0, ""],
+				[201352.397260274, 3, 0, ""],
+				[201427.397260274, 2, 0, ""],
+				[201427.397260274, 6, 187.5, ""],
+				[201502.397260274, 1, 0, ""],
+				[201577.397260274, 0, 0, ""],
+				[201652.397260274, 2, 0, ""],
+				[201727.397260274, 1, 0, ""],
+				[201727.397260274, 4, 187.5, ""],
+				[201802.397260274, 2, 0, ""],
+				[201877.397260274, 3, 0, ""],
+				[201952.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[202027.397260274, 6, 0, ""],
+				[202027.397260274, 2, 225, ""],
+				[202327.397260274, 5, 0, ""],
+				[202327.397260274, 3, 0, ""],
+				[202402.397260274, 4, 0, ""],
+				[202477.397260274, 3, 0, ""],
+				[202477.397260274, 6, 0, ""],
+				[202552.397260274, 5, 0, ""],
+				[202627.397260274, 1, 525, ""],
+				[202627.397260274, 4, 0, ""],
+				[202777.397260274, 6, 0, ""],
+				[202927.397260274, 7, 0, ""],
+				[203077.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[203227.397260274, 7, 0, ""],
+				[203302.397260274, 5, 0, ""],
+				[203377.397260274, 6, 0, ""],
+				[203452.397260274, 5, 0, ""],
+				[203527.397260274, 4, 0, ""],
+				[203677.397260274, 7, 0, ""],
+				[203714.897260274, 6, 0, ""],
+				[203752.397260274, 5, 0, ""],
+				[203789.897260274, 4, 0, ""],
+				[203827.397260274, 5, 0, ""],
+				[203977.397260274, 6, 0, ""],
+				[204052.397260274, 7, 0, ""],
+				[204127.397260274, 4, 0, ""],
+				[204277.397260274, 5, 0, ""],
+				[204352.397260274, 4, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[204427.397260274, 7, 0, ""],
+				[204502.397260274, 6, 0, ""],
+				[204577.397260274, 5, 0, ""],
+				[204652.397260274, 6, 0, ""],
+				[204727.397260274, 4, 0, ""],
+				[204877.397260274, 5, 0, ""],
+				[205027.397260274, 6, 0, ""],
+				[205102.397260274, 7, 0, ""],
+				[205177.397260274, 5, 0, ""],
+				[205252.397260274, 6, 0, ""],
+				[205327.397260274, 4, 0, ""],
+				[205402.397260274, 5, 0, ""],
+				[205477.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"changeBPM": false,
+			"noteStyle": "",
+			"bpm": 138
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[205627.397260274, 7, 0, ""],
+				[205777.397260274, 5, 0, ""],
+				[205852.397260274, 6, 0, ""],
+				[205927.397260274, 4, 0, ""],
+				[206002.397260274, 6, 0, ""],
+				[206077.397260274, 7, 0, ""],
+				[206152.397260274, 5, 0, ""],
+				[206227.397260274, 6, 0, ""],
+				[206377.397260274, 5, 0, ""],
+				[206452.397260274, 4, 0, ""],
+				[206527.397260274, 6, 0, ""],
+				[206677.397260274, 5, 0, ""],
+				[206752.397260274, 7, 0, ""]
+			],
+			"gfSection": false,
+			"changeBPM": false,
+			"noteStyle": "",
+			"bpm": 138
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[206827.397260274, 5, 1200],
+				[207127.397260274, 1, 0, ""],
+				[207202.397260274, 0, 0, ""],
+				[207277.397260274, 2, 0, ""],
+				[207352.397260274, 1, 0, ""],
+				[207427.397260274, 0, 0, ""],
+				[207577.397260274, 2, 0, ""],
+				[207727.397260274, 3, 0, ""],
+				[207877.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"changeBPM": false,
+			"noteStyle": "",
+			"bpm": 138
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[208027.397260274, 3, 0, ""],
+				[208102.397260274, 1, 0, ""],
+				[208177.397260274, 2, 0, ""],
+				[208252.397260274, 1, 0, ""],
+				[208327.397260274, 0, 0, ""],
+				[208477.397260274, 3, 0, ""],
+				[208514.897260274, 2, 0, ""],
+				[208552.397260274, 1, 0, ""],
+				[208589.897260274, 0, 0, ""],
+				[208627.397260274, 1, 0, ""],
+				[208777.397260274, 2, 0, ""],
+				[208852.397260274, 3, 0, ""],
+				[208927.397260274, 0, 0, ""],
+				[209077.397260274, 1, 0, ""],
+				[209152.397260274, 0, 0, ""]
+			],
+			"gfSection": false,
+			"changeBPM": false,
+			"noteStyle": "",
+			"bpm": 138
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[209227.397260274, 3, 0, ""],
+				[209302.397260274, 2, 0, ""],
+				[209377.397260274, 1, 0, ""],
+				[209452.397260274, 2, 0, ""],
+				[209527.397260274, 0, 0, ""],
+				[209677.397260274, 1, 0, ""],
+				[209827.397260274, 2, 0, ""],
+				[209902.397260274, 3, 0, ""],
+				[209977.397260274, 1, 0, ""],
+				[210052.397260274, 2, 0, ""],
+				[210127.397260274, 0, 0, ""],
+				[210202.397260274, 1, 0, ""],
+				[210277.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"changeBPM": false,
+			"noteStyle": "",
+			"bpm": 138
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[210427.397260274, 3, 0, ""],
+				[210577.397260274, 1, 0, ""],
+				[210652.397260274, 2, 0, ""],
+				[210727.397260274, 0, 0, ""],
+				[210802.397260274, 2, 0, ""],
+				[210877.397260274, 3, 0, ""],
+				[210952.397260274, 1, 0, ""],
+				[211027.397260274, 2, 0, ""],
+				[211177.397260274, 1, 0, ""],
+				[211252.397260274, 0, 0, ""],
+				[211327.397260274, 2, 0, ""],
+				[211477.397260274, 1, 0, ""],
+				[211552.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"changeBPM": false,
+			"noteStyle": "",
+			"bpm": 138
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[211627.397260274, 3, 225, ""],
+				[211627.397260274, 4, 225, ""],
+				[211627.397260274, 1, 0, ""],
+				[211927.397260274, 2, 0, ""],
+				[211927.397260274, 7, 187.5, ""],
+				[212002.397260274, 0, 0, ""],
+				[212077.397260274, 1, 0, ""],
+				[212152.397260274, 0, 0, ""],
+				[212227.397260274, 2, 0, ""],
+				[212227.397260274, 6, 187.5, ""],
+				[212302.397260274, 1, 0, ""],
+				[212377.397260274, 3, 0, ""],
+				[212452.397260274, 2, 0, ""],
+				[212527.397260274, 1, 0, ""],
+				[212527.397260274, 7, 187.5, ""],
+				[212602.397260274, 2, 0, ""],
+				[212677.397260274, 0, 0, ""],
+				[212752.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[212827.397260274, 3, 225, ""],
+				[212827.397260274, 2, 0, ""],
+				[212827.397260274, 5, 0, ""],
+				[212977.397260274, 5, 0, ""],
+				[213127.397260274, 2, 0, ""],
+				[213127.397260274, 4, 0, ""],
+				[213202.397260274, 1, 0, ""],
+				[213277.397260274, 0, 0, ""],
+				[213277.397260274, 4, 0, ""],
+				[213352.397260274, 1, 0, ""],
+				[213427.397260274, 3, 0, ""],
+				[213427.397260274, 6, 150, ""],
+				[213502.397260274, 2, 0, ""],
+				[213577.397260274, 3, 0, ""],
+				[213652.397260274, 1, 0, ""],
+				[213727.397260274, 0, 0, ""],
+				[213727.397260274, 6, 150, ""],
+				[213802.397260274, 1, 0, ""],
+				[213877.397260274, 3, 0, ""],
+				[213952.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[214027.397260274, 0, 225, ""],
+				[214027.397260274, 1, 0, ""],
+				[214027.397260274, 4, 0, ""],
+				[214177.397260274, 4, 0, ""],
+				[214327.397260274, 2, 0, ""],
+				[214327.397260274, 7, 0, ""],
+				[214402.397260274, 3, 0, ""],
+				[214477.397260274, 1, 0, ""],
+				[214477.397260274, 7, 0, ""],
+				[214552.397260274, 2, 0, ""],
+				[214627.397260274, 0, 0, ""],
+				[214627.397260274, 6, 150, ""],
+				[214702.397260274, 1, 0, ""],
+				[214777.397260274, 3, 0, ""],
+				[214852.397260274, 2, 0, ""],
+				[214927.397260274, 0, 0, ""],
+				[214927.397260274, 6, 150, ""],
+				[215002.397260274, 1, 0, ""],
+				[215077.397260274, 2, 0, ""],
+				[215152.397260274, 1, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[215227.397260274, 3, 225, ""],
+				[215227.397260274, 2, 0, ""],
+				[215227.397260274, 7, 150, ""],
+				[215527.397260274, 1, 0, ""],
+				[215527.397260274, 7, 150, ""],
+				[215602.397260274, 0, 0, ""],
+				[215677.397260274, 2, 0, ""],
+				[215752.397260274, 1, 0, ""],
+				[215827.397260274, 2, 0, ""],
+				[215827.397260274, 6, 150, ""],
+				[215902.397260274, 3, 0, ""],
+				[215977.397260274, 1, 0, ""],
+				[216052.397260274, 2, 0, ""],
+				[216127.397260274, 0, 0, ""],
+				[216127.397260274, 4, 187.5, ""],
+				[216202.397260274, 1, 0, ""],
+				[216277.397260274, 3, 0, ""],
+				[216352.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"noteStyle": "",
+			"bpm": 138,
+			"changeBPM": false
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[216427.397260274, 0, 225, ""],
+				[216427.397260274, 6, 187.5, "Markov Note"],
+				[216427.397260274, 7, 0, ""],
+				[216727.397260274, 1, 225, ""],
+				[216727.397260274, 5, 0, ""],
+				[216802.397260274, 4, 0, ""],
+				[216877.397260274, 5, 0, ""],
+				[216952.397260274, 4, 0, ""],
+				[217027.397260274, 6, 0, ""],
+				[217027.397260274, 3, 225, ""],
+				[217102.397260274, 5, 0, ""],
+				[217177.397260274, 7, 0, ""],
+				[217252.397260274, 6, 0, ""],
+				[217327.397260274, 5, 0, ""],
+				[217327.397260274, 1, 225, ""],
+				[217402.397260274, 6, 0, ""],
+				[217477.397260274, 4, 0, ""],
+				[217552.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 138,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[217627.397260274, 7, 225, "Markov Note"],
+				[217627.397260274, 2, 0, ""],
+				[217627.397260274, 6, 0, ""],
+				[217777.397260274, 2, 0, ""],
+				[217927.397260274, 3, 0, ""],
+				[217927.397260274, 6, 0, ""],
+				[218002.397260274, 5, 0, ""],
+				[218077.397260274, 4, 0, ""],
+				[218077.397260274, 1, 0, ""],
+				[218152.397260274, 5, 0, ""],
+				[218227.397260274, 7, 0, ""],
+				[218227.397260274, 0, 150, ""],
+				[218302.397260274, 6, 0, ""],
+				[218377.397260274, 7, 0, ""],
+				[218452.397260274, 5, 0, ""],
+				[218527.397260274, 4, 0, ""],
+				[218527.397260274, 0, 150, ""],
+				[218602.397260274, 5, 0, ""],
+				[218677.397260274, 7, 0, ""],
+				[218752.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[218827.397260274, 2, 0, ""],
+				[218827.397260274, 5, 187.5, "Markov Note"],
+				[218827.397260274, 6, 0, ""],
+				[218977.397260274, 3, 0, ""],
+				[219127.397260274, 6, 0, ""],
+				[219127.397260274, 1, 0, ""],
+				[219202.397260274, 7, 0, ""],
+				[219277.397260274, 5, 0, ""],
+				[219277.397260274, 1, 0, ""],
+				[219352.397260274, 6, 0, ""],
+				[219427.397260274, 4, 0, ""],
+				[219427.397260274, 2, 150, ""],
+				[219502.397260274, 5, 0, ""],
+				[219577.397260274, 7, 0, ""],
+				[219652.397260274, 6, 0, ""],
+				[219727.397260274, 4, 0, ""],
+				[219727.397260274, 2, 150, ""],
+				[219802.397260274, 5, 0, ""],
+				[219877.397260274, 6, 0, ""],
+				[219952.397260274, 5, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[220027.397260274, 4, 187.5, "Markov Note"],
+				[220027.397260274, 6, 0, ""],
+				[220027.397260274, 0, 150, ""],
+				[220327.397260274, 0, 150, ""],
+				[220327.397260274, 7, 0, ""],
+				[220402.397260274, 4, 0, ""],
+				[220477.397260274, 6, 0, ""],
+				[220552.397260274, 5, 0, ""],
+				[220627.397260274, 6, 0, ""],
+				[220627.397260274, 2, 150, ""],
+				[220702.397260274, 7, 0, ""],
+				[220777.397260274, 5, 0, ""],
+				[220852.397260274, 6, 0, ""],
+				[220927.397260274, 4, 0, ""],
+				[220927.397260274, 1, 225, ""],
+				[221002.397260274, 5, 0, ""],
+				[221077.397260274, 7, 0, ""],
+				[221152.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[221227.397260274, 5, 225, ""],
+				[221227.397260274, 1, 0, ""],
+				[221302.397260274, 2, 0, ""],
+				[221377.397260274, 0, 0, ""],
+				[221452.397260274, 2, 0, ""],
+				[221527.397260274, 1, 0, ""],
+				[221527.397260274, 7, 187.5, ""],
+				[221602.397260274, 2, 0, ""],
+				[221677.397260274, 3, 0, ""],
+				[221752.397260274, 1, 0, ""],
+				[221827.397260274, 0, 0, ""],
+				[221827.397260274, 4, 187.5],
+				[221902.397260274, 2, 0, ""],
+				[221977.397260274, 1, 0, ""],
+				[222052.397260274, 3, 0, ""],
+				[222127.397260274, 7, 225, ""],
+				[222127.397260274, 2, 0, ""],
+				[222202.397260274, 0, 0, ""],
+				[222277.397260274, 1, 0, ""],
+				[222352.397260274, 2, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[222427.397260274, 1, 225, ""],
+				[222427.397260274, 5, 0, ""],
+				[222502.397260274, 6, 0, ""],
+				[222577.397260274, 4, 0, ""],
+				[222652.397260274, 6, 0, ""],
+				[222727.397260274, 0, 225, ""],
+				[222727.397260274, 5, 0, ""],
+				[222802.397260274, 6, 0, ""],
+				[222877.397260274, 7, 0, ""],
+				[222952.397260274, 5, 0, ""],
+				[223027.397260274, 2, 225, ""],
+				[223027.397260274, 4, 0, ""],
+				[223102.397260274, 6, 0, ""],
+				[223177.397260274, 5, 0, ""],
+				[223252.397260274, 7, 0, ""],
+				[223327.397260274, 3, 225, ""],
+				[223327.397260274, 6, 0, ""],
+				[223402.397260274, 4, 0, ""],
+				[223477.397260274, 5, 0, ""],
+				[223552.397260274, 6, 0, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[224827.397260274, 3, 525, ""],
+				[224827.397260274, 6, 525, ""],
+				[225427.397260274, 2, 225, ""],
+				[225427.397260274, 7, 187.5, ""],
+				[225727.397260274, 0, 225, ""],
+				[225727.397260274, 4, 187.5, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[226027.397260274, 2, 375, ""],
+				[226027.397260274, 7, 375, ""],
+				[226477.397260274, 5, 375, ""],
+				[226477.397260274, 1, 375, ""],
+				[226927.397260274, 3, 225, ""],
+				[226927.397260274, 4, 187.5, ""]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [
+				[227227.397260274, 2, 1125, ""],
+				[227227.397260274, 6, 1125, "No Animation"]
+			],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		},
+		{
+			"sectionBeats": 4,
+			"altAnim": false,
+			"mustHitSection": false,
+			"typeOfSection": 0,
+			"sectionNotes": [],
+			"gfSection": false,
+			"bpm": 146,
+			"changeBPM": false,
+			"noteStyle": ""
+		}
+	],
+	"gfVersion": "blant-speaker",
+	"song": "Crimson-Manuscript",
+	"stage": "doki-clubroom-ddto-evil-closet",
+	"needsVoices": true,
+	"validScore": true,
+	"format": "psych_v1_convert",
+	"noteStyle": "ddlc/ddto",
+	"speed": 2.5,
+	"bpm": 146
+}

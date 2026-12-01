@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-21,
+				-6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left",
+			"playerOffsets": [
+				69,
+				-106
+			]
+		},
+		{
+			"offsets": [
+				230,
+				-122
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down",
+			"playerOffsets": [
+				230,
+				-122
+			]
+		},
+		{
+			"offsets": [
+				11,
+				-26
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up",
+			"playerOffsets": [
+				-19,
+				-26
+			]
+		},
+		{
+			"offsets": [
+				45,
+				-103
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right",
+			"playerOffsets": [
+				-25,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/shadow_dean",
+	"position": [
+		-60,
+		60
+	],
+	"player_camera_position": [
+		0,
+		-50
+	],
+	"playerposition": [
+		-60,
+		60
+	],
+	"healthicon": "shadow-dean",
+	"flip_x": false,
+	"healthbar_colors": [
+		88,
+		85,
+		87
+	],
+	"camera_position": [
+		0,
+		-50
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

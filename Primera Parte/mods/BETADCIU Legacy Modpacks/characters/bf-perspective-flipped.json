@@ -1,0 +1,180 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				40,
+				126
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				40,
+				126
+			],
+			"indices": [],
+			"name": "Sing_Down"
+		},
+		{
+			"offsets": [
+				-60,
+				198
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-60,
+				198
+			],
+			"indices": [],
+			"name": "Sing_Up"
+		},
+		{
+			"offsets": [
+				-9,
+				155
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-9,
+				155
+			],
+			"indices": [],
+			"name": "Sing_Right"
+		},
+		{
+			"offsets": [
+				98,
+				220
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"playerOffsets": [
+				98,
+				220
+			],
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				65,
+				142
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"playerOffsets": [
+				65,
+				142
+			],
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				-65,
+				298
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"playerOffsets": [
+				-65,
+				298
+			],
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				15,
+				140
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				15,
+				140
+			],
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"offsets": [
+				-17,
+				253
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"playerOffsets": [
+				-17,
+				253
+			],
+			"indices": [],
+			"name": "Right_Miss"
+		},
+		{
+			"offsets": [
+				73,
+				128
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				73,
+				128
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "Sing_Left_Flip"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BFPhase3_Perspective_Flipped",
+	"position": [
+		0,
+		420
+	],
+	"playerposition": [
+		0,
+		420
+	],
+	"healthicon": "bf",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		250,
+		-240
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1.1
+}

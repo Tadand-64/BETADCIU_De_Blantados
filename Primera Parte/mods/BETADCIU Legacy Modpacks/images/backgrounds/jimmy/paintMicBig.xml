@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="paintMicBig.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="microphone Paintbrush0000" x="0" y="0" width="301" height="341" pivotX="73.7" pivotY="74.1" frameX="-1" frameY="0" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush0001" x="306" y="0" width="302" height="348" frameX="0" frameY="-9" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush0002" x="613" y="0" width="302" height="304" frameX="0" frameY="-4" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush0003" x="920" y="0" width="296" height="296" frameX="-6" frameY="-12" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush gray0000" x="0" y="353" width="301" height="341" pivotX="73.7" pivotY="74.1" frameX="-1" frameY="0" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush gray0001" x="306" y="353" width="302" height="348" frameX="0" frameY="-9" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush gray0002" x="613" y="353" width="302" height="304" frameX="0" frameY="-4" frameWidth="302" frameHeight="357"/>
+	<SubTexture name="microphone Paintbrush gray0003" x="920" y="353" width="296" height="296" frameX="-6" frameY="-12" frameWidth="302" frameHeight="357"/>
+</TextureAtlas>

@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EggmanPixelBackSprites.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EggmanDown0000" x="0" y="0" width="37" height="49" pivotX="18" pivotY="26" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanDown0001" x="0" y="0" width="37" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanDown0002" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0003" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0004" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0005" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0006" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0007" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0008" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0009" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0010" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanDown0011" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0000" x="42" y="0" width="38" height="49" pivotX="-621" pivotY="-335" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0001" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0002" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0003" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0004" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0005" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0006" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0007" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0008" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0009" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0010" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0011" x="42" y="0" width="38" height="49" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanIdle0012" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0013" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0014" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0015" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0016" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0017" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0018" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0019" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0020" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0021" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0022" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanIdle0023" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanLeft0000" x="0" y="56" width="37" height="51" pivotX="19" pivotY="26" frameX="0" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0001" x="0" y="56" width="37" height="51" frameX="0" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0002" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0003" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0004" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0005" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0006" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0007" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0008" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0009" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0010" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanLeft0011" x="85" y="0" width="38" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanRight0000" x="42" y="56" width="37" height="51" pivotX="18" pivotY="26" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanRight0001" x="42" y="56" width="37" height="51" frameX="-1" frameY="0" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanRight0002" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0003" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0004" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0005" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0006" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0007" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0008" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0009" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0010" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanRight0011" x="85" y="0" width="38" height="51"/>
+	<SubTexture name="EggmanUp0000" x="84" y="56" width="38" height="53" pivotX="18" pivotY="28"/>
+	<SubTexture name="EggmanUp0001" x="84" y="56" width="38" height="53"/>
+	<SubTexture name="EggmanUp0002" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0003" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0004" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0005" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0006" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0007" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0008" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0009" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0010" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+	<SubTexture name="EggmanUp0011" x="85" y="0" width="38" height="51" frameX="0" frameY="-2" frameWidth="38" frameHeight="51"/>
+</TextureAtlas>

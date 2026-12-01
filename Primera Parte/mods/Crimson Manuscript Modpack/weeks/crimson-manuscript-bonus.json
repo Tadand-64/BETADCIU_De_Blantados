@@ -1,0 +1,26 @@
+{
+    "songs": [
+        [
+            "Crimson-Manuscript",
+            "yuri-ddto-closet",
+            [
+                255,
+                0,
+                30
+            ]
+        ]
+    ],
+    "hideFreeplay": false,
+    "weekBackground": "bruh",
+    "difficulties": "Hard",
+    "weekCharacters": [
+        "",
+        "bf",
+        ""
+    ],
+    "storyName": "Crimson Manuscript Bonus",
+    "weekName": "Crimson Manuscript Bonus",
+    "hideStoryMode": false,
+    "weekBefore": "tutorial",
+    "startUnlocked": true
+}

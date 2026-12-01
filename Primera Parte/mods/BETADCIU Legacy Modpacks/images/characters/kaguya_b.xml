@@ -1,0 +1,113 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="kaguya_b.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="KAGUYA_MISSdown0000" x="0" y="0" width="321" height="624" pivotX="33.8" pivotY="-3.8"/>
+	<SubTexture name="KAGUYA_MISSdown0001" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0002" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0003" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0004" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0005" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0006" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0007" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0008" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0009" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0010" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSdown0011" x="0" y="0" width="321" height="624"/>
+	<SubTexture name="KAGUYA_MISSleft0000" x="326" y="0" width="321" height="632" pivotX="38.55" pivotY="5.85"/>
+	<SubTexture name="KAGUYA_MISSleft0001" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0002" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0003" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0004" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0005" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0006" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0007" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0008" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0009" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0010" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSleft0011" x="326" y="0" width="321" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0000" x="652" y="0" width="343" height="632" pivotX="39.7" pivotY="5.6"/>
+	<SubTexture name="KAGUYA_MISSright0001" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0002" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0003" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0004" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0005" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0006" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0007" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0008" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0009" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0010" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSright0011" x="652" y="0" width="343" height="632"/>
+	<SubTexture name="KAGUYA_MISSup0000" x="1000" y="0" width="345" height="652" pivotX="30.85" pivotY="24.95"/>
+	<SubTexture name="KAGUYA_MISSup0001" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0002" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0003" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0004" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0005" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0006" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0007" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0008" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0009" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0010" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_MISSup0011" x="1000" y="0" width="345" height="652"/>
+	<SubTexture name="KAGUYA_down0000" x="1350" y="0" width="325" height="614" pivotX="39.5" pivotY="-3.8" frameX="0" frameY="-10" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0001" x="1350" y="0" width="325" height="614" frameX="0" frameY="-10" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0002" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0003" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0004" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0005" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0006" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0007" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0008" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0009" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0010" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_down0011" x="1680" y="0" width="321" height="624" frameX="-6" frameY="0" frameWidth="327" frameHeight="624"/>
+	<SubTexture name="KAGUYA_idle0000" x="0" y="657" width="319" height="627" pivotX="32.8" pivotY="2.85" frameX="-1" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0001" x="0" y="657" width="319" height="627" frameX="-1" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0002" x="324" y="657" width="321" height="628" frameX="0" frameY="-1" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0003" x="324" y="657" width="321" height="628" frameX="0" frameY="-1" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0004" x="650" y="657" width="319" height="629" frameX="-1" frameY="0" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0005" x="650" y="657" width="319" height="629" frameX="-1" frameY="0" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0006" x="974" y="657" width="317" height="627" frameX="-2" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0007" x="974" y="657" width="317" height="627" frameX="-2" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0008" x="1296" y="657" width="316" height="627" frameX="-2" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0009" x="1296" y="657" width="316" height="627" frameX="-2" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0010" x="1296" y="657" width="316" height="627" frameX="-2" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_idle0011" x="1296" y="657" width="316" height="627" frameX="-2" frameY="-2" frameWidth="321" frameHeight="629"/>
+	<SubTexture name="KAGUYA_left0000" x="1617" y="657" width="326" height="635" pivotX="41.4" pivotY="8.2"/>
+	<SubTexture name="KAGUYA_left0001" x="1617" y="657" width="326" height="635"/>
+	<SubTexture name="KAGUYA_left0002" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0003" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0004" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0005" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0006" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0007" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0008" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0009" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0010" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_left0011" x="0" y="1297" width="321" height="632" frameX="-3" frameY="-3" frameWidth="326" frameHeight="635"/>
+	<SubTexture name="KAGUYA_right0000" x="326" y="1297" width="353" height="636" pivotX="45.1" pivotY="9.3"/>
+	<SubTexture name="KAGUYA_right0001" x="326" y="1297" width="353" height="636"/>
+	<SubTexture name="KAGUYA_right0002" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0003" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0004" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0005" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0006" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0007" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0008" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0009" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0010" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_right0011" x="684" y="1297" width="343" height="632" frameX="-6" frameY="-4" frameWidth="353" frameHeight="636"/>
+	<SubTexture name="KAGUYA_up0000" x="1032" y="1297" width="343" height="658" pivotX="30.85" pivotY="30.8" frameX="-1" frameY="0" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0001" x="1032" y="1297" width="343" height="658" frameX="-1" frameY="0" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0002" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0003" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0004" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0005" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0006" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0007" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0008" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0009" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0010" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+	<SubTexture name="KAGUYA_up0011" x="1380" y="1297" width="345" height="652" frameX="0" frameY="-6" frameWidth="345" frameHeight="658"/>
+</TextureAtlas>

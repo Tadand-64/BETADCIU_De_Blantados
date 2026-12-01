@@ -1,0 +1,11 @@
+{
+	"directory": "",
+	"defaultZoom": 0.8,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/d-sides/", ""],
+	"countdownAssets": ["ui/d-sides/ready", "ui/d-sides/set", "ui/d-sides/go"],
+
+	"boyfriend": [1370, 490],
+	"girlfriend": [870, 460],
+	"opponent": [600, 490]
+}

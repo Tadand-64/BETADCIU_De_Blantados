@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				240,
+				-30
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": [],
+			"playerOffsets": [
+				160,
+				-160
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				70,
+				-200
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": [],
+			"playerOffsets": [
+				40,
+				-200
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				20
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": [],
+			"playerOffsets": [
+				-30,
+				20
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-160
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": [],
+			"playerOffsets": [
+				84,
+				-40
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/PS135",
+	"position": [
+		-50,
+		-310
+	],
+	"player_camera_position": [
+		50,
+		50
+	],
+	"playerposition": [
+		-80,
+		-310
+	],
+	"healthicon": "ps135",
+	"flip_x": false,
+	"healthbar_colors": [
+		26,
+		61,
+		7
+	],
+	"camera_position": [
+		50,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

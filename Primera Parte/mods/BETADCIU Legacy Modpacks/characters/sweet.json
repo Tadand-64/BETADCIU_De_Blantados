@@ -1,0 +1,244 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				84,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Sweet Left0",
+			"playerOffsets": [
+				84,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-77,
+				-23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Sweet Down0",
+			"playerOffsets": [
+				-77,
+				-23
+			]
+		},
+		{
+			"offsets": [
+				-77,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Sweet Up0",
+			"playerOffsets": [
+				-77,
+				9
+			]
+		},
+		{
+			"offsets": [
+				-82,
+				33
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Sweet Right0",
+			"playerOffsets": [
+				-82,
+				33
+			]
+		},
+		{
+			"offsets": [
+				66,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "Sweet Left MISS",
+			"playerOffsets": [
+				66,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				-102,
+				-31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "Sweet Down MISS",
+			"playerOffsets": [
+				-102,
+				-31
+			]
+		},
+		{
+			"offsets": [
+				-73,
+				10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "Sweet Up MISS",
+			"playerOffsets": [
+				-73,
+				10
+			]
+		},
+		{
+			"offsets": [
+				-80,
+				21
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "Sweet Right MISS",
+			"playerOffsets": [
+				-80,
+				21
+			]
+		},
+		{
+			"offsets": [
+				84,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "Sweet Left Baton",
+			"playerOffsets": [
+				84,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-77,
+				-23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "Sweet Down Baton",
+			"playerOffsets": [
+				-77,
+				-23
+			]
+		},
+		{
+			"offsets": [
+				-77,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "Sweet Up Baton",
+			"playerOffsets": [
+				-77,
+				9
+			]
+		},
+		{
+			"offsets": [
+				-92,
+				-14
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "Sweet Right Baton",
+			"playerOffsets": [
+				-92,
+				-14
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Sweet Idle0",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "Sweet Idle Baton",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sweet",
+	"position": [
+		90,
+		160
+	],
+	"player_camera_position": [
+		70,
+		0
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-70,
+		20
+	],
+	"healthicon": "sweet",
+	"flip_x": true,
+	"healthbar_colors": [
+		240,
+		196,
+		189
+	],
+	"camera_position": [
+		-60,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6,
+	"isPlayerChar": true,
+	"scale": 1
+}

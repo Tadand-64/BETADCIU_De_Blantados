@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				5,
+				30
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				30
+			],
+			"name": "Sing Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-140,
+				-22
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-35,
+				-2
+			],
+			"name": "Sing Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				-85
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				60,
+				-85
+			],
+			"name": "Sing Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				35,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				77,
+				-22
+			],
+			"name": "Sing Left",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Taeyai",
+	"position": [
+		-100,
+		-5
+	],
+	"player_camera_position": [
+		50,
+		100
+	],
+	"playerposition": [
+		20,
+		-5
+	],
+	"healthicon": "taeyai",
+	"flip_x": false,
+	"healthbar_colors": [
+		102,
+		102,
+		102
+	],
+	"camera_position": [
+		50,
+		100
+	],
+	"noteSkin": "taeyai",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 0.9
+}

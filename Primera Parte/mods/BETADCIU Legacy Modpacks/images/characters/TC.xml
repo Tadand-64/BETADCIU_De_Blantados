@@ -1,0 +1,55 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TC.png">
+	<!-- Created with Adobe Animate version 22.0.5.191 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TC Down0000" x="25" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0001" x="25" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0002" x="610" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0003" x="610" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0004" x="1195" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0005" x="1195" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0006" x="1195" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0007" x="1195" y="25" width="560" height="749"/>
+	<SubTexture name="TC Down0008" x="1195" y="25" width="560" height="749"/>
+	<SubTexture name="TC Idle0000" x="1780" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0001" x="1780" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0002" x="2238" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0003" x="2238" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0004" x="2696" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0005" x="2696" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0006" x="3154" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0007" x="3154" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0008" x="3612" y="25" width="433" height="784"/>
+	<SubTexture name="TC Idle0009" x="25" y="834" width="433" height="784"/>
+	<SubTexture name="TC Idle0010" x="25" y="834" width="433" height="784"/>
+	<SubTexture name="TC Idle0011" x="25" y="834" width="433" height="784"/>
+	<SubTexture name="TC Idle0012" x="25" y="834" width="433" height="784"/>
+	<SubTexture name="TC Idle0013" x="25" y="834" width="433" height="784"/>
+	<SubTexture name="TC Left0000" x="483" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0001" x="483" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0002" x="963" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0003" x="963" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0004" x="1443" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0005" x="1443" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0006" x="1443" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0007" x="1443" y="834" width="455" height="772"/>
+	<SubTexture name="TC Left0008" x="1443" y="834" width="455" height="772"/>
+	<SubTexture name="TC Right0000" x="1923" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0001" x="1923" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0002" x="2437" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0003" x="2437" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0004" x="2951" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0005" x="2951" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0006" x="2951" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0007" x="2951" y="834" width="489" height="773"/>
+	<SubTexture name="TC Right0008" x="2951" y="834" width="489" height="773"/>
+	<SubTexture name="TC Up0000" x="3465" y="834" width="543" height="792"/>
+	<SubTexture name="TC Up0001" x="3465" y="834" width="543" height="792"/>
+	<SubTexture name="TC Up0002" x="4065" y="34" width="543" height="792"/>
+	<SubTexture name="TC Up0003" x="4065" y="34" width="543" height="792"/>
+	<SubTexture name="TC Up0004" x="4065" y="834" width="543" height="792"/>
+	<SubTexture name="TC Up0005" x="4065" y="834" width="543" height="792"/>
+	<SubTexture name="TC Up0006" x="4065" y="834" width="543" height="792"/>
+	<SubTexture name="TC Up0007" x="4065" y="834" width="543" height="792"/>
+	<SubTexture name="TC Up0008" x="4065" y="834" width="543" height="792"/>
+</TextureAtlas>

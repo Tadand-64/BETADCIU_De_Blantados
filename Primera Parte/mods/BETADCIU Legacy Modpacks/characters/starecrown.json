@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				390,
+				450
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				513,
+				453
+			],
+			"name": "Sing Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-140,
+				30
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-14,
+				32
+			],
+			"name": "Sing Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				28,
+				-254
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				100,
+				-254
+			],
+			"name": "Sing Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				298,
+				35
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				349,
+				24
+			],
+			"name": "Sing Left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-1,
+				-1
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle-alt",
+			"loop": false,
+			"name": "HeWatchesYOU",
+			"playerOffsets": [
+				7,
+				-1
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/starecrown",
+	"position": [
+		-120,
+		-110
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		20,
+		-110
+	],
+	"healthicon": "starecrown",
+	"flip_x": false,
+	"healthbar_colors": [
+		145,
+		93,
+		183
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "starecrown",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

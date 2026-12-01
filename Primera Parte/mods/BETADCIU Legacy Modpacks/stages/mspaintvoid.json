@@ -1,0 +1,10 @@
+{
+	"directory": "",
+	"defaultZoom": 1,
+	"isPixelStage": false,
+	"ratingSkin":["ui/bw/flipped/", ""],
+
+	"boyfriend": [820, 500],
+	"girlfriend": [300, 360],
+	"opponent": [10, 500]
+}

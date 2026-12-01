@@ -1,0 +1,252 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-10,
+				-15
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "SarventeIdle",
+			"playerOffsets": [
+				-10,
+				-15
+			]
+		},
+		{
+			"offsets": [
+				-80,
+				45
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "SarventeUp",
+			"playerOffsets": [
+				10,
+				45
+			]
+		},
+		{
+			"offsets": [
+				40,
+				-83
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "SarventeDown",
+			"playerOffsets": [
+				110,
+				-83
+			]
+		},
+		{
+			"offsets": [
+				30,
+				-32
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "SarventeLeft",
+			"playerOffsets": [
+				30,
+				-7
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				-7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "SarventeRight",
+			"playerOffsets": [
+				-10,
+				-32
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				-15
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle-alt",
+			"loop": false,
+			"name": "SarvDarkIdle",
+			"playerOffsets": [
+				-10,
+				-15
+			]
+		},
+		{
+			"offsets": [
+				-90,
+				40
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-alt",
+			"loop": false,
+			"name": "SarvDarkUp2",
+			"playerOffsets": [
+				-30,
+				40
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-38
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT-alt",
+			"loop": false,
+			"name": "SarvDarkLeft2",
+			"playerOffsets": [
+				10,
+				-19
+			]
+		},
+		{
+			"offsets": [
+				-60,
+				-19
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT-alt",
+			"loop": false,
+			"name": "SarvDarkRight2",
+			"playerOffsets": [
+				0,
+				-38
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-96
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "SarvDarkDown2",
+			"playerOffsets": [
+				0,
+				-96
+			]
+		},
+		{
+			"offsets": [
+				-10,
+				-15
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle-alt2",
+			"loop": false,
+			"name": "SarvDarkIdle",
+			"playerOffsets": [
+				-10,
+				-15
+			]
+		},
+		{
+			"offsets": [
+				-80,
+				45
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP-alt2",
+			"loop": false,
+			"name": "SarvDarkUp0",
+			"playerOffsets": [
+				10,
+				45
+			]
+		},
+		{
+			"offsets": [
+				30,
+				-32
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT-alt2",
+			"loop": false,
+			"name": "SarvDarkLeft0",
+			"playerOffsets": [
+				30,
+				-7
+			]
+		},
+		{
+			"offsets": [
+				-20,
+				-7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT-alt2",
+			"loop": false,
+			"name": "SarvDarkRight0",
+			"playerOffsets": [
+				-10,
+				-32
+			]
+		},
+		{
+			"offsets": [
+				40,
+				-83
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt2",
+			"loop": false,
+			"name": "SarvDarkDown0",
+			"playerOffsets": [
+				110,
+				-83
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/sarvente_sheet",
+	"position": [
+		-85,
+		-25
+	],
+	"playerposition": [
+		-20,
+		-25
+	],
+	"healthicon": "sarvente",
+	"flip_x": false,
+	"healthbar_colors": [
+		246,
+		145,
+		197
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

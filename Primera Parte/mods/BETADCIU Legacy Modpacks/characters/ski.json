@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				71,
+				-7
+			],
+			"playerOffsets": [
+				85,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "ski left"
+		},
+		{
+			"offsets": [
+				15,
+				-115
+			],
+			"playerOffsets": [
+				25,
+				-115
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "ski down"
+		},
+		{
+			"offsets": [
+				5,
+				50
+			],
+			"playerOffsets": [
+				-15,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "ski up"
+		},
+		{
+			"offsets": [
+				15,
+				1
+			],
+			"playerOffsets": [
+				4,
+				-7
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "ski right"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "ski idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ski_assets",
+	"position": [
+		25,
+		290
+	],
+	"healthicon": "ski",
+	"flip_x": false,
+	"healthbar_colors": [
+		151,
+		104,
+		213
+	],
+	"camera_position": [
+		-50,
+		50
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

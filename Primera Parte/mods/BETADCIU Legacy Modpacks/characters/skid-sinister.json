@@ -1,0 +1,109 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				37,
+				-103
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "down",
+			"indices": [],
+			"playerOffsets": [
+				37,
+				-103
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				9,
+				1
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "right",
+			"indices": [],
+			"playerOffsets": [
+				9,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				136,
+				1
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "left",
+			"indices": [],
+			"playerOffsets": [
+				136,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				7,
+				54
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "up",
+			"indices": [],
+			"playerOffsets": [
+				7,
+				54
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/skid_sinister",
+	"position": [
+		100,
+		390
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		100,
+		390
+	],
+	"healthicon": "spooky",
+	"flip_x": false,
+	"healthbar_colors": [
+		180,
+		180,
+		180
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

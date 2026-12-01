@@ -1,0 +1,75 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="miku_assetsv3.png">
+	<!-- Created with Adobe Animate version 19.2.1.408 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Miku Idle Dance0000" x="0" y="0" width="393" height="660"/>
+	<SubTexture name="Miku Idle Dance0001" x="0" y="0" width="393" height="660"/>
+	<SubTexture name="Miku Idle Dance0002" x="393" y="0" width="386" height="655" frameX="-7" frameY="-5" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0003" x="393" y="0" width="386" height="655" frameX="-7" frameY="-5" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0004" x="779" y="0" width="378" height="651" frameX="-15" frameY="-9" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0005" x="779" y="0" width="378" height="651" frameX="-15" frameY="-9" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0006" x="1157" y="0" width="372" height="655" frameX="-21" frameY="-5" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0007" x="1157" y="0" width="372" height="655" frameX="-21" frameY="-5" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0008" x="1529" y="0" width="365" height="658" frameX="-27" frameY="-2" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0009" x="1529" y="0" width="365" height="658" frameX="-27" frameY="-2" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0010" x="1529" y="0" width="365" height="658" frameX="-27" frameY="-2" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0011" x="1529" y="0" width="365" height="658" frameX="-27" frameY="-2" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0012" x="1529" y="0" width="365" height="658" frameX="-27" frameY="-2" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Idle Dance0013" x="1529" y="0" width="365" height="658" frameX="-27" frameY="-2" frameWidth="393" frameHeight="660"/>
+	<SubTexture name="Miku Sing Down0000" x="1894" y="0" width="385" height="553" frameX="0" frameY="-11" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0001" x="2279" y="0" width="385" height="553" frameX="0" frameY="-11" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0002" x="2664" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0003" x="3037" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0004" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0005" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0006" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0007" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0008" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0009" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0010" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0011" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0012" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Down0013" x="3410" y="0" width="373" height="565" frameX="0" frameY="0" frameWidth="385" frameHeight="565"/>
+	<SubTexture name="Miku Sing Left0000" x="0" y="660" width="323" height="658" frameX="0" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0001" x="323" y="660" width="323" height="658" frameX="0" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0002" x="646" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0003" x="958" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0004" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0005" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0006" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0007" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0008" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0009" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0010" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0011" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0012" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Left0013" x="1270" y="660" width="312" height="658" frameX="-18" frameY="0" frameWidth="330" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0000" x="1582" y="660" width="335" height="658" frameX="-18" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0001" x="1917" y="660" width="335" height="658" frameX="-18" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0002" x="2252" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0003" x="2574" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0004" x="2896" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0005" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0006" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0007" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0008" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0009" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0010" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0011" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0012" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Right0013" x="3218" y="660" width="322" height="658" frameX="0" frameY="0" frameWidth="353" frameHeight="658"/>
+	<SubTexture name="Miku Sing Up0000" x="3540" y="660" width="337" height="683"/>
+	<SubTexture name="Miku Sing Up0001" x="3540" y="660" width="337" height="683"/>
+	<SubTexture name="Miku Sing Up0002" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0003" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0004" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0005" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0006" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0007" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0008" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0009" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0010" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0011" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0012" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+	<SubTexture name="Miku Sing Up0013" x="0" y="1343" width="334" height="673" frameX="-3" frameY="-9" frameWidth="337" frameHeight="683"/>
+</TextureAtlas>

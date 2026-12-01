@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Sonic Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				21,
+				3
+			],
+			"name": "Sonic Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				-13
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				4,
+				-11
+			],
+			"name": "Sonic Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				2
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-8,
+				2
+			],
+			"name": "Sonic Right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-1,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Sonic Up0",
+			"playerOffsets": [
+				0,
+				24
+			]
+		},
+		{
+			"offsets": [
+				-1,
+				23
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "Sonic Up Alt",
+			"playerOffsets": [
+				0,
+				24
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SonicROTWRunningAngry",
+	"position": [
+		10,
+		200
+	],
+	"player_camera_position": [
+		190,
+		90
+	],
+	"playerposition": [
+		0,
+		200
+	],
+	"healthicon": "sonic-rotw-angry",
+	"flip_x": false,
+	"healthbar_colors": [
+		35,
+		57,
+		153
+	],
+	"camera_position": [
+		130,
+		90
+	],
+	"noteSkin": null,
+	"sing_duration": 5,
+	"isPlayerChar": false,
+	"scale": 0.95
+}

@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				1,
+				0
+			],
+			"name": "bigrascal idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				1,
+				0
+			],
+			"name": "bigrascal up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				1,
+				0
+			],
+			"name": "bigrascal left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				1,
+				0
+			],
+			"name": "bigrascal right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				1,
+				0
+			],
+			"name": "bigrascal down",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/bigrascal",
+	"position": [
+		-290,
+		-250
+	],
+	"playerposition": [
+		-290,
+		-250
+	],
+	"healthicon": "legacy-annie-big",
+	"flip_x": false,
+	"healthbar_colors": [
+		139,
+		24,
+		42
+	],
+	"camera_position": [
+		-160,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

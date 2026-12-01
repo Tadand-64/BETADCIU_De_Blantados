@@ -1,0 +1,117 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SONIC_GBB_PEELOUT_ANGRY.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SonicBoost0000" x="0" y="0" width="454" height="357" pivotX="27.1" pivotY="361.4" frameX="-9" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0001" x="0" y="0" width="454" height="357" frameX="-9" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0002" x="459" y="0" width="454" height="357" frameX="0" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0003" x="459" y="0" width="454" height="357" frameX="0" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0004" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0005" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0006" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0007" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0008" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0009" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0010" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0011" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0012" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicBoost0013" x="918" y="0" width="454" height="357" frameX="-2" frameY="0" frameWidth="463" frameHeight="357"/>
+	<SubTexture name="SonicDown0000" x="1377" y="0" width="453" height="357" pivotX="17.9" pivotY="362.85" frameX="0" frameY="-1" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0001" x="1377" y="0" width="453" height="357" frameX="0" frameY="-1" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0002" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0003" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0004" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0005" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0006" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0007" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0008" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0009" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0010" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0011" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0012" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicDown0013" x="1835" y="0" width="452" height="358" frameX="-6" frameY="0" frameWidth="458" frameHeight="358"/>
+	<SubTexture name="SonicGetWorried0000" x="2292" y="0" width="453" height="357" pivotX="17.9" pivotY="383.5" frameX="0" frameY="-22" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0001" x="2292" y="0" width="453" height="357" frameX="0" frameY="-22" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0002" x="0" y="363" width="426" height="379" frameX="-48" frameY="0" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0003" x="0" y="363" width="426" height="379" frameX="-48" frameY="0" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0004" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0005" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0006" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0007" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0008" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0009" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0010" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0011" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0012" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicGetWorried0013" x="431" y="363" width="425" height="372" frameX="-39" frameY="-6" frameWidth="474" frameHeight="379"/>
+	<SubTexture name="SonicIdle0000" x="861" y="363" width="430" height="360" pivotX="-15.9" pivotY="380.95" frameX="0" frameY="-24" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0001" x="861" y="363" width="430" height="360" frameX="0" frameY="-24" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0002" x="1296" y="363" width="430" height="366" frameX="-1" frameY="-13" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0003" x="1296" y="363" width="430" height="366" frameX="-1" frameY="-13" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0004" x="1731" y="363" width="429" height="373" frameX="-3" frameY="-4" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0005" x="1731" y="363" width="429" height="373" frameX="-3" frameY="-4" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0006" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0007" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0008" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0009" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0010" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0011" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0012" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdle0013" x="2165" y="363" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0000" x="0" y="747" width="430" height="360" pivotX="-15.9" pivotY="380.95" frameX="0" frameY="-24" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0001" x="0" y="747" width="430" height="360" frameX="0" frameY="-24" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0002" x="435" y="747" width="430" height="366" frameX="-1" frameY="-13" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0003" x="435" y="747" width="430" height="366" frameX="-1" frameY="-13" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0004" x="870" y="747" width="429" height="373" frameX="-3" frameY="-4" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0005" x="870" y="747" width="429" height="373" frameX="-3" frameY="-4" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0006" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0007" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0008" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0009" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0010" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0011" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0012" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicIdleWorried0013" x="1304" y="747" width="429" height="375" frameX="-4" frameY="0" frameWidth="433" frameHeight="384"/>
+	<SubTexture name="SonicLeft0000" x="1738" y="747" width="435" height="362" pivotX="10.7" pivotY="371" frameX="0" frameY="-4" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0001" x="1738" y="747" width="435" height="362" frameX="0" frameY="-4" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0002" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0003" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0004" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0005" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0006" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0007" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0008" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0009" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0010" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0011" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0012" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicLeft0013" x="2178" y="747" width="431" height="366" frameX="-15" frameY="0" frameWidth="446" frameHeight="366"/>
+	<SubTexture name="SonicRight0000" x="0" y="1127" width="421" height="372" pivotX="-31.25" pivotY="381.65" frameX="-13" frameY="-4" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0001" x="0" y="1127" width="421" height="372" frameX="-13" frameY="-4" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0002" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0003" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0004" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0005" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0006" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0007" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0008" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0009" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0010" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0011" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0012" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicRight0013" x="426" y="1127" width="426" height="376" frameX="0" frameY="0" frameWidth="434" frameHeight="376"/>
+	<SubTexture name="SonicUp0000" x="857" y="1127" width="426" height="379" pivotX="-22.3" pivotY="383.5" frameX="-9" frameY="0" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0001" x="857" y="1127" width="426" height="379" frameX="-9" frameY="0" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0002" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0003" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0004" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0005" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0006" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0007" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0008" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0009" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0010" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0011" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0012" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+	<SubTexture name="SonicUp0013" x="1288" y="1127" width="425" height="372" frameX="0" frameY="-6" frameWidth="435" frameHeight="379"/>
+</TextureAtlas>

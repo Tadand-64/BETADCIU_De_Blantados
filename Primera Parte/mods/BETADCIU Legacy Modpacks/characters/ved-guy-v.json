@@ -1,0 +1,124 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				207,
+				3
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "LEFT",
+			"indices": [],
+			"playerOffsets": [
+				490,
+				230
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				150,
+				-130
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "DOWN",
+			"indices": [],
+			"playerOffsets": [
+				430,
+				201
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				170
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "UP",
+			"indices": [],
+			"playerOffsets": [
+				426,
+				310
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-80,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "RIGHT",
+			"indices": [],
+			"playerOffsets": [
+				255,
+				98
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "IDLE",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				130,
+				60
+			],
+			"anim": "scare",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "SCARE",
+			"indices": []
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/VedGuy_Vloo",
+	"position": [
+		50,
+		140
+	],
+	"player_camera_position": [
+		580,
+		-230
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		80,
+		90
+	],
+	"healthicon": "ved-guy",
+	"flip_x": false,
+	"healthbar_colors": [
+		232,
+		48,
+		124
+	],
+	"camera_position": [
+		-100,
+		100
+	],
+	"noteSkin": "vloo",
+	"sing_duration": 4.1,
+	"isPlayerChar": false,
+	"scale": 1.15
+}

@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				50,
+				-9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "TC Left",
+			"playerOffsets": [
+				23,
+				-10
+			]
+		},
+		{
+			"offsets": [
+				70,
+				-35
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "TC Down",
+			"playerOffsets": [
+				42,
+				-35
+			]
+		},
+		{
+			"offsets": [
+				97,
+				8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "TC Up",
+			"playerOffsets": [
+				4,
+				8
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				-10
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "TC Right",
+			"playerOffsets": [
+				5,
+				-9
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "TC Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/TC",
+	"position": [
+		0,
+		10
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		0,
+		10
+	],
+	"healthicon": "tc",
+	"flip_x": true,
+	"healthbar_colors": [
+		215,
+		0,
+		121
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 0.9
+}

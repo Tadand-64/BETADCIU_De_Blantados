@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="noisething.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="noise thing0000" x="0" y="0" width="166" height="279" pivotX="-62.85" pivotY="131.6"/>
+	<SubTexture name="noise thing0001" x="0" y="0" width="166" height="279"/>
+	<SubTexture name="noise thing0002" x="171" y="0" width="165" height="279" frameX="-1" frameY="0" frameWidth="166" frameHeight="279"/>
+	<SubTexture name="noise thing0003" x="171" y="0" width="165" height="279" frameX="-1" frameY="0" frameWidth="166" frameHeight="279"/>
+	<SubTexture name="noise thing0004" x="341" y="0" width="165" height="279" frameX="-1" frameY="0" frameWidth="166" frameHeight="279"/>
+	<SubTexture name="noise thing0005" x="341" y="0" width="165" height="279" frameX="-1" frameY="0" frameWidth="166" frameHeight="279"/>
+</TextureAtlas>

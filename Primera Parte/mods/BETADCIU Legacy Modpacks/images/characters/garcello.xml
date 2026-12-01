@@ -1,0 +1,60 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="garcello.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="garcello down0000" x="0" y="0" width="339" height="591" pivotX="-184.3" pivotY="-213.3" frameX="-1" frameY="-12" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0001" x="344" y="0" width="339" height="593" frameX="-1" frameY="-10" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0002" x="688" y="0" width="340" height="596" frameX="-1" frameY="-7" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0003" x="1033" y="0" width="341" height="598" frameX="-1" frameY="-5" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0004" x="1379" y="0" width="342" height="600" frameX="-1" frameY="-3" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0005" x="1726" y="0" width="343" height="601" frameX="0" frameY="-2" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0006" x="2074" y="0" width="344" height="602" frameX="0" frameY="-1" frameWidth="344" frameHeight="603"/>
+	<SubTexture name="garcello down0007" x="2423" y="0" width="344" height="603"/>
+	<SubTexture name="garcello idle0000" x="2772" y="0" width="309" height="623" pivotX="-92.15" pivotY="-165.1" frameX="0" frameY="-16" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0001" x="3086" y="0" width="303" height="631" frameX="-4" frameY="-9" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0002" x="3394" y="0" width="299" height="635" frameX="-6" frameY="-5" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0003" x="0" y="640" width="298" height="638" frameX="-7" frameY="-2" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0004" x="303" y="640" width="296" height="640" frameX="-8" frameY="0" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0005" x="604" y="640" width="296" height="640" frameX="-8" frameY="0" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0006" x="604" y="640" width="296" height="640" frameX="-8" frameY="0" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0007" x="604" y="640" width="296" height="640" frameX="-8" frameY="0" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello idle0008" x="604" y="640" width="296" height="640" frameX="-8" frameY="0" frameWidth="309" frameHeight="640"/>
+	<SubTexture name="garcello left0000" x="905" y="640" width="340" height="629" pivotX="-169.8" pivotY="-183.15" frameX="0" frameY="-4" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0001" x="1250" y="640" width="345" height="630" frameX="0" frameY="-3" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0002" x="1600" y="640" width="349" height="631" frameX="0" frameY="-2" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0003" x="1954" y="640" width="352" height="631" frameX="0" frameY="-2" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0004" x="2311" y="640" width="355" height="632" frameX="0" frameY="-1" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0005" x="2671" y="640" width="356" height="633" frameX="-1" frameY="0" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0006" x="3032" y="640" width="357" height="633" frameX="-1" frameY="0" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left0007" x="3394" y="640" width="358" height="633" frameX="-2" frameY="0" frameWidth="360" frameHeight="633"/>
+	<SubTexture name="garcello left red0000" x="0" y="1285" width="340" height="629" pivotX="-76.8" pivotY="-183.15" frameX="0" frameY="-4" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0001" x="345" y="1285" width="345" height="630" frameX="0" frameY="-3" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0002" x="695" y="1285" width="349" height="631" frameX="0" frameY="-2" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0003" x="1049" y="1285" width="352" height="631" frameX="0" frameY="-2" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0004" x="1406" y="1285" width="355" height="672" frameX="0" frameY="-1" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0005" x="1766" y="1285" width="356" height="633" frameX="-1" frameY="0" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0006" x="2127" y="1285" width="357" height="633" frameX="-1" frameY="0" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello left red0007" x="2489" y="1285" width="358" height="633" frameX="-2" frameY="0" frameWidth="360" frameHeight="673"/>
+	<SubTexture name="garcello right0000" x="2852" y="1285" width="370" height="642" pivotX="-227.95" pivotY="-162.55" frameX="-2" frameY="-1" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right0001" x="3227" y="1285" width="374" height="642" frameX="-1" frameY="-1" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right0002" x="0" y="1962" width="364" height="643" frameX="-1" frameY="0" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right0003" x="369" y="1962" width="365" height="642" frameX="-1" frameY="-1" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right0004" x="739" y="1962" width="361" height="642" frameX="-1" frameY="-1" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right0005" x="1105" y="1962" width="369" height="642" frameX="0" frameY="-1" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right0006" x="1479" y="1962" width="352" height="642" frameX="0" frameY="-1" frameWidth="375" frameHeight="643"/>
+	<SubTexture name="garcello right purple0000" x="1836" y="1962" width="370" height="642" pivotX="-134.95" pivotY="-444.7" frameX="-2" frameY="-2" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello right purple0001" x="2211" y="1962" width="374" height="642" frameX="-1" frameY="-1" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello right purple0002" x="2590" y="1962" width="364" height="643" frameX="-1" frameY="0" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello right purple0003" x="2959" y="1962" width="365" height="642" frameX="-1" frameY="-1" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello right purple0004" x="3329" y="1962" width="361" height="642" frameX="-1" frameY="-1" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello right purple0005" x="0" y="2610" width="369" height="642" frameX="0" frameY="-1" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello right purple0006" x="374" y="2610" width="352" height="642" frameX="0" frameY="-1" frameWidth="375" frameHeight="644"/>
+	<SubTexture name="garcello up0000" x="731" y="2610" width="363" height="659" pivotX="-209" pivotY="-141.15" frameX="-1" frameY="0" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0001" x="1099" y="2610" width="363" height="659" frameX="0" frameY="0" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0002" x="1467" y="2610" width="362" height="659" frameX="0" frameY="0" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0003" x="1834" y="2610" width="361" height="657" frameX="0" frameY="-2" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0004" x="2200" y="2610" width="360" height="657" frameX="0" frameY="-2" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0005" x="2565" y="2610" width="359" height="657" frameX="0" frameY="-2" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0006" x="2929" y="2610" width="358" height="656" frameX="0" frameY="-3" frameWidth="364" frameHeight="659"/>
+	<SubTexture name="garcello up0007" x="3292" y="2610" width="357" height="656" frameX="0" frameY="-3" frameWidth="364" frameHeight="659"/>
+</TextureAtlas>

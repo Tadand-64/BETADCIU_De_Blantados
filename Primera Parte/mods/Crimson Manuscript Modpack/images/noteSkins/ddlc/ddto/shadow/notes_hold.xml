@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="notes_hold.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="blue hold end0000" x="0" y="0" width="55" height="68" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="blue hold piece0000" x="57" y="0" width="55" height="87" pivotX="-168.95" pivotY="-45.2"/>
+	<SubTexture name="green hold end0000" x="0" y="0" width="55" height="68" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="green hold piece0000" x="57" y="0" width="55" height="87" pivotX="-168.95" pivotY="-45.2"/>
+	<SubTexture name="purple hold end0000" x="0" y="0" width="55" height="68" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="purple hold piece0000" x="57" y="0" width="55" height="87" pivotX="-168.95" pivotY="-45.2"/>
+	<SubTexture name="red hold end0000" x="0" y="0" width="55" height="68" pivotX="-168.7" pivotY="-45.05"/>
+	<SubTexture name="red hold piece0000" x="57" y="0" width="55" height="87" pivotX="-168.95" pivotY="-45.2"/>
+</TextureAtlas>

@@ -1,0 +1,77 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="EggmanRedPixelBackSprites.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="EggmanRedDown0000" x="0" y="0" width="36" height="49" pivotX="18" pivotY="26" frameX="0" frameY="-1" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0001" x="0" y="0" width="36" height="49" frameX="0" frameY="-1" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0002" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0003" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0004" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0005" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0006" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0007" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0008" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0009" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0010" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedDown0011" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0000" x="41" y="0" width="36" height="48" pivotX="18" pivotY="26" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0001" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0002" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0003" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0004" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0005" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0006" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0007" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0008" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0009" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0010" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0011" x="41" y="0" width="36" height="48" frameX="0" frameY="-2" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0012" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0013" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0014" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0015" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0016" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0017" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0018" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0019" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0020" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0021" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0022" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedIdle0023" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="36" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0000" x="82" y="0" width="36" height="50" pivotX="19" pivotY="26" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0001" x="82" y="0" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0002" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0003" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0004" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0005" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0006" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0007" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0008" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0009" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0010" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedLeft0011" x="41" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0000" x="0" y="55" width="36" height="50" pivotX="18" pivotY="26" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0001" x="0" y="55" width="36" height="50" frameX="-1" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0002" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0003" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0004" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0005" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0006" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0007" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0008" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0009" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0010" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedRight0011" x="41" y="55" width="36" height="50" frameX="0" frameY="0" frameWidth="37" frameHeight="50"/>
+	<SubTexture name="EggmanRedUp0000" x="82" y="55" width="36" height="52" pivotX="18" pivotY="28"/>
+	<SubTexture name="EggmanRedUp0001" x="82" y="55" width="36" height="52"/>
+	<SubTexture name="EggmanRedUp0002" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0003" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0004" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0005" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0006" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0007" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0008" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0009" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0010" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+	<SubTexture name="EggmanRedUp0011" x="41" y="55" width="36" height="50" frameX="0" frameY="-2" frameWidth="36" frameHeight="52"/>
+</TextureAtlas>

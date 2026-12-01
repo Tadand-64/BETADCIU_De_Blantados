@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceRight",
+			"fps": 26,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "KB_DanceRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				40,
+				-9
+			],
+			"anim": "danceLeft",
+			"fps": 26,
+			"playerOffsets": [
+				35,
+				-8
+			],
+			"name": "KB_DanceLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				53,
+				152
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-27,
+				148
+			],
+			"name": "KB_Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				64,
+				-82
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-84,
+				-83
+			],
+			"name": "KB_Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				148,
+				137
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				8,
+				-62
+			],
+			"name": "KB_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-230,
+				-61
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-202,
+				129
+			],
+			"name": "KB_Right",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/kb",
+	"position": [
+		-300,
+		80
+	],
+	"playerposition": [
+		-160,
+		80
+	],
+	"healthicon": "kb",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		-170,
+		125
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

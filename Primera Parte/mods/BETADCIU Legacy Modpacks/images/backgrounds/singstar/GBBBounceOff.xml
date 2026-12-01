@@ -1,0 +1,40 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="GBBBounceOff.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="SonicBounceOffAttack0000" x="0" y="0" width="173" height="353" pivotX="-99.15" pivotY="386.25" frameX="-22" frameY="-178" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0001" x="178" y="0" width="177" height="348" frameX="-16" frameY="-184" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0002" x="360" y="0" width="194" height="326" frameX="-90" frameY="0" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0003" x="559" y="0" width="201" height="321" frameX="-90" frameY="-6" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0004" x="765" y="0" width="161" height="346" frameX="-93" frameY="-91" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0005" x="0" y="358" width="167" height="340" frameX="-94" frameY="-98" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0006" x="172" y="358" width="310" height="190" frameX="-6" frameY="-479" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0007" x="487" y="358" width="317" height="186" frameX="0" frameY="-483" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0008" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0009" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0010" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0011" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0012" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0013" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0014" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0015" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0016" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0017" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0018" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0019" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0020" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0021" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0022" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0023" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0024" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0025" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0026" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0027" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0028" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0029" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0030" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0031" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0032" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0033" x="253" y="703" width="256" height="266" frameX="-54" frameY="-403" frameWidth="317" frameHeight="669"/>
+	<SubTexture name="SonicBounceOffAttack0034" x="0" y="703" width="248" height="271" frameX="-54" frameY="-398" frameWidth="317" frameHeight="669"/>
+</TextureAtlas>

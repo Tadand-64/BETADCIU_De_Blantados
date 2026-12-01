@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="TordPissedEyes.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="TordPissedEyes0000" x="0" y="0" width="251" height="121" pivotX="-47.5" pivotY="-139.6"/>
+	<SubTexture name="TordPissedEyes0001" x="256" y="0" width="251" height="121"/>
+	<SubTexture name="TordPissedEyes0002" x="0" y="126" width="251" height="121"/>
+	<SubTexture name="TordPissedEyes0003" x="256" y="126" width="251" height="121"/>
+	<SubTexture name="TordPissedEyes0004" x="0" y="252" width="251" height="121"/>
+	<SubTexture name="TordPissedEyes0005" x="256" y="252" width="251" height="121"/>
+</TextureAtlas>

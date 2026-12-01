@@ -1,0 +1,78 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				-102
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "jam idle"
+		},
+		{
+			"offsets": [
+				168,
+				-108
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "jam left"
+		},
+		{
+			"offsets": [
+				-70,
+				-136
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "jam right"
+		},
+		{
+			"offsets": [
+				112,
+				-238
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "jam down"
+		},
+		{
+			"offsets": [
+				76,
+				-65
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "jam up"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/jamiroquai",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "jam",
+	"flip_x": false,
+	"healthbar_colors": [
+		115,
+		125,
+		255
+	],
+	"camera_position": [
+		-100,
+		240
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

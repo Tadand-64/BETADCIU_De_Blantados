@@ -1,0 +1,152 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-55,
+				-30
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "down",
+			"playerOffsets": [
+				-11,
+				-30
+			]
+		},
+		{
+			"offsets": [
+				-40,
+				13
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "up",
+			"playerOffsets": [
+				-40,
+				13
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				1
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "left",
+			"playerOffsets": [
+				-19,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				-67,
+				-3
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "right",
+			"playerOffsets": [
+				-46,
+				1
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceRight",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "idle",
+			"indices": [
+				25,
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "idle",
+			"indices": [
+				13,
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/2D_Sleeping",
+	"position": [
+		-30,
+		90
+	],
+	"player_camera_position": [
+		80,
+		50
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		10,
+		90
+	],
+	"healthicon": "2d-sleeping",
+	"flip_x": true,
+	"healthbar_colors": [
+		254,
+		162,
+		199
+	],
+	"camera_position": [
+		80,
+		50
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

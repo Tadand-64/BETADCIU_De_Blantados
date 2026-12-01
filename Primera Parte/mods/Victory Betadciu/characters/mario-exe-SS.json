@@ -1,0 +1,124 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-64,
+				156
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "MarioIdle0",
+			"indices": [],
+			"playerOffsets": [
+				-64,
+				156
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				108,
+				-100
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "MarioDown0",
+			"indices": [],
+			"playerOffsets": [
+				-182,
+				-90
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				263,
+				30
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "MarioLeft0",
+			"indices": [],
+			"playerOffsets": [
+				103,
+				-20
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				273,
+				332
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "MarioUp0",
+			"indices": [],
+			"playerOffsets": [
+				-477,
+				312
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-143,
+				-8
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "MarioRight0",
+			"indices": [],
+			"playerOffsets": [
+				-523,
+				32
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				-110,
+				-60
+			],
+			"anim": "xd",
+			"fps": 24,
+			"name": "MarioFalling",
+			"indices": [],
+			"playerOffsets": [
+				-110,
+				-60
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SS_AltMario_Assets",
+	"position": [
+		-120,
+		30
+	],
+	"player_camera_position": [
+		200,
+		-50
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		-490,
+		30
+	],
+	"healthicon": "marioex2",
+	"flip_x": false,
+	"healthbar_colors": [
+		135,
+		13,
+		10
+	],
+	"camera_position": [
+		200,
+		-50
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Yuri Crazy Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				55,
+				60
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Yuri Crazy Up",
+			"playerOffsets": [
+				-24,
+				60
+			]
+		},
+		{
+			"offsets": [
+				-61,
+				-4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Yuri Crazy Right",
+			"playerOffsets": [
+				-87,
+				6
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				-38
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Yuri Crazy Down",
+			"playerOffsets": [
+				-42,
+				-39
+			]
+		},
+		{
+			"offsets": [
+				153,
+				6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Yuri Crazy Left",
+			"playerOffsets": [
+				49,
+				-6
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Doki_Crazy_Yuri_Assets",
+	"position": [
+		20,
+		112
+	],
+	"playerposition": [
+		10,
+		112
+	],
+	"healthicon": "yuri-ddto-crazy",
+	"flip_x": false,
+	"healthbar_colors": [
+		158,
+		114,
+		210
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "ddto",
+	"sing_duration": 4,
+	"scale": 1
+}

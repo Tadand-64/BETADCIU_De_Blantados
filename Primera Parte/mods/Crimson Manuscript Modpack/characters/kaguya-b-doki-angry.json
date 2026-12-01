@@ -1,0 +1,126 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"name": "KAGUYA_idle",
+			"indices": [],
+			"playerOffsets": [0, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [-17, -12],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "KAGUYA_down",
+			"indices": [],
+			"playerOffsets": [-14, -12]
+		},
+		{
+			"loop": false,
+			"offsets": [-21, -12],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "KAGUYA_MISSdown",
+			"indices": [],
+			"playerOffsets": [-14, -12]
+		},
+		{
+			"loop": false,
+			"offsets": [22, 11],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "KAGUYA_up",
+			"indices": [],
+			"playerOffsets": [-3, 12]
+		},
+		{
+			"loop": false,
+			"offsets": [22, 7],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "KAGUYA_MISSup",
+			"indices": [],
+			"playerOffsets": [-3, 8]
+		},
+		{
+			"offsets": [-53, 4],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "KAGUYA_right",
+			"playerOffsets": [-11, -3]
+		},
+		{
+			"offsets": [-59, 1],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "KAGUYA_MISSright",
+			"playerOffsets": [-11, -3]
+		},
+		{
+			"offsets": [-3, -3],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "KAGUYA_left",
+			"playerOffsets": [26, 4]
+		},
+		{
+			"offsets": [-4, -3],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "KAGUYA_MISSleft",
+			"playerOffsets": [26, 1]
+		},
+		{
+			"loop": false,
+			"offsets": [7, 1],
+			"anim": "keh",
+			"fps": 24,
+			"playerOffsets": [1, 1],
+			"name": "KAGUYA_keh",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-53, 0],
+			"anim": "idle-alt",
+			"fps": 24,
+			"playerOffsets": [26, 0],
+			"name": "KAGUYA_huh",
+			"indices": []
+		},
+		{
+			"offsets": [-3, 10],
+			"loop": false,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "KAGUYA_hey",
+			"playerOffsets": [-3, 10]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/kaguya_b_doki_angry",
+	"position": [80, 135],
+	"player_camera_position": [120, 10],
+	"healthicon": "kaguya-b-angry",
+	"flip_x": true,
+	"healthbar_colors": [172, 5, 25],
+	"camera_position": [120, 10],
+	"player_position": [80, 135],
+	"sing_duration": 4.1,
+	"isPlayerChar": false,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

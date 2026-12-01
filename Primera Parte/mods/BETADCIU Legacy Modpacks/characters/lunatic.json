@@ -1,0 +1,113 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				100,
+				32
+			],
+			"playerOffsets": [
+				20,
+				12
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "SMonika left"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-130
+			],
+			"playerOffsets": [
+				0,
+				-130
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "SMonika down"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				90,
+				40
+			],
+			"playerOffsets": [
+				-10,
+				40
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "SMonika up"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-110,
+				0
+			],
+			"playerOffsets": [
+				30,
+				0
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "SMonika right"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "SMonika idle"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"fps": 24,
+			"anim": "angry",
+			"indices": [],
+			"name": "SMonika angry"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SMonika",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "lunatic",
+	"flip_x": false,
+	"healthbar_colors": [
+		215,
+		186,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 6.1,
+	"scale": 0.9
+}

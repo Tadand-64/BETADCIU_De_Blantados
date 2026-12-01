@@ -1,0 +1,15 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="matpatexpressions.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="angry0000" x="0" y="0" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="annoyed0000" x="537" y="0" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="default0000" x="1074" y="0" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="disappointed0000" x="1611" y="0" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="looking0000" x="2148" y="0" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="lookingsmug0000" x="0" y="633" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="pissed0000" x="537" y="633" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="sad0000" x="1074" y="633" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="smug0000" x="1611" y="633" width="532" height="628" pivotX="266" pivotY="314"/>
+	<SubTexture name="supersmug0000" x="2148" y="633" width="532" height="628" pivotX="266" pivotY="314"/>
+</TextureAtlas>

@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-21,
+				66
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "SONICFUNIDLE",
+			"playerOffsets": [
+				-21,
+				66
+			]
+		},
+		{
+			"offsets": [
+				61,
+				80
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "SONICFUNUP",
+			"playerOffsets": [
+				-108,
+				80
+			]
+		},
+		{
+			"offsets": [
+				46,
+				-80
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "SONICFUNDOWN",
+			"playerOffsets": [
+				16,
+				-80
+			]
+		},
+		{
+			"offsets": [
+				-86,
+				15
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "SONICFUNRIGHT",
+			"playerOffsets": [
+				-146,
+				-60
+			]
+		},
+		{
+			"offsets": [
+				393,
+				-60
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "SONICFUNLEFT",
+			"playerOffsets": [
+				43,
+				15
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SonicFunAssets",
+	"position": [
+		-20,
+		140
+	],
+	"playerposition": [
+		-150,
+		140
+	],
+	"healthicon": "majin-new",
+	"flip_x": false,
+	"healthbar_colors": [
+		0,
+		0,
+		215
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "majin",
+	"sing_duration": 4,
+	"scale": 1
+}

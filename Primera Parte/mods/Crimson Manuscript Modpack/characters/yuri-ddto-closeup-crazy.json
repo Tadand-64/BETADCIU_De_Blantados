@@ -1,0 +1,72 @@
+{
+	"animations": [
+		{
+			"loop": true,
+			"offsets": [0, 0],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [0, 0],
+			"name": "YuriIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [4, 0],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [-9, 0],
+			"name": "YuriUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [56, 0],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [8, 0],
+			"name": "YuriDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [93, 0],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [83, 0],
+			"name": "YuriLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [-23, -1],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [-48, -1],
+			"name": "YuriRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [410, 190],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"playerOffsets": [410, 190],
+			"name": "YuriFirstPersonJumpscare",
+			"indices": []
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": false,
+	"image": "characters/Yuri_Doesnt_Understand_Personal_Space",
+	"position": [-370, -40],
+	"player_camera_position": [-170, 99],
+	"healthicon": "yuri-ddto-crazy",
+	"flip_x": false,
+	"healthbar_colors": [158, 114, 210],
+	"camera_position": [-170, 99],
+	"player_position": [-370, -40],
+	"sing_duration": 6,
+	"isPlayerChar": false,
+	"scale": 1,
+	"_editor_isPlayer": false
+}

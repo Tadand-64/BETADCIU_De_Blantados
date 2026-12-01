@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-25,
+				-7
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				-25,
+				-7
+			],
+			"indices": [],
+			"name": "Left"
+		},
+		{
+			"offsets": [
+				-158,
+				-6
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-158,
+				-6
+			],
+			"indices": [],
+			"name": "Right"
+		},
+		{
+			"offsets": [
+				25,
+				-18
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				25,
+				-18
+			],
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				-45,
+				56
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-45,
+				56
+			],
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceLeft",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "Idle0"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "danceRight",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "IdleSecond"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/YotsubaNakano_assets_FEFN",
+	"position": [
+		-80,
+		-30
+	],
+	"player_camera_position": [
+		50,
+		-50
+	],
+	"playerposition": [
+		-80,
+		-30
+	],
+	"healthicon": "yotsuba-fefn",
+	"flip_x": false,
+	"healthbar_colors": [
+		251,
+		133,
+		87
+	],
+	"camera_position": [
+		50,
+		-50
+	],
+	"noteSkin": "normal",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

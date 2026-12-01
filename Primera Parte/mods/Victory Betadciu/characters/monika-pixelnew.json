@@ -1,0 +1,147 @@
+{
+	"animations": [
+		{
+			"offsets": [1, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "MkaIdle",
+			"playerOffsets": [1, 0]
+		},
+		{
+			"offsets": [-1, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "MkaUp",
+			"playerOffsets": [-1, 0]
+		},
+		{
+			"offsets": [1, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "MkaRight",
+			"playerOffsets": [1, 0]
+		},
+		{
+			"offsets": [1, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "MkaLeft",
+			"playerOffsets": [1, 0]
+		},
+		{
+			"offsets": [-1, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "MkaDown",
+			"playerOffsets": [-1, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [-1, 0],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "Mka Alt Down",
+			"indices": [],
+			"playerOffsets": [-1, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [-1, 0],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"name": "Mka Alt Up",
+			"indices": [],
+			"playerOffsets": [-1, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [1, 0],
+			"anim": "idle-alt",
+			"fps": 24,
+			"name": "Mka Alt Idle",
+			"indices": [],
+			"playerOffsets": [1, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [1, 0],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"name": "Mka Alt Right",
+			"indices": [],
+			"playerOffsets": [1, 0]
+		},
+		{
+			"loop": false,
+			"offsets": [1, 0],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"name": "Mka Alt Left",
+			"indices": [],
+			"playerOffsets": [1, 0]
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "Mka Miss Left",
+			"playerOffsets": [0, 0]
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "Mka Miss Right",
+			"playerOffsets": [0, 0]
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "Mka Miss Up",
+			"playerOffsets": [0, 0]
+		},
+		{
+			"offsets": [0, 0],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "Mka Miss Down",
+			"playerOffsets": [0, 0]
+		}
+	],
+	"vocals_file": "",
+	"no_antialiasing": true,
+	"image": "characters/monikanew",
+	"position": [140, 316],
+	"player_camera_position": [450, -370],
+	"playerposition": [
+		170,
+		316
+	],
+	"healthicon": "monika-pixelnew",
+	"flip_x": false,
+	"healthbar_colors": [255, 184, 227],
+	"camera_position": [-240, -330],
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 6,
+	"_editor_isPlayer": true
+}

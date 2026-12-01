@@ -1,0 +1,203 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-10,
+				111
+			],
+			"playerOffsets": [
+				-22,
+				109
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "Pink_Down "
+		},
+		{
+			"offsets": [
+				-35,
+				250
+			],
+			"playerOffsets": [
+				-35,
+				250
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "idle",
+			"indices": [],
+			"name": "Pink_Idle "
+		},
+		{
+			"offsets": [
+				-99,
+				177
+			],
+			"playerOffsets": [
+				-170,
+				259
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "Pink_Left "
+		},
+		{
+			"offsets": [
+				4,
+				290
+			],
+			"playerOffsets": [
+				-152,
+				290
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singUP",
+			"indices": [],
+			"name": "Pink_Up "
+		},
+		{	
+			"offsets": [
+				35,
+				257
+			],
+			"playerOffsets": [
+				121,
+				175
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "Pink_Right "
+		},
+		{
+			"offsets": [
+				-35,
+				250
+			],
+			"playerOffsets": [
+				-35,
+				250
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "idle-alt",
+			"indices": [],
+			"name": "Pink_Idle_"
+		},
+		{
+			"offsets": [
+				-9,
+				98
+			],
+			"playerOffsets": [
+				-21,
+				96
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singDOWN-alt",
+			"indices": [],
+			"name": "Pink_Down_"
+		},
+		{
+			"offsets": [
+				-104,
+				176
+			],
+			"playerOffsets": [
+				-172,
+				259
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singRIGHT-alt",
+			"indices": [],
+			"name": "Pink_Left_"
+		},
+		{
+			"offsets": [
+				4,
+				290
+			],
+			"playerOffsets": [
+				-152,
+				290
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singUP-alt",
+			"indices": [],
+			"name": "Pink_Up_"
+		},
+		{	
+			"offsets": [
+				34,
+				258
+			],	
+			"playerOffsets": [
+				121,
+				175
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "singLEFT-alt",
+			"indices": [],
+			"name": "Pink_Right_"
+		},
+		{
+			"offsets": [
+				-23,
+				335
+			],
+			"playerOffsets": [
+				92,
+				335
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "awesome",
+			"indices": [],
+			"name": "Pink_Awesome"
+		},
+		{
+			"offsets": [
+				277,
+				293
+			],
+			"playerOffsets": [
+				357,
+				291
+			],
+			"loop": false,
+			"fps": 15,
+			"anim": "scream",
+			"indices": [],
+			"name": "Pink_AAA"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SurvivorPinkie",
+	"position": [
+		-150,
+		410
+	],
+	"healthicon": "pinkie-p",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		255,
+		199
+	],
+	"camera_position": [
+		-720,
+		-450
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

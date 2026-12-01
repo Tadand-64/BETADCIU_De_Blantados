@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Angry Idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-39
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Angry Down Pose",
+			"playerOffsets": [
+				2,
+				-39
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				32,
+				0
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Angry Right pose",
+			"playerOffsets": [
+				-4,
+				18
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				49,
+				18
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Angry Left pose",
+			"playerOffsets": [
+				5,
+				0
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				16,
+				46
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Angry Up pose",
+			"playerOffsets": [
+				-17,
+				46
+			],
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/2VPLUS_angrysenpai",
+	"position": [
+		10,
+		17
+	],
+	"player_camera_position": [
+		100,
+		0
+	],
+	"playerposition": [
+		0,
+		17
+	],
+	"healthicon": "2vplus-senpai",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		170,
+		111
+	],
+	"camera_position": [
+		100,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"anim": "idle",
+			"fps": 24,
+			"name": "Pico Idle Dance",
+			"indices": []
+		},
+		{
+			"offsets": [
+				45,
+				0
+			],
+			"playerOffsets": [
+				-14,
+				0
+			],
+			"loop": false,
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "Pico Note Right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				3,
+				0
+			],
+			"playerOffsets": [
+				-50,
+				0
+			],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "Pico NOTE LEFT",
+			"indices": []
+		},
+		{
+			"offsets": [
+				52,
+				43
+			],
+			"playerOffsets": [
+				-16,
+				43
+			],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 24,
+			"name": "pico Up note",
+			"indices": []
+		},
+		{
+			"offsets": [
+				40,
+				-40
+			],
+			"playerOffsets": [
+				-10,
+				-40
+			],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Pico Down Note",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/arle_fnf",
+	"position": [
+		0,
+		300
+	],
+	"healthicon": "arle",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		135,
+		215
+	],
+	"camera_position": [
+		150,
+		-130
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

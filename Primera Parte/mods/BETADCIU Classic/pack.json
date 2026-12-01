@@ -1,0 +1,10 @@
+{
+	"name": "BETADCIU Classic",
+	"description": "Canciones del BETADCIU antiguo (49 canciones) convertidas al Reworked",
+	"restart": false,
+	"color": [
+		255,
+		140,
+		0
+	]
+}

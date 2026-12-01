@@ -1,0 +1,198 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				-5,
+				0
+			],
+			"name": "BF idle dance",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				27
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-29,
+				33
+			],
+			"name": "BF NOTE UP0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-35
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-21,
+				-27
+			],
+			"name": "BF NOTE DOWN0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-19,
+				27
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-31,
+				35
+			],
+			"name": "BF NOTE UP MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-21,
+				-19
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-21,
+				-19
+			],
+			"name": "BF NOTE DOWN MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				30,
+				1
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				5,
+				12
+			],
+			"name": "BF NOTE LEFT0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				8
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-39,
+				3
+			],
+			"name": "BF NOTE RIGHT0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				23,
+				4
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				5,
+				13
+			],
+			"name": "BF NOTE LEFT MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-28,
+				14
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-38,
+				3
+			],
+			"name": "BF NOTE RIGHT MISS",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "huh",
+			"fps": 24,
+			"playerOffsets": [
+				-5,
+				0
+			],
+			"name": "BF Huh",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				-5,
+				0
+			],
+			"name": "BF HEY",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Nenechi_Assets_Confused",
+	"position": [
+		0,
+		280
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		0,
+		280
+	],
+	"healthicon": "nenechi-confused",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		242,
+		158
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": "holofunk",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

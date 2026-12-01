@@ -1,0 +1,163 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "naga idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				410,
+				-13
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "naga left",
+			"indices": [],
+			"playerOffsets": [
+				300,
+				7
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				160,
+				186
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "naga up",
+			"indices": [],
+			"playerOffsets": [
+				90,
+				126
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				60,
+				-10
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "naga right",
+			"indices": [],
+			"playerOffsets": [
+				110,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				150,
+				86
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "naga down",
+			"indices": [],
+			"playerOffsets": [
+				100,
+				52
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				170,
+				186
+			],
+			"anim": "hey",
+			"fps": 24,
+			"name": "naga ora",
+			"indices": [],
+			"playerOffsets": [
+				90,
+				126
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				83
+			],
+			"anim": "gambare",
+			"fps": 24,
+			"name": "naga gambare",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				53
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				63,
+				0
+			],
+			"anim": "sen",
+			"fps": 24,
+			"name": "naga sen",
+			"indices": [],
+			"playerOffsets": [
+				112,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				62,
+				0
+			],
+			"anim": "pai",
+			"fps": 24,
+			"name": "naga pai",
+			"indices": [],
+			"playerOffsets": [
+				112,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/nagatoro",
+	"position": [
+		160,
+		60
+	],
+	"playerposition": [
+		0,
+		0
+	],
+	"healthicon": "nagatoro",
+	"flip_x": false,
+	"healthbar_colors": [
+		114,
+		94,
+		145
+	],
+	"camera_position": [
+		-70,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 1.55
+}

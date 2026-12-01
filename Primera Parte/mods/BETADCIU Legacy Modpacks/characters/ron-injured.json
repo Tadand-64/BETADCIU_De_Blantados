@@ -1,0 +1,128 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"playerOffsets": [
+				0,
+				-281
+			],
+			"offsets": [
+				0,
+				-281
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "Jhonn idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"playerOffsets": [
+				40,
+				-460
+			],
+			"offsets": [
+				10,
+				-460
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "Jhonn Down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"playerOffsets": [
+				60,
+				-336
+			],
+			"offsets": [
+				30,
+				-336
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "Jhonn Up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"playerOffsets": [
+				54,
+				-271
+			],
+			"offsets": [
+				64,
+				-281
+			],
+			"anim": "dodge",
+			"fps": 24,
+			"name": "Jhonn kiss dodge",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"playerOffsets": [
+				123,
+				-210
+			],
+			"offsets": [
+				123,
+				-210
+			],
+			"anim": "kill",
+			"fps": 24,
+			"name": "Gun animation",
+			"indices": []
+		},
+		{
+			"playerOffsets": [
+				60,
+				-411
+			],
+			"offsets": [
+				0,
+				-411
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Jhonn Right"
+		},
+		{
+			"playerOffsets": [
+				60,
+				-411
+			],
+			"offsets": [
+				70,
+				-411
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Jhonn Left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ron_assets_injured",
+	"position": [
+		0,
+		0
+	],
+	"healthicon": "ron-injured",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		255,
+		85
+	],
+	"camera_position": [
+		-60,
+		300
+	],
+	"sing_duration": 6.1,
+	"scale": 1
+}

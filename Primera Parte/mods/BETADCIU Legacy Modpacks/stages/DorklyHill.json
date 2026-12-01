@@ -1,0 +1,11 @@
+{
+	"directory": "",
+	"defaultZoom": 0.5,
+	"isPixelStage": false,
+	"countdownAssets": ["weeb/pixelUI/ready-pixel", "weeb/pixelUI/set-pixel", "weeb/pixelUI/go-pixel"],
+	"ratingSkin": ["weeb/pixelUI/", "-pixel"],
+
+	"boyfriend": [770, 110],
+	"girlfriend": [350, 130],
+	"opponent": [100, 110]
+}

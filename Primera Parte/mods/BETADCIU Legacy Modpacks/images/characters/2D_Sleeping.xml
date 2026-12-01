@@ -1,0 +1,87 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="2D_Sleeping.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="down0000" x="0" y="0" width="373" height="641" pivotX="-498.2" pivotY="665.9" frameX="0" frameY="-6" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0001" x="0" y="0" width="373" height="641" frameX="0" frameY="-6" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0002" x="378" y="0" width="369" height="640" frameX="-3" frameY="-6" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0003" x="378" y="0" width="369" height="640" frameX="-3" frameY="-6" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0004" x="752" y="0" width="368" height="645" frameX="-5" frameY="-1" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0005" x="752" y="0" width="368" height="645" frameX="-5" frameY="-1" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0006" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0007" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0008" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0009" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0010" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0011" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0012" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="down0013" x="1125" y="0" width="368" height="646" frameX="-5" frameY="0" frameWidth="373" frameHeight="647"/>
+	<SubTexture name="idle0000" x="1498" y="0" width="433" height="676" pivotX="-483.95" pivotY="698.15" frameX="-10" frameY="-3" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0001" x="1498" y="0" width="433" height="676" frameX="-10" frameY="-3" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0002" x="1936" y="0" width="438" height="674" frameX="-10" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0003" x="1936" y="0" width="438" height="674" frameX="-10" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0004" x="2379" y="0" width="441" height="674" frameX="-7" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0005" x="2379" y="0" width="441" height="674" frameX="-7" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0006" x="2825" y="0" width="446" height="676" frameX="-1" frameY="-3" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0007" x="2825" y="0" width="446" height="676" frameX="-1" frameY="-3" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0008" x="3276" y="0" width="437" height="679" frameX="-4" frameY="0" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0009" x="3276" y="0" width="437" height="679" frameX="-4" frameY="0" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0010" x="3718" y="0" width="433" height="677" frameX="-8" frameY="-2" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0011" x="3718" y="0" width="433" height="677" frameX="-8" frameY="-2" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0012" x="0" y="684" width="431" height="676" frameX="-9" frameY="-3" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0013" x="0" y="684" width="431" height="676" frameX="-9" frameY="-3" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0014" x="436" y="684" width="433" height="674" frameX="-10" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0015" x="436" y="684" width="433" height="674" frameX="-10" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0016" x="874" y="684" width="435" height="665" frameX="-13" frameY="-14" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0017" x="874" y="684" width="435" height="665" frameX="-13" frameY="-14" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0018" x="1314" y="684" width="441" height="666" frameX="-7" frameY="-13" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0019" x="1314" y="684" width="441" height="666" frameX="-7" frameY="-13" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0020" x="1760" y="684" width="447" height="674" frameX="0" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0021" x="1760" y="684" width="447" height="674" frameX="0" frameY="-5" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0022" x="2212" y="684" width="438" height="677" frameX="-4" frameY="-2" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0023" x="2212" y="684" width="438" height="677" frameX="-4" frameY="-2" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0024" x="2655" y="684" width="432" height="677" frameX="-8" frameY="-2" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="idle0025" x="2655" y="684" width="432" height="677" frameX="-8" frameY="-2" frameWidth="448" frameHeight="679"/>
+	<SubTexture name="left0000" x="3092" y="684" width="352" height="676" pivotX="-502.55" pivotY="695.05" frameX="0" frameY="0" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0001" x="3092" y="684" width="352" height="676" frameX="0" frameY="0" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0002" x="3449" y="684" width="338" height="676" frameX="-15" frameY="0" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0003" x="3449" y="684" width="338" height="676" frameX="-15" frameY="0" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0004" x="3792" y="684" width="341" height="674" frameX="-17" frameY="-2" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0005" x="3792" y="684" width="341" height="674" frameX="-17" frameY="-2" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0006" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0007" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0008" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0009" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0010" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0011" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0012" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="left0013" x="0" y="1366" width="343" height="675" frameX="-17" frameY="-1" frameWidth="360" frameHeight="676"/>
+	<SubTexture name="right0000" x="348" y="1366" width="374" height="679" pivotX="-531.05" pivotY="699.4" frameX="-11" frameY="-1" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0001" x="348" y="1366" width="374" height="679" frameX="-11" frameY="-1" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0002" x="727" y="1366" width="394" height="679" frameX="-3" frameY="-1" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0003" x="727" y="1366" width="394" height="679" frameX="-3" frameY="-1" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0004" x="1126" y="1366" width="399" height="678" frameX="0" frameY="-2" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0005" x="1126" y="1366" width="399" height="678" frameX="0" frameY="-2" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0006" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0007" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0008" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0009" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0010" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0011" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0012" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="right0013" x="1530" y="1366" width="396" height="680" frameX="0" frameY="0" frameWidth="399" frameHeight="680"/>
+	<SubTexture name="up0000" x="1931" y="1366" width="371" height="688" pivotX="-532.95" pivotY="709.9"/>
+	<SubTexture name="up0001" x="1931" y="1366" width="371" height="688"/>
+	<SubTexture name="up0002" x="2307" y="1366" width="363" height="686" frameX="-3" frameY="-2" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0003" x="2307" y="1366" width="363" height="686" frameX="-3" frameY="-2" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0004" x="2675" y="1366" width="364" height="684" frameX="-4" frameY="-4" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0005" x="2675" y="1366" width="364" height="684" frameX="-4" frameY="-4" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0006" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0007" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0008" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0009" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0010" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0011" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0012" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+	<SubTexture name="up0013" x="3044" y="1366" width="364" height="683" frameX="-4" frameY="-5" frameWidth="371" frameHeight="688"/>
+</TextureAtlas>

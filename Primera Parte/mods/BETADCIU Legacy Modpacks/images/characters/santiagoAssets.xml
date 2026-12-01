@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="santiago2.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="santiago down0000" x="0" y="0" width="370" height="457" pivotX="-32.15" pivotY="-23.25" frameX="-2" frameY="-8" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0001" x="0" y="0" width="370" height="457" frameX="-2" frameY="-8" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0002" x="375" y="0" width="368" height="465" frameX="0" frameY="0" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0003" x="375" y="0" width="368" height="465" frameX="0" frameY="0" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0004" x="375" y="0" width="368" height="465" frameX="0" frameY="0" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0005" x="375" y="0" width="368" height="465" frameX="0" frameY="0" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0006" x="375" y="0" width="368" height="465" frameX="0" frameY="0" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago down0007" x="375" y="0" width="368" height="465" frameX="0" frameY="0" frameWidth="372" frameHeight="465"/>
+	<SubTexture name="santiago idle0000" x="748" y="0" width="392" height="470" pivotX="12.7" pivotY="0.05" frameX="-9" frameY="-18" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0001" x="748" y="0" width="392" height="470" frameX="-9" frameY="-18" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0002" x="1145" y="0" width="409" height="466" frameX="0" frameY="-22" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0003" x="1145" y="0" width="409" height="466" frameX="0" frameY="-22" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0004" x="1559" y="0" width="400" height="482" frameX="-3" frameY="-6" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0005" x="1559" y="0" width="400" height="482" frameX="-3" frameY="-6" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0006" x="0" y="487" width="390" height="488" frameX="-11" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0007" x="0" y="487" width="390" height="488" frameX="-11" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0008" x="395" y="487" width="389" height="488" frameX="-12" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0009" x="395" y="487" width="389" height="488" frameX="-12" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0010" x="395" y="487" width="389" height="488" frameX="-12" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0011" x="395" y="487" width="389" height="488" frameX="-12" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0012" x="395" y="487" width="389" height="488" frameX="-12" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago idle0013" x="395" y="487" width="389" height="488" frameX="-12" frameY="0" frameWidth="409" frameHeight="488"/>
+	<SubTexture name="santiago left0000" x="789" y="487" width="393" height="487" pivotX="28.15" pivotY="-1.5" frameX="0" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0001" x="789" y="487" width="393" height="487" frameX="0" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0002" x="1187" y="487" width="394" height="487" frameX="-4" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0003" x="1187" y="487" width="394" height="487" frameX="-4" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0004" x="1187" y="487" width="394" height="487" frameX="-4" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0005" x="1187" y="487" width="394" height="487" frameX="-4" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0006" x="1187" y="487" width="394" height="487" frameX="-4" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago left0007" x="1187" y="487" width="394" height="487" frameX="-4" frameY="0" frameWidth="398" frameHeight="487"/>
+	<SubTexture name="santiago right0000" x="1586" y="487" width="410" height="493" pivotX="-21.95" pivotY="5" frameX="-13" frameY="0" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0001" x="1586" y="487" width="410" height="493" frameX="-13" frameY="0" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0002" x="0" y="985" width="412" height="483" frameX="0" frameY="-10" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0003" x="0" y="985" width="412" height="483" frameX="0" frameY="-10" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0004" x="0" y="985" width="412" height="483" frameX="0" frameY="-10" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0005" x="0" y="985" width="412" height="483" frameX="0" frameY="-10" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0006" x="0" y="985" width="412" height="483" frameX="0" frameY="-10" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago right0007" x="0" y="985" width="412" height="483" frameX="0" frameY="-10" frameWidth="423" frameHeight="493"/>
+	<SubTexture name="santiago up0000" x="417" y="985" width="384" height="522" pivotX="-12.1" pivotY="34.05"/>
+	<SubTexture name="santiago up0001" x="417" y="985" width="384" height="522"/>
+	<SubTexture name="santiago up0002" x="806" y="985" width="378" height="499" frameX="-4" frameY="-23" frameWidth="384" frameHeight="522"/>
+	<SubTexture name="santiago up0003" x="806" y="985" width="378" height="499" frameX="-4" frameY="-23" frameWidth="384" frameHeight="522"/>
+	<SubTexture name="santiago up0004" x="806" y="985" width="378" height="499" frameX="-4" frameY="-23" frameWidth="384" frameHeight="522"/>
+	<SubTexture name="santiago up0005" x="806" y="985" width="378" height="499" frameX="-4" frameY="-23" frameWidth="384" frameHeight="522"/>
+	<SubTexture name="santiago up0006" x="806" y="985" width="378" height="499" frameX="-4" frameY="-23" frameWidth="384" frameHeight="522"/>
+	<SubTexture name="santiago up0007" x="806" y="985" width="378" height="499" frameX="-4" frameY="-23" frameWidth="384" frameHeight="522"/>
+</TextureAtlas>

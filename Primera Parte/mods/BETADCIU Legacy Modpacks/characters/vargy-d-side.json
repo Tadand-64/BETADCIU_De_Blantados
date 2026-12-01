@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "var idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				21,
+				25
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-89,
+				23
+			],
+			"name": "var up",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				-10
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				4
+			],
+			"name": "var left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-25,
+				-34
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				-10,
+				-34
+			],
+			"name": "var down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-11,
+				3
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-63,
+				-5
+			],
+			"name": "var right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				12,
+				16
+			],
+			"anim": "kick",
+			"fps": 24,
+			"playerOffsets": [
+				-37,
+				14
+			],
+			"name": "var kick",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/vargy_dside",
+	"position": [
+		60,
+		285
+	],
+	"player_camera_position": [
+		50,
+		0
+	],
+	"playerposition": [
+		-40,
+		285
+	],
+	"healthicon": "vargy-d-side",
+	"flip_x": true,
+	"healthbar_colors": [
+		0,
+		204,
+		255
+	],
+	"camera_position": [
+		150,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

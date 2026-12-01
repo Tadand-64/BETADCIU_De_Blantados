@@ -1,0 +1,107 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "Kou Idle Pose",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				-60,
+				-15
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Kou Up Note",
+			"playerOffsets": [
+				0,
+				-15
+			]
+		},
+		{
+			"offsets": [
+				-100,
+				-60
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Kou Right Note",
+			"playerOffsets": [
+				-25,
+				-25
+			]
+		},
+		{
+			"offsets": [
+				-55,
+				-85
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Kou Down Note",
+			"playerOffsets": [
+				-25,
+				-85
+			]
+		},
+		{
+			"offsets": [
+				-45,
+				-25
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Kou Left Note",
+			"playerOffsets": [
+				20,
+				-60
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Kou_FNF_assetss",
+	"position": [
+		0,
+		250
+	],
+	"playerposition": [
+		30,
+		250
+	],
+	"healthicon": "kou",
+	"flip_x": false,
+	"healthbar_colors": [
+		21,
+		49,
+		63
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"playercamera_position": [
+		0,
+		75
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

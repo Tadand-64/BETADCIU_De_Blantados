@@ -1,0 +1,65 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="bgBloodSmall.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="bgBlood0000" x="0" y="0" width="640" height="360" pivotX="-373" pivotY="297.4"/>
+	<SubTexture name="bgBlood0001" x="642" y="0" width="640" height="360"/>
+	<SubTexture name="bgBlood0002" x="1284" y="0" width="640" height="360"/>
+	<SubTexture name="bgBlood0003" x="1926" y="0" width="640" height="360"/>
+	<SubTexture name="bgBlood0004" x="2568" y="0" width="640" height="360"/>
+	<SubTexture name="bgBlood0005" x="3210" y="0" width="640" height="360"/>
+	<SubTexture name="bgBlood0006" x="0" y="362" width="640" height="360"/>
+	<SubTexture name="bgBlood0007" x="642" y="362" width="640" height="360"/>
+	<SubTexture name="bgBlood0008" x="1284" y="362" width="640" height="360"/>
+	<SubTexture name="bgBlood0009" x="1926" y="362" width="640" height="360"/>
+	<SubTexture name="bgBlood0010" x="2568" y="362" width="640" height="360"/>
+	<SubTexture name="bgBlood0011" x="3210" y="362" width="640" height="360"/>
+	<SubTexture name="bgBlood0012" x="0" y="724" width="640" height="360"/>
+	<SubTexture name="bgBlood0013" x="642" y="724" width="640" height="360"/>
+	<SubTexture name="bgBlood0014" x="1284" y="724" width="640" height="360"/>
+	<SubTexture name="bgBlood0015" x="1926" y="724" width="640" height="360"/>
+	<SubTexture name="bgBlood0016" x="2568" y="724" width="640" height="360"/>
+	<SubTexture name="bgBlood0017" x="3210" y="724" width="640" height="360"/>
+	<SubTexture name="bgBlood0018" x="0" y="1086" width="640" height="360"/>
+	<SubTexture name="bgBlood0019" x="642" y="1086" width="640" height="360"/>
+	<SubTexture name="bgBlood0020" x="1284" y="1086" width="640" height="360"/>
+	<SubTexture name="bgBlood0021" x="1926" y="1086" width="640" height="360"/>
+	<SubTexture name="bgBlood0022" x="2568" y="1086" width="640" height="360"/>
+	<SubTexture name="bgBlood0023" x="3210" y="1086" width="640" height="360"/>
+	<SubTexture name="bgBlood0024" x="0" y="1448" width="640" height="360"/>
+	<SubTexture name="bgBlood0025" x="642" y="1448" width="640" height="360"/>
+	<SubTexture name="bgBlood0026" x="1284" y="1448" width="640" height="360"/>
+	<SubTexture name="bgBlood0027" x="1926" y="1448" width="640" height="360"/>
+	<SubTexture name="bgBlood0028" x="2568" y="1448" width="640" height="360"/>
+	<SubTexture name="bgBlood0029" x="3210" y="1448" width="640" height="360"/>
+	<SubTexture name="bgBlood0030" x="0" y="1810" width="640" height="360"/>
+	<SubTexture name="bgBlood0031" x="642" y="1810" width="640" height="360"/>
+	<SubTexture name="bgBlood0032" x="1284" y="1810" width="640" height="360"/>
+	<SubTexture name="bgBlood0033" x="1926" y="1810" width="640" height="360"/>
+	<SubTexture name="bgBlood0034" x="2568" y="1810" width="640" height="360"/>
+	<SubTexture name="bgBlood0035" x="3210" y="1810" width="640" height="360"/>
+	<SubTexture name="bgBlood0036" x="0" y="2172" width="640" height="360"/>
+	<SubTexture name="bgBlood0037" x="642" y="2172" width="640" height="360"/>
+	<SubTexture name="bgBlood0038" x="1284" y="2172" width="640" height="360"/>
+	<SubTexture name="bgBlood0039" x="1926" y="2172" width="640" height="360"/>
+	<SubTexture name="bgBlood0040" x="2568" y="2172" width="640" height="360"/>
+	<SubTexture name="bgBlood0041" x="3210" y="2172" width="640" height="360"/>
+	<SubTexture name="bgBlood0042" x="0" y="2534" width="640" height="360"/>
+	<SubTexture name="bgBlood0043" x="642" y="2534" width="640" height="360"/>
+	<SubTexture name="bgBlood0044" x="1284" y="2534" width="640" height="360"/>
+	<SubTexture name="bgBlood0045" x="1926" y="2534" width="640" height="360"/>
+	<SubTexture name="bgBlood0046" x="2568" y="2534" width="640" height="360"/>
+	<SubTexture name="bgBlood0047" x="3210" y="2534" width="640" height="360"/>
+	<SubTexture name="bgBlood0048" x="0" y="2896" width="640" height="360"/>
+	<SubTexture name="bgBlood0049" x="642" y="2896" width="640" height="360"/>
+	<SubTexture name="bgBlood0050" x="1284" y="2896" width="640" height="360"/>
+	<SubTexture name="bgBlood0051" x="1926" y="2896" width="640" height="360"/>
+	<SubTexture name="bgBlood0052" x="2568" y="2896" width="640" height="360"/>
+	<SubTexture name="bgBlood0053" x="3210" y="2896" width="640" height="360"/>
+	<SubTexture name="bgBlood0054" x="0" y="3258" width="640" height="360"/>
+	<SubTexture name="bgBlood0055" x="642" y="3258" width="640" height="360"/>
+	<SubTexture name="bgBlood0056" x="1284" y="3258" width="640" height="360"/>
+	<SubTexture name="bgBlood0057" x="1926" y="3258" width="640" height="360"/>
+	<SubTexture name="bgBlood0058" x="2568" y="3258" width="640" height="360"/>
+	<SubTexture name="bgBlood0059" x="3210" y="3258" width="640" height="360"/>
+</TextureAtlas>

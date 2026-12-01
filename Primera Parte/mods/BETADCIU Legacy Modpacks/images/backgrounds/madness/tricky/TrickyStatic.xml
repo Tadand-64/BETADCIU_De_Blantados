@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Smoke.png">
+<!-- Created with Kades Custom Converter -->
+<SubTexture name="static0000" x="0" y="0" width="320" height="180"/>
+<SubTexture name="static0001" x="0" y="180" width="320" height="180"/>
+<SubTexture name="static0002" x="0" y="360" width="320" height="180"/>
+</TextureAtlas>

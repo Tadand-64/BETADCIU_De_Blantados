@@ -1,0 +1,88 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				18,
+				7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "BF dies",
+			"playerOffsets": [
+				87,
+				7
+			]
+		},
+		{
+			"offsets": [
+				18,
+				7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "firstDeath",
+			"loop": false,
+			"name": "BF dies",
+			"playerOffsets": [
+				87,
+				7
+			]
+		},
+		{
+			"offsets": [
+				15,
+				4
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "deathLoop",
+			"loop": true,
+			"name": "BF Dead Loop",
+			"playerOffsets": [
+				87,
+				4
+			]
+		},
+		{
+			"offsets": [
+				15,
+				57
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "deathConfirm",
+			"loop": false,
+			"name": "BF Dead confirm",
+			"playerOffsets": [
+				87,
+				57
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ALOE_DEAD",
+	"noteSkin": "holofunk",
+	"position": [
+		0,
+		330
+	],
+	"playerposition": [
+		30,
+		330
+	],
+	"healthicon": "bf-aloe",
+	"flip_x": true,
+	"healthbar_colors": [
+		239,
+		113,
+		177
+	],
+	"camera_position": [
+		50,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

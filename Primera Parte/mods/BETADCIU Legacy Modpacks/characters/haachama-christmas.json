@@ -1,0 +1,108 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-70
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-70
+			],
+			"name": "monster idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				-140
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				20,
+				-140
+			],
+			"name": "monster down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-5,
+				-43
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-5,
+				-43
+			],
+			"name": "monster up note",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-61,
+				-84
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-61,
+				-84
+			],
+			"name": "Monster Right note",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-70
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				-70
+			],
+			"name": "Monster left note",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ChamaChristmas",
+	"position": [
+		-10,
+		70
+	],
+	"player_camera_position": [
+		30,
+		70
+	],
+	"playerposition": [
+		-10,
+		70
+	],
+	"healthicon": "haachama",
+	"flip_x": false,
+	"healthbar_colors": [
+		243,
+		255,
+		110
+	],
+	"camera_position": [
+		30,
+		70
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

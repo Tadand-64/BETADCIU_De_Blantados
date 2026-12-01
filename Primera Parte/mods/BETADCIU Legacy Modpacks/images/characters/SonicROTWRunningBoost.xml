@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="SonicROTWRunningBoost.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="BoostEffectFull0000" x="0" y="0" width="559" height="571" pivotX="-29.55" pivotY="-42" frameX="-69" frameY="0" frameWidth="648" frameHeight="573"/>
+	<SubTexture name="BoostEffectFull0001" x="564" y="0" width="633" height="573" frameX="0" frameY="0" frameWidth="648" frameHeight="573"/>
+	<SubTexture name="BoostEffectFull0002" x="1202" y="0" width="630" height="572" frameX="-18" frameY="0" frameWidth="648" frameHeight="573"/>
+</TextureAtlas>

@@ -1,0 +1,26 @@
+{
+	"storyName": "Pico G",
+	"hideFreeplay": false,
+	"weekBackground": "bruh",
+	"difficulties": "Easy, Normal, Hard",
+	"weekBefore": "tutorial",
+	"startUnlocked": true,
+	"weekCharacters": [
+		"",
+		"bf",
+		""
+	],
+	"songs": [
+		[
+			"Pico G",
+			"pico",
+			[
+				161,
+				161,
+				161
+			]
+		]
+	],
+	"hideStoryMode": true,
+	"weekName": "Pico G"
+}

@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "idle",
+			"indices": [],
+			"name": "idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				62,
+				-6
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "fan left",
+			"playerOffsets": [
+				62,
+				-6
+			]
+		},
+		{
+			"offsets": [
+				-95,
+				-6
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "fan right",
+			"playerOffsets": [
+				-95,
+				-6
+			]
+		},
+		{
+			"offsets": [
+				-78,
+				-7
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "fan down",
+			"playerOffsets": [
+				-78,
+				-7
+			]
+		},
+		{
+			"offsets": [
+				-96,
+				0
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"indices": [],
+			"name": "fan up",
+			"playerOffsets": [
+				-96,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/finn_roasting",
+	"position": [
+		70,
+		240
+	],
+	"playerposition": [
+		40,
+		240
+	],
+	"healthicon": "finn-roasting",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		255,
+		255
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1.3
+}

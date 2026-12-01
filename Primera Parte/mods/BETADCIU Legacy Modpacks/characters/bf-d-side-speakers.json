@@ -1,0 +1,183 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				25
+			],
+			"fps": 24,
+			"anim": "cheer",
+			"playerOffsets": [
+				1,
+				25
+			],
+			"indices": [],
+			"name": "GF Cheer"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-3
+			],
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				1,
+				-9
+			],
+			"indices": [],
+			"name": "GF left note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-10
+			],
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				0,
+				-9
+			],
+			"indices": [],
+			"name": "GF Down Note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				0
+			],
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				0,
+				1
+			],
+			"indices": [],
+			"name": "GF Up Note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-2,
+				-9
+			],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				0,
+				-2
+			],
+			"indices": [],
+			"name": "GF Right Note"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-3,
+				-10
+			],
+			"fps": 24,
+			"anim": "sad",
+			"playerOffsets": [
+				-3,
+				-9
+			],
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12
+			],
+			"name": "gf sad"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				0,
+				2
+			],
+			"fps": 24,
+			"anim": "scared",
+			"playerOffsets": [
+				0,
+				3
+			],
+			"indices": [],
+			"name": "GF FEAR"
+		},
+		{
+			"offsets": [
+				0,
+				-9
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "GF Dancing Beat",
+			"playerOffsets": [
+				0,
+				0
+			]
+		},
+		{
+			"offsets": [
+				0,
+				-9
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "GF Dancing Beat",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/BF_DSide_Speakers",
+	"position": [
+		0,
+		22
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		0,
+		22
+	],
+	"healthicon": "bf-d-side",
+	"flip_x": false,
+	"healthbar_colors": [
+		228,
+		85,
+		216
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

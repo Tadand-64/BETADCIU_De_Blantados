@@ -1,0 +1,14 @@
+{
+	"directory": "",
+	"defaultZoom": 0.55,
+	"isPixelStage": false,
+	"ratingSkin": ["ui/vloo/", ""],
+	"countdownAssets": ["ui/vloo/onyourmarks", "ui/vloo/ready", "ui/vloo/set", "ui/vloo/go"],
+
+	"boyfriend": [1120, 100],
+	"girlfriend": [400, 130],
+	"opponent": [100, 100],
+	"hide_girlfriend": false,
+
+	"camera_speed": 1
+}

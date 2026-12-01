@@ -1,0 +1,67 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="Chika.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Chika Down0000" x="0" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0001" x="0" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0002" x="302" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0003" x="302" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0004" x="604" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0005" x="604" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0006" x="906" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0007" x="906" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0008" x="1208" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0009" x="1208" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0010" x="1510" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Down0011" x="1510" y="0" width="302" height="538"/>
+	<SubTexture name="Chika Idle0000" x="1812" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0001" x="1812" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0002" x="2221" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0003" x="2221" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0004" x="2630" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0005" x="2630" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0006" x="3039" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0007" x="3039" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0008" x="3448" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0009" x="3448" y="0" width="409" height="611"/>
+	<SubTexture name="Chika Idle0010" x="0" y="611" width="409" height="611"/>
+	<SubTexture name="Chika Idle0011" x="0" y="611" width="409" height="611"/>
+	<SubTexture name="Chika Idle0012" x="409" y="611" width="409" height="611"/>
+	<SubTexture name="Chika Idle0013" x="409" y="611" width="409" height="611"/>
+	<SubTexture name="Chika Left0000" x="818" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0001" x="818" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0002" x="1279" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0003" x="1279" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0004" x="1740" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0005" x="1740" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0006" x="2201" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0007" x="2201" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0008" x="2662" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0009" x="2662" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0010" x="3123" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Left0011" x="3123" y="611" width="461" height="661"/>
+	<SubTexture name="Chika Right0000" x="0" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0001" x="0" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0002" x="522" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0003" x="522" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0004" x="1044" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0005" x="1044" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0006" x="1566" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0007" x="2088" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0008" x="2610" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0009" x="2610" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0010" x="3132" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Right0011" x="3132" y="1272" width="522" height="610"/>
+	<SubTexture name="Chika Up0000" x="3654" y="1272" width="306" height="681"/>
+	<SubTexture name="Chika Up0001" x="3654" y="1272" width="306" height="681"/>
+	<SubTexture name="Chika Up0002" x="0" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0003" x="0" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0004" x="306" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0005" x="306" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0006" x="612" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0007" x="612" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0008" x="918" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0009" x="918" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0010" x="1224" y="1953" width="306" height="681"/>
+	<SubTexture name="Chika Up0011" x="1224" y="1953" width="306" height="681"/>
+</TextureAtlas>

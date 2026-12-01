@@ -1,0 +1,124 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				172,
+				9
+			],
+			"loop": false,
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				148,
+				13
+			],
+			"name": "Tioda_Left",
+			"indices": []
+		},
+		{
+			"offsets": [
+				132,
+				-55
+			],
+			"loop": false,
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				132,
+				-55
+			],
+			"name": "Tioda_Down",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-6,
+				52
+			],
+			"loop": false,
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				52
+			],
+			"name": "Tioda_Up",
+			"indices": []
+		},
+		{
+			"offsets": [
+				75,
+				13
+			],
+			"loop": false,
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-125,
+				9
+			],
+			"name": "Tioda_Right",
+			"indices": []
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				0,
+				1
+			],
+			"name": "Tioda_Neutral",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Tioda",
+	"position": [
+		-10,
+		-30
+	],
+	"player_camera_position": [
+		300,
+		-20
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		10,
+		-30
+	],
+	"healthicon": "tioda",
+	"flip_x": false,
+	"healthbar_colors": [
+		155,
+		255,
+		46
+	],
+	"camera_position": [
+		-10,
+		-20
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

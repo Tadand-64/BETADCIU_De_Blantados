@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="mordecai-roasting.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="idle0000" x="0" y="0" width="214" height="525" pivotX="209.15" pivotY="272.05" frameX="0" frameY="-31" frameWidth="437" frameHeight="557"/>
+	<SubTexture name="idle0001" x="219" y="0" width="426" height="544" frameX="0" frameY="-13" frameWidth="437" frameHeight="557"/>
+	<SubTexture name="idle0002" x="650" y="0" width="437" height="550" frameX="0" frameY="-7" frameWidth="437" frameHeight="557"/>
+	<SubTexture name="idle0003" x="1092" y="0" width="437" height="552" frameX="0" frameY="-4" frameWidth="437" frameHeight="557"/>
+	<SubTexture name="idle0004" x="1534" y="0" width="437" height="556" frameX="0" frameY="0" frameWidth="437" frameHeight="557"/>
+	<SubTexture name="idle0005" x="1976" y="0" width="205" height="556" frameX="0" frameY="0" frameWidth="437" frameHeight="557"/>
+	<SubTexture name="mordo down0000" x="0" y="561" width="328" height="539" pivotX="261.1" pivotY="272.05" frameX="-4" frameY="-17" frameWidth="332" frameHeight="556"/>
+	<SubTexture name="mordo down0001" x="333" y="561" width="328" height="556" frameX="0" frameY="0" frameWidth="332" frameHeight="556"/>
+	<SubTexture name="mordo left0000" x="666" y="561" width="247" height="556" pivotX="217.65" pivotY="272.05" frameX="0" frameY="0" frameWidth="268" frameHeight="556"/>
+	<SubTexture name="mordo left0001" x="918" y="561" width="257" height="556" frameX="-11" frameY="0" frameWidth="268" frameHeight="556"/>
+	<SubTexture name="mordo right0000" x="1180" y="561" width="206" height="556" pivotX="206.4" pivotY="272.05" frameX="-8" frameY="0" frameWidth="214" frameHeight="556"/>
+	<SubTexture name="mordo right0001" x="1391" y="561" width="202" height="556" frameX="0" frameY="0" frameWidth="214" frameHeight="556"/>
+	<SubTexture name="mordo up0000" x="1598" y="561" width="302" height="577" pivotX="266.25" pivotY="291" frameX="0" frameY="0" frameWidth="317" frameHeight="577"/>
+	<SubTexture name="mordo up0001" x="1905" y="561" width="315" height="556" frameX="-2" frameY="-19" frameWidth="317" frameHeight="577"/>
+</TextureAtlas>

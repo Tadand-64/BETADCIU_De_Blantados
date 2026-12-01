@@ -1,0 +1,26 @@
+{
+	"strumAnimations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "confirm"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "pressed"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "static"
+		}
+	],
+	"rgbEnabled": false
+}

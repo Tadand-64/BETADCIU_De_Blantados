@@ -1,0 +1,138 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				15,
+				-27
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-49,
+				-19
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				5
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-46,
+				-19
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterIdle0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-3,
+				-3
+			],
+			"anim": "idletransition",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterIdleTransition0",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				6,
+				2
+			],
+			"anim": "ohlordy",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "EduardoEnterOhLordy",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SlideEduardo_NoBg",
+	"position": [
+		50,
+		140
+	],
+	"player_camera_position": [
+		0,
+		0
+	],
+	"playerposition": [
+		-100,
+		50
+	],
+	"healthicon": "eduardo-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		17,
+		113,
+		43
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1.1
+}

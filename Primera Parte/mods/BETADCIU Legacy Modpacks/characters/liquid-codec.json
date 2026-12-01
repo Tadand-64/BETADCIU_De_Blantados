@@ -1,0 +1,153 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				147,
+				-15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "liquid chris left",
+			"playerOffsets": [
+				-25,
+				-12
+			]
+		},
+		{
+			"offsets": [
+				147,
+				-76
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "liquid chris down",
+			"playerOffsets": [
+				-60,
+				-46
+			]
+		},
+		{
+			"offsets": [
+				84,
+				31
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "liquid chris up",
+			"playerOffsets": [
+				-49,
+				41
+			]
+		},
+		{
+			"offsets": [
+				95,
+				-12
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "liquid chris right",
+			"playerOffsets": [
+				-65,
+				-5
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "liquid chris idle",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"offsets": [
+				0,
+				12
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "chuckle",
+			"indices": [],
+			"name": "liquid chris chuckle",
+			"playerOffsets": [
+				-13,
+				12
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				12
+			],
+			"anim": "backtoidle",
+			"fps": 24,
+			"playerOffsets": [
+				-13,
+				12
+			],
+			"name": "liquid chris back to idle",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/liquid_codec",
+	"position": [
+		50,
+		-50
+	],
+	"player_camera_position": [
+		100,
+		0
+	],
+	"playerposition": [
+		-150,
+		-50
+	],
+	"healthicon": "liquid",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		153,
+		51
+	],
+	"camera_position": [
+		-100,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 1
+}

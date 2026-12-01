@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "MattIdle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				40
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-16,
+				40
+			],
+			"name": "MattUp",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-49,
+				7
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-6,
+				-10
+			],
+			"name": "MattRight",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-22,
+				-8
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				5
+			],
+			"name": "MattLeft",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-30,
+				-77
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				20,
+				-76
+			],
+			"name": "MattDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-56,
+				4
+			],
+			"anim": "hey",
+			"fps": 24,
+			"playerOffsets": [
+				43,
+				4
+			],
+			"name": "MattHEY",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/matt_c",
+	"position": [
+		-20,
+		40
+	],
+	"playerposition": [
+		50,
+		40
+	],
+	"healthicon": "matt-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		187,
+		70,
+		204
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

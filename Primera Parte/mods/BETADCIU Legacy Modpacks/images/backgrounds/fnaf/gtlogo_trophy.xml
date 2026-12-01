@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="gtlogo_arc_glow.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="trophy0000" x="0" y="0" width="293" height="323" pivotX="55" pivotY="287.45"/>
+	<SubTexture name="trophy0001" x="293" y="0" width="293" height="323"/>
+</TextureAtlas>

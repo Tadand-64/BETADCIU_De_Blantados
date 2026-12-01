@@ -1,0 +1,3 @@
+tord-in-bot
+slide-edd
+edd-c-extras

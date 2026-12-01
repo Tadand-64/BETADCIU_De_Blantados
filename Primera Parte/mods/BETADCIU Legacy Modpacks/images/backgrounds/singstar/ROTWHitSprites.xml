@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="ROTWHitSprites.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Sonic Getting Hit0000" x="0" y="0" width="604" height="570" pivotX="240.95" pivotY="205.75"/>
+	<SubTexture name="Sonic Getting Hit0001" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0002" x="0" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0003" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0004" x="0" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0005" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0006" x="0" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0007" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0008" x="0" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0009" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0010" x="0" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0011" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0012" x="0" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Getting Hit0013" x="609" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0000" x="1218" y="0" width="604" height="570" pivotX="240.95" pivotY="205.75"/>
+	<SubTexture name="Sonic Hit0001" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0002" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0003" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0004" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0005" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0006" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0007" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0008" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0009" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0010" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0011" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0012" x="1218" y="0" width="604" height="570"/>
+	<SubTexture name="Sonic Hit0013" x="1218" y="0" width="604" height="570"/>
+</TextureAtlas>

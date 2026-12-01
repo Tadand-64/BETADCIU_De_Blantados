@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="microphonePaintbrush.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="microphone Paintbrush0000" x="0" y="0" width="150" height="170" pivotX="16.7" pivotY="15.75" frameX="-1" frameY="0" frameWidth="151" frameHeight="178"/>
+	<SubTexture name="microphone Paintbrush0001" x="155" y="0" width="151" height="174" frameX="0" frameY="-4" frameWidth="151" frameHeight="178"/>
+	<SubTexture name="microphone Paintbrush0002" x="0" y="179" width="151" height="152" frameX="0" frameY="-2" frameWidth="151" frameHeight="178"/>
+	<SubTexture name="microphone Paintbrush0003" x="156" y="179" width="148" height="148" frameX="-3" frameY="-6" frameWidth="151" frameHeight="178"/>
+</TextureAtlas>

@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="spy.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="Spy Down0000" x="0" y="0" width="392" height="731" pivotX="0" pivotY="0"/>
+	<SubTexture name="Spy Down0001" x="0" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0002" x="397" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0003" x="397" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0004" x="794" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0005" x="794" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0006" x="1191" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0007" x="1191" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0008" x="1588" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0009" x="1588" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Down0010" x="1588" y="0" width="392" height="731"/>
+	<SubTexture name="Spy Idle0000" x="1985" y="0" width="430" height="737" pivotX="0" pivotY="0"/>
+	<SubTexture name="Spy Idle0001" x="1985" y="0" width="430" height="737"/>
+	<SubTexture name="Spy Idle0002" x="2420" y="0" width="430" height="737"/>
+	<SubTexture name="Spy Idle0003" x="2420" y="0" width="430" height="737"/>
+	<SubTexture name="Spy Idle0004" x="0" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0005" x="0" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0006" x="435" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0007" x="435" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0008" x="870" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0009" x="870" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0010" x="1305" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0011" x="1305" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0012" x="1740" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Idle0013" x="1740" y="742" width="430" height="737"/>
+	<SubTexture name="Spy Left0000" x="2175" y="742" width="402" height="711" pivotX="0" pivotY="0"/>
+	<SubTexture name="Spy Left0001" x="2175" y="742" width="402" height="711"/>
+	<SubTexture name="Spy Left0002" x="2582" y="742" width="402" height="711"/>
+	<SubTexture name="Spy Left0003" x="2582" y="742" width="402" height="711"/>
+	<SubTexture name="Spy Left0004" x="0" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Left0005" x="0" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Left0006" x="407" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Left0007" x="407" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Left0008" x="814" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Left0009" x="814" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Left0010" x="814" y="1484" width="402" height="711"/>
+	<SubTexture name="Spy Right0000" x="1221" y="1484" width="631" height="756" pivotX="0" pivotY="0"/>
+	<SubTexture name="Spy Right0001" x="1221" y="1484" width="631" height="756"/>
+	<SubTexture name="Spy Right0002" x="1857" y="1484" width="631" height="756"/>
+	<SubTexture name="Spy Right0003" x="1857" y="1484" width="631" height="756"/>
+	<SubTexture name="Spy Right0004" x="2493" y="1484" width="631" height="756"/>
+	<SubTexture name="Spy Right0005" x="2493" y="1484" width="631" height="756"/>
+	<SubTexture name="Spy Right0006" x="0" y="2245" width="631" height="756"/>
+	<SubTexture name="Spy Right0007" x="636" y="2245" width="631" height="756"/>
+	<SubTexture name="Spy Right0008" x="1272" y="2245" width="631" height="756"/>
+	<SubTexture name="Spy Right0009" x="1908" y="2245" width="631" height="756"/>
+	<SubTexture name="Spy Right0010" x="1272" y="2245" width="631" height="756"/>
+	<SubTexture name="Spy Up0000" x="2544" y="2245" width="447" height="748" pivotX="0" pivotY="0"/>
+	<SubTexture name="Spy Up0001" x="2544" y="2245" width="447" height="748"/>
+	<SubTexture name="Spy Up0002" x="0" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0003" x="0" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0004" x="452" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0005" x="904" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0006" x="1356" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0007" x="1808" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0008" x="1356" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0009" x="1808" y="3006" width="447" height="748"/>
+	<SubTexture name="Spy Up0010" x="2260" y="3006" width="447" height="748"/>
+</TextureAtlas>

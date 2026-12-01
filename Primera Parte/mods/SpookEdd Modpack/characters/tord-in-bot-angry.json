@@ -1,0 +1,123 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-45,
+				-9
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "TordIdle",
+			"indices": [],
+			"playerOffsets": [
+				-45,
+				-9
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				1,
+				0
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "TordLeft",
+			"indices": [],
+			"playerOffsets": [
+				1,
+				0
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-15
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "TordDown",
+			"indices": [],
+			"playerOffsets": [
+				-20,
+				-15
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-137,
+				51
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "TordUp",
+			"indices": [],
+			"playerOffsets": [
+				-137,
+				51
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-45,
+				-15
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "TordRight",
+			"indices": [],
+			"playerOffsets": [
+				-45,
+				-15
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-45,
+				10
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"name": "TordButtonPress",
+			"indices": [],
+			"playerOffsets": [
+				-45,
+				10
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/TordInBotAngry",
+	"position": [
+		-510,
+		-30
+	],
+	"player_camera_position": [
+		20,
+		0
+	],
+	"playerposition": [
+		-510,
+		-30
+	],
+	"healthicon": "tord-c-angry",
+	"flip_x": false,
+	"healthbar_colors": [
+		217,
+		18,
+		76
+	],
+	"camera_position": [
+		20,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"isPlayerChar": false,
+	"scale": 0.8
+}

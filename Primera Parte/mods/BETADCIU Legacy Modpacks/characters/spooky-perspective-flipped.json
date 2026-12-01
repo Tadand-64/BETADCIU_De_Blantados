@@ -1,0 +1,185 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				125,
+				-68
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				-10,
+				-68
+			],
+			"indices": [],
+			"name": "Sing_Down"
+		},
+		{
+			"offsets": [
+				127,
+				97
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				-77,
+				97
+			],
+			"indices": [],
+			"name": "Sing_Up"
+		},
+		{
+			"offsets": [
+				124,
+				-57
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"playerOffsets": [
+				-14,
+				-57
+			],
+			"indices": [],
+			"name": "Down"
+		},
+		{
+			"offsets": [
+				133,
+				106
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"playerOffsets": [
+				-77,
+				106
+			],
+			"indices": [],
+			"name": "Up"
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"name": "Idle"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				27,
+				-32
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-114,
+				61
+			],
+			"name": "Sing_Left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				17,
+				-38
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				-116,
+				92
+			],
+			"name": "Left_Miss",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				251,
+				92
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"playerOffsets": [
+				81,
+				-36
+			],
+			"name": "Right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				250,
+				60
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				81,
+				-31
+			],
+			"name": "Sing_Right_Flip",
+			"indices": [
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/SpookeezPhase3_Perspective_Flipped",
+	"position": [
+		40,
+		50
+	],
+	"player_camera_position": [
+		80,
+		-30
+	],
+	"playerposition": [
+		-50,
+		50
+	],
+	"healthicon": "spooky",
+	"flip_x": true,
+	"healthbar_colors": [
+		213,
+		126,
+		0
+	],
+	"camera_position": [
+		30,
+		-30
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1.1
+}

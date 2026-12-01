@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="veryback.png">
+	<!-- Created with Adobe Animate version 21.0.6.41649 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="stage trolls the third0000" x="0" y="0" width="3046" height="730" pivotX="176.3" pivotY="-306.9" frameX="-38" frameY="0" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0001" x="0" y="0" width="3046" height="730" frameX="-38" frameY="0" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0002" x="0" y="735" width="3122" height="705" frameX="0" frameY="-32" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0003" x="0" y="735" width="3122" height="705" frameX="0" frameY="-32" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0004" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0005" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0006" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0007" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0008" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0009" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0010" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0011" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0012" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+	<SubTexture name="stage trolls the third0013" x="0" y="1445" width="3112" height="711" frameX="-5" frameY="-24" frameWidth="3122" frameHeight="737"/>
+</TextureAtlas>

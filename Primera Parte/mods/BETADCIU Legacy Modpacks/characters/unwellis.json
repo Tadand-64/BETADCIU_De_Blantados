@@ -1,0 +1,133 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				-100,
+				0
+			],
+			"anim": "dropdown",
+			"fps": 12,
+			"playerOffsets": [
+				-100,
+				0
+			],
+			"name": "EllisDropsDown",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-110,
+				10
+			],
+			"anim": "idle-alt",
+			"fps": 12,
+			"playerOffsets": [
+				-110,
+				10
+			],
+			"name": "EllisIsNowHereIdle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				7,
+				11
+			],
+			"loop": false,
+			"fps": 12,
+			"anim": "singUP",
+			"playerOffsets": [
+				7,
+				11
+			],
+			"indices": [],
+			"name": "EllisUpPose"
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-18,
+				7
+			],
+			"anim": "singDOWN",
+			"fps": 12,
+			"playerOffsets": [
+				-18,
+				7
+			],
+			"name": "EllisDownPose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				111,
+				30
+			],
+			"anim": "singLEFT",
+			"fps": 12,
+			"playerOffsets": [
+				111,
+				30
+			],
+			"name": "EllisLeftPose",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-138,
+				21
+			],
+			"anim": "singRIGHT",
+			"fps": 12,
+			"playerOffsets": [
+				-138,
+				21
+			],
+			"name": "EllisRightPose",
+			"indices": []
+		},
+		{
+			"offsets": [
+				-110,
+				10
+			],
+			"indices": [],
+			"fps": 12,
+			"anim": "idle",
+			"loop": false,
+			"name": "EllisIsNowHereIdle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": true,
+	"image": "characters/unwellissheet",
+	"position": [
+		0,
+		0
+	],
+	"playerposition": [
+		0,
+		0
+	],
+	"healthicon": "bf",
+	"flip_x": false,
+	"healthbar_colors": [
+		75,
+		222,
+		26
+	],
+	"camera_position": [
+		-200,
+		-300
+	],
+	"noteSkin": null,
+	"sing_duration": 6.1,
+	"scale": 1.5
+}

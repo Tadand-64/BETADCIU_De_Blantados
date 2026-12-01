@@ -1,0 +1,124 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "EduardoIdle",
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				-7
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"name": "EduardoLeft",
+			"playerOffsets": [
+				8,
+				-6
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				13,
+				-21
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "EduardoDown",
+			"playerOffsets": [
+				13,
+				-21
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-15,
+				20
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "EduardoUp",
+			"playerOffsets": [
+				-17,
+				20
+			],
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-1,
+				-6
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"name": "EduardoRight",
+			"playerOffsets": [
+				0,
+				-7
+			],
+			"indices": []
+		},
+		{
+			"offsets": [
+				-2,
+				6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "pissed",
+			"loop": false,
+			"name": "EduardoPissed",
+			"playerOffsets": [
+				-3,
+				6
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Eduardo_C_Angry",
+	"position": [
+		40,
+		90
+	],
+	"player_camera_position": [
+		110,
+		0
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		40,
+		90
+	],
+	"healthicon": "eduardo-c",
+	"flip_x": false,
+	"healthbar_colors": [
+		17,
+		113,
+		43
+	],
+	"camera_position": [
+		50,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4.00000000000001,
+	"isPlayerChar": false,
+	"scale": 1
+}

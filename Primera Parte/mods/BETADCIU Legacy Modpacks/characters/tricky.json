@@ -1,0 +1,118 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				95,
+				-3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "Sing Up",
+			"playerOffsets": [
+				-111,
+				-3
+			]
+		},
+		{
+			"offsets": [
+				36,
+				-110
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "Sing Right",
+			"playerOffsets": [
+				-41,
+				-2
+			]
+		},
+		{
+			"offsets": [
+				19,
+				-25
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "Sing Down",
+			"playerOffsets": [
+				66,
+				-20
+			]
+		},
+		{
+			"offsets": [
+				156,
+				-3
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "Sing Left",
+			"playerOffsets": [
+				250,
+				-111
+			]
+		},
+		{
+			"offsets": [
+				25,
+				-28
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN-alt",
+			"loop": false,
+			"name": "Scream",
+			"playerOffsets": [
+				106,
+				-28
+			]
+		},
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": true,
+			"name": "Idle",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/tricky",
+	"position": [
+		-90,
+		60
+	],
+	"playerposition": [
+		-120,
+		60
+	],
+	"healthicon": "tricky",
+	"flip_x": false,
+	"healthbar_colors": [
+		24,
+		95,
+		64
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}

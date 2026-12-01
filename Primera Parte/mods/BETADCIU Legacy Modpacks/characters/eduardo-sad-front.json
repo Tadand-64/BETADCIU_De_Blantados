@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "idle",
+			"loop": false,
+			"name": "EduardoIdle"
+		},
+		{
+			"offsets": [
+				0,
+				-7
+			],
+			"playerOffsets": [
+				8,
+				-6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "EduardoLeft"
+		},
+		{
+			"offsets": [
+				13,
+				-21
+			],
+			"playerOffsets": [
+				13,
+				-21
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singDOWN",
+			"loop": false,
+			"name": "EduardoDown"
+		},
+		{
+			"offsets": [
+				-15,
+				20
+			],
+			"playerOffsets": [
+				-17,
+				20
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singUP",
+			"loop": false,
+			"name": "EduardoUp"
+		},
+		{
+			"offsets": [
+				-1,
+				-6
+			],
+			"playerOffsets": [
+				0,
+				-7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "EduardoRight"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/EduardoSadFront",
+	"position": [
+		10,
+		90
+	],
+	"healthicon": "eduardo-sad-front",
+	"flip_x": false,
+	"healthbar_colors": [
+		17,
+		113,
+		43
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4.00000000000001,
+	"scale": 1
+}

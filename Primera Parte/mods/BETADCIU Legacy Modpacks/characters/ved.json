@@ -1,0 +1,183 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "idle",
+			"indices": []
+		},
+		{
+			"offsets": [
+				60,
+				-170
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"playerOffsets": [
+				30,
+				-180
+			],
+			"indices": [],
+			"name": "down0"
+		},
+		{
+			"offsets": [
+				-50,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"playerOffsets": [
+				-50,
+				0
+			],
+			"indices": [],
+			"name": "left0"
+		},
+		{
+			"offsets": [
+				170,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"playerOffsets": [
+				303,
+				49
+			],
+			"indices": [],
+			"name": "right0"
+		},
+		{
+			"offsets": [
+				91,
+				135
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"playerOffsets": [
+				58,
+				131
+			],
+			"indices": [],
+			"name": "up0"
+		},
+		{
+			"offsets": [
+				80,
+				-173
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"playerOffsets": [
+				3,
+				-180
+			],
+			"indices": [],
+			"name": "downmiss"
+		},
+		{
+			"offsets": [
+				90,
+				156
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"playerOffsets": [
+				58,
+				157
+			],
+			"indices": [],
+			"name": "upmiss"
+		},
+		{
+			"offsets": [
+				159,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"playerOffsets": [
+				300,
+				50
+			],
+			"indices": [],
+			"name": "rightmiss"
+		},
+		{
+			"offsets": [
+				-50,
+				50
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"playerOffsets": [
+				-40,
+				0
+			],
+			"indices": [],
+			"name": "leftmiss"
+		},
+		{
+			"loop": true,
+			"offsets": [
+				33,
+				-13
+			],
+			"anim": "ring",
+			"fps": 24,
+			"playerOffsets": [
+				102,
+				-13
+			],
+			"name": "call",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/ved",
+	"position": [
+		70,
+		160
+	],
+	"player_camera_position": [
+		170,
+		-20
+	],
+	"playerposition": [
+		80,
+		160
+	],
+	"healthicon": "ved",
+	"flip_x": false,
+	"healthbar_colors": [
+		245,
+		63,
+		108
+	],
+	"camera_position": [
+		-20,
+		20
+	],
+	"noteSkin": "",
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

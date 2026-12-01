@@ -1,0 +1,19 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TextureAtlas imagePath="RightCrowd.png">
+	<!-- Created with Adobe Animate version 20.0.3.25487 -->
+	<!-- http://www.adobe.com/products/animate.html -->
+	<SubTexture name="RightCrowd0000" x="10" y="10" width="1593" height="1095" frameX="-32" frameY="-6" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0001" x="10" y="10" width="1593" height="1095" frameX="-32" frameY="-6" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0002" x="1613" y="10" width="1618" height="1102" frameX="-9" frameY="0" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0003" x="1613" y="10" width="1618" height="1102" frameX="-9" frameY="0" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0004" x="10" y="1122" width="1620" height="1096" frameX="-5" frameY="-7" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0005" x="10" y="1122" width="1620" height="1096" frameX="-5" frameY="-7" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0006" x="1640" y="1122" width="1625" height="1100" frameX="0" frameY="-3" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0007" x="1640" y="1122" width="1625" height="1100" frameX="0" frameY="-3" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0008" x="10" y="2232" width="1618" height="1098" frameX="-7" frameY="-5" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0009" x="10" y="2232" width="1618" height="1098" frameX="-7" frameY="-5" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0010" x="1638" y="2232" width="1600" height="1096" frameX="-24" frameY="-6" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0011" x="1638" y="2232" width="1600" height="1096" frameX="-24" frameY="-6" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0012" x="10" y="10" width="1593" height="1095" frameX="-32" frameY="-6" frameWidth="1627" frameHeight="1103"/>
+	<SubTexture name="RightCrowd0013" x="10" y="10" width="1593" height="1095" frameX="-32" frameY="-6" frameWidth="1627" frameHeight="1103"/>
+</TextureAtlas>

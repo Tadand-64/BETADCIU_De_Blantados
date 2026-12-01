@@ -1,0 +1,17 @@
+{
+	"directory": "tbd",
+	"defaultZoom": 0.65,
+	"isPixelStage": false,
+
+	"boyfriend": [1000, 100],
+	"girlfriend": [400, 130],
+	"opponent": [-50, 100],
+	"hide_girlfriend": true,
+	"ratingSkin": ["ui/flavorrave/", ""],
+
+	"camera_boyfriend": [0, 0],
+	"camera_opponent": [0, 0],
+	"camera_girlfriend": [0, 0],
+	"camera_center": [737, 360],
+	"camera_speed": 1
+}

@@ -1,0 +1,203 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				3,
+				20
+			],
+			"anim": "idle",
+			"fps": 24,
+			"name": "solid idle",
+			"indices": [],
+			"playerOffsets": [
+				3,
+				20
+			]
+		},
+		{
+			"loop": true,
+			"offsets": [
+				3,
+				20
+			],
+			"anim": "idle-loop",
+			"fps": 24,
+			"name": "solid idle",
+			"indices": [
+				9,
+				10,
+				11,
+				12
+			],
+			"playerOffsets": [
+				3,
+				20
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-10,
+				88
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"name": "solid chris up note",
+			"indices": [],
+			"playerOffsets": [
+				-15,
+				88
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-9,
+				5
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"name": "solid chris down note",
+			"indices": [],
+			"playerOffsets": [
+				34,
+				5
+			]
+		},
+		{
+			"offsets": [
+				21,
+				21
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"name": "solid chris left note",
+			"playerOffsets": [
+				22,
+				16
+			]
+		},
+		{
+			"offsets": [
+				-3,
+				15
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"name": "solid chris right note",
+			"playerOffsets": [
+				3,
+				22
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				6,
+				8
+			],
+			"anim": "singDOWNmiss",
+			"fps": 24,
+			"name": "solid down miss",
+			"indices": [],
+			"playerOffsets": [
+				29,
+				8
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				89
+			],
+			"anim": "singUPmiss",
+			"fps": 24,
+			"name": "solid up miss",
+			"indices": [],
+			"playerOffsets": [
+				-7,
+				89
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-4,
+				52
+			],
+			"anim": "singRIGHTmiss",
+			"fps": 24,
+			"name": "solidmissrighth",
+			"indices": [],
+			"playerOffsets": [
+				5,
+				60
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				18,
+				57
+			],
+			"anim": "singLEFTmiss",
+			"fps": 24,
+			"name": "solidmissleft",
+			"indices": [],
+			"playerOffsets": [
+				24,
+				54
+			]
+		},
+		{
+			"offsets": [
+				7,
+				40
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "stop",
+			"loop": false,
+			"name": "solid STOP",
+			"playerOffsets": [
+				0,
+				0
+			]
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/solid_codec",
+	"position": [
+		30,
+		290
+	],
+	"player_camera_position": [
+		150,
+		0
+	],
+	"playerposition": [
+		-70,
+		290
+	],
+	"healthicon": "solid",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		55,
+		60
+	],
+	"camera_position": [
+		150,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"isPlayerChar": true,
+	"scale": 1
+}

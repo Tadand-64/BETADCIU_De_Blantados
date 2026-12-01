@@ -1,0 +1,157 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceLeft",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "madoka_idle",
+			"indices": [
+				30,
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "danceRight",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "madoka_idle",
+			"indices": [
+				14,
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			]
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-50,
+				10
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				-65,
+				-6
+			],
+			"name": "madoka_right",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				163,
+				-7
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				202,
+				11
+			],
+			"name": "madoka_left",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				-20,
+				-46
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				34,
+				-44
+			],
+			"name": "madoka_down",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				80,
+				87
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-63,
+				87
+			],
+			"name": "madoka_up",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/madoka",
+	"position": [
+		50,
+		140
+	],
+	"player_camera_position": [
+		200,
+		50
+	],
+	"spriteType": "SPARROW",
+	"playerposition": [
+		40,
+		110
+	],
+	"healthicon": "madoka",
+	"flip_x": false,
+	"healthbar_colors": [
+		251,
+		168,
+		188
+	],
+	"camera_position": [
+		100,
+		0
+	],
+	"noteSkin": "holyQuintet",
+	"sing_duration": 4,
+	"isPlayerChar": false,
+	"scale": 1
+}

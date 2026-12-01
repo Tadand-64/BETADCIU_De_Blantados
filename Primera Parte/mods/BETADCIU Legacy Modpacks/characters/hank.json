@@ -1,0 +1,162 @@
+{
+	"animations": [
+		{
+			"loop": false,
+			"offsets": [
+				0,
+				0
+			],
+			"anim": "idle",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "Hank Idle",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				4,
+				4
+			],
+			"anim": "singUP",
+			"fps": 24,
+			"playerOffsets": [
+				-20,
+				4
+			],
+			"name": "Hank Up note",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				110,
+				14
+			],
+			"anim": "singRIGHT",
+			"fps": 24,
+			"playerOffsets": [
+				0,
+				14
+			],
+			"name": "Hank right note",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				70,
+				20
+			],
+			"anim": "singDOWN",
+			"fps": 24,
+			"playerOffsets": [
+				50,
+				20
+			],
+			"name": "Hank Down Note",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				330,
+				20
+			],
+			"anim": "singLEFT",
+			"fps": 24,
+			"playerOffsets": [
+				100,
+				10
+			],
+			"name": "Hank Left Note",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				20,
+				0
+			],
+			"anim": "singUP-alt",
+			"fps": 24,
+			"playerOffsets": [
+				510,
+				0
+			],
+			"name": "Hank Up shoot",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				52,
+				10
+			],
+			"anim": "singDOWN-alt",
+			"fps": 24,
+			"playerOffsets": [
+				552,
+				10
+			],
+			"name": "Hank Down Shoot",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				50,
+				15
+			],
+			"anim": "singLEFT-alt",
+			"fps": 24,
+			"playerOffsets": [
+				560,
+				15
+			],
+			"name": "Hank Left Shoot",
+			"indices": []
+		},
+		{
+			"loop": false,
+			"offsets": [
+				10,
+				14
+			],
+			"anim": "singRIGHT-alt",
+			"fps": 24,
+			"playerOffsets": [
+				360,
+				14
+			],
+			"name": "Hank right shoot",
+			"indices": []
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/hank_assets",
+	"position": [
+		0,
+		180
+	],
+	"playerposition": [
+		-10,
+		180
+	],
+	"healthicon": "hank",
+	"flip_x": false,
+	"healthbar_colors": [
+		255,
+		0,
+		0
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

@@ -1,0 +1,103 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				0,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"playerOffsets": [
+				0,
+				0
+			],
+			"name": "idle"
+		},
+		{
+			"offsets": [
+				-10,
+				-24
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"playerOffsets": [
+				27,
+				-24
+			],
+			"name": "down"
+		},
+		{
+			"offsets": [
+				-11,
+				40
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"playerOffsets": [
+				-3,
+				40
+			],
+			"name": "up"
+		},
+		{
+			"offsets": [
+				-60,
+				5
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [],
+			"playerOffsets": [
+				37,
+				8
+			],
+			"name": "right"
+		},
+		{
+			"offsets": [
+				51,
+				8
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [],
+			"playerOffsets": [
+				80,
+				5
+			],
+			"name": "left"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Lylace",
+	"position": [
+		-80,
+		70
+	],
+	"playerposition": [
+		-50,
+		70
+	],
+	"healthicon": "lylace",
+	"flip_x": false,
+	"healthbar_colors": [
+		233,
+		131,
+		-2147483648
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"noteSkin": null,
+	"sing_duration": 4,
+	"scale": 1
+}
