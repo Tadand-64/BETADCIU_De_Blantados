@@ -1,0 +1,284 @@
+{
+	"animations": [
+		{
+			"offsets": [
+				-11,
+				-3
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFTmiss",
+			"indices": [],
+			"name": "Lexi Left Miss"
+		},
+		{
+			"offsets": [
+				-9,
+				-4
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singLEFT",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "Lexi Left"
+		},
+		{
+			"offsets": [
+				-42,
+				14
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHT",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "Lexi Right"
+		},
+		{
+			"offsets": [
+				-35,
+				11
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "Lexi Up"
+		},
+		{
+			"offsets": [
+				-50,
+				9
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14,
+				15
+			],
+			"name": "Lexi Down"
+		},
+		{
+			"offsets": [
+				-14,
+				10
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "scared",
+			"indices": [],
+			"name": "Lexi Fear"
+		},
+		{
+			"offsets": [
+				-52,
+				9
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singDOWNmiss",
+			"indices": [],
+			"name": "Lexi Down Miss"
+		},
+		{
+			"offsets": [
+				-36,
+				12
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singUPmiss",
+			"indices": [],
+			"name": "Lexi Up Miss"
+		},
+		{
+			"offsets": [
+				-45,
+				13
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "singRIGHTmiss",
+			"indices": [],
+			"name": "Lexi Right Miss"
+		},
+		{
+			"offsets": [
+				-44,
+				1
+			],
+			"loop": true,
+			"fps": 24,
+			"anim": "hey",
+			"indices": [],
+			"name": "Lexi Hey"
+		},
+		{
+			"offsets": [
+				132,
+				182
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "firstDeath",
+			"indices": [],
+			"name": "Lexi Die"
+		},
+		{
+			"offsets": [
+				-195,
+				-69
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "deathLoop",
+			"indices": [],
+			"name": "Lexi Death Loop"
+		},
+		{
+			"offsets": [
+				-198,
+				-69
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "deathConfirm",
+			"indices": [],
+			"name": "Lexi Retry"
+		},
+		{
+			"offsets": [
+				-35,
+				11
+			],
+			"indices": [
+				15,
+				16,
+				17,
+				18,
+				19,
+				20,
+				21,
+				22,
+				23,
+				24,
+				25,
+				26,
+				27,
+				28,
+				29
+			],
+			"fps": 24,
+			"anim": "danceLeft",
+			"loop": false,
+			"name": "Lexi Idle"
+		},
+		{
+			"offsets": [
+				-35,
+				11
+			],
+			"indices": [
+				30,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11,
+				12,
+				13,
+				14
+			],
+			"fps": 24,
+			"anim": "danceRight",
+			"loop": false,
+			"name": "Lexi Idle"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/Child",
+	"position": [
+		-95,
+		210
+	],
+	"healthicon": "lexi",
+	"flip_x": true,
+	"healthbar_colors": [
+		255,
+		89,
+		227
+	],
+	"camera_position": [
+		30,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}

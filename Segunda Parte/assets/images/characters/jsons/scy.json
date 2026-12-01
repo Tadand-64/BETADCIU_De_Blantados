@@ -1,0 +1,98 @@
+{
+	"animations": [
+		{
+			"playerOffsets": [
+				-5,
+				0
+			],
+			"offsets": [
+				-5,
+				0
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "idle",
+			"indices": [],
+			"name": "BF idle dance"
+		},
+		{
+			"playerOffsets": [
+				-6,
+				-29
+			],
+			"offsets": [
+				-6,
+				-29
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singDOWN",
+			"indices": [],
+			"name": "BF NOTE DOWN0"
+		},
+		{
+			"playerOffsets": [
+				2,
+				7
+			],
+			"offsets": [
+				3,
+				9
+			],
+			"loop": false,
+			"fps": 24,
+			"anim": "singUP",
+			"indices": [],
+			"name": "BF NOTE UP0"
+		},
+		{
+			"playerOffsets": [
+				20,
+				-6
+			],		
+			"offsets": [
+				16,
+				-7
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singLEFT",
+			"loop": false,
+			"name": "BF NOTE RIGHT0"
+		},
+		{
+			"playerOffsets": [
+				-5,
+				-7
+			],
+			"offsets": [
+				-6,
+				-6
+			],
+			"indices": [],
+			"fps": 24,
+			"anim": "singRIGHT",
+			"loop": false,
+			"name": "BF NOTE LEFT0"
+		}
+	],
+	"no_antialiasing": false,
+	"image": "characters/scy",
+	"position": [
+		70,
+		200
+	],
+	"healthicon": "scy",
+	"flip_x": true,
+	"healthbar_colors": [
+		49,
+		176,
+		209
+	],
+	"camera_position": [
+		0,
+		0
+	],
+	"sing_duration": 4,
+	"scale": 1
+}
